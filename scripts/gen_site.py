@@ -125,7 +125,7 @@ def page(title, body, depth, extra_class=""):
   <a class="brand" href="{up}index.html">HoN · Справочник<span>герои и предметы на русском</span></a>
   <input id="q" type="search" placeholder="Поиск по названию (рус. или англ.)" autocomplete="off">
   <label class="toggle"><input type="checkbox" id="showorig"> показать оригиналы</label>
-  <nav class="topnav"><a href="{up}index.html">Каталог</a><a href="{up}heroes.html">Герои</a><a href="{up}items.html">Предметы</a><a href="{up}about.html">О данных</a></nav>
+  <nav class="topnav"><a href="{up}index.html">Каталог</a><a href="{up}heroes.html">Герои</a><a href="{up}items.html">Предметы</a><a href="{up}about.html">О данных</a><a href="https://github.com/tuxrider/hon-learnatorium-ru">GitHub</a></nav>
 </header>
 <main>
 {body}
@@ -238,6 +238,13 @@ def main():
 структурированные записи и параллельный EN/RU корпус.</p>
 <p><b>Картинки</b><br>Каталог <code>images/</code>: heroes, abilities, items, ui —
 {len(c.image_map)} файлов WEBP/PNG, все подписаны прямо в страницах.</p>
+<p><b>Всё это на GitHub</b><br>Репозиторий
+<a href="https://github.com/tuxrider/hon-learnatorium-ru">github.com/tuxrider/hon-learnatorium-ru</a>:
+код конвейера в <code>scripts/</code>, исходная выгрузка в <code>raw/</code> и <code>build/</code>,
+переводы по сегментам в <code>build/translations/batch_01..15.json</code>,
+словарь терминов <a href="https://github.com/tuxrider/hon-learnatorium-ru/blob/main/GLOSSARY.md">GLOSSARY.md</a>.
+Файлы отдаются по прямым ссылкам вида
+<code>/hon-learnatorium-ru/raw/gamedata.json</code> — удобно грузать агенту.</p>
 <p><b>Повторить выгрузку</b><br><code>python scripts/fetch_master.py</code>, <code>fetch_pages.py</code>,
 <code>fetch_images.py</code>, <code>merge.py</code>, затем <code>gen_docs.py</code>, <code>gen_ai.py</code>, <code>gen_site.py</code>.</p>
 </div>""", 0))
