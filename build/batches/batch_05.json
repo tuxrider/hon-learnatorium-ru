@@ -1,0 +1,415 @@
+{
+ "batch": 5,
+ "segments": [
+  {
+   "id": "ability:Ability_Artesia3:desc",
+   "en": "On spellcast, release 0 / 4 Arcane Bolts that seek out random enemy heroes within 800 distance and deal 0 / 15 / 20 / 25 / 30 Magic Damage each.\n\nActivate this ability to switch into Healing Mode. While in Healing Mode, Arcane Missile and Arcane Bolts will heal allies instead of damaging enemies. The cooldown and mana cost of Arcane Missile are also cut in half."
+  },
+  {
+   "id": "ability:Ability_Artesia3:name",
+   "en": "Arcane Bolts"
+  },
+  {
+   "id": "ability:Ability_Artesia4:desc",
+   "en": "Summon an Essence Projection for 20 seconds that grants nearby ally heroes 20 / 30 / 40 Health or Mana per second in Healing or Damage Mode, respectively.\n\nIn addition, it will mirror your Arcane Missile casts and gain charges of Arcane Bolts as you do.\n\nThe Projection can be moved on an 8 second cooldown.\n\nStaff of the Master increases cast range to Global, reduces cooldown to 60 seconds, and reduces the relocation cooldown to 4 seconds (+2 seconds if too close to enemy Well)."
+  },
+  {
+   "id": "ability:Ability_Artesia4:name",
+   "en": "Essence Projection"
+  },
+  {
+   "id": "hero:artesia:lore",
+   "en": "There was once a sorcerer and sorceress, kindreds spirits that would not be separated by mortal means, and so the fates would dictate that the immortal hand of death would grasp for one and leave the other be. Her lover gone, she remains lost in reverie, forever haunted yet blessed with his presence, yearning to reach into the very depths of hell to retrieve his soul."
+  },
+  {
+   "id": "hero:artesia:name",
+   "en": "Artesia"
+  },
+  {
+   "id": "ability:Ability_Myrmidon1:desc",
+   "en": "Create a Weed Field in target direction. After a 1 second delay it will explode and stun for 1 / 1.33 / 1.66 / 2 seconds and deal 125 Magic Damage per second for the duration."
+  },
+  {
+   "id": "ability:Ability_Myrmidon1:name",
+   "en": "Weed Field"
+  },
+  {
+   "id": "ability:Ability_Myrmidon2:desc",
+   "en": "Throw a Magic Carp at every enemy hero at target location, dealing 100 / 150 / 200 / 250 Magic Damage on impact.\n\nIf the target is moving, they are stunned for 1 / 1.5 / 2 / 2.5 seconds as well. Otherwise, the target receives a 40% Movement Speed Slow for 0.6 seconds."
+  },
+  {
+   "id": "ability:Ability_Myrmidon2:name",
+   "en": "Magic Carp"
+  },
+  {
+   "id": "ability:Ability_Myrmidon3:desc",
+   "en": "Charge to target location, pathing around obstacles. Enemies passed through receive -1 / -2 / -3 / -4 Magic Armor for 6 seconds and a 15 / 25 / 35 / 45% Movement Speed Slow for 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Myrmidon3:name",
+   "en": "Wave Form"
+  },
+  {
+   "id": "ability:Ability_Myrmidon4:desc",
+   "en": "Evolve into a terrifying monstrosity for 20 seconds, granting you 150 / 300 / 450 Max Health, 3 / 5 / 7 Magic Armor, reducing your Base Attack Time to 1.6 / 1.5 / 1.4, and becoming melee range with your attacks dealing 125 / 175 / 225 and 70 / 120 / 170 Splash Magic Damage, with 70% of excess attack damage above 125 / 175 / 225 added to them, and apply a 25 / 30 / 35% Movement Speed Slow for 3 seconds.\n\nStaff of the Master Increases Splash and main damage done to 140 / 190 / 240, and increases Magic Armor gain to 4 / 6 / 8. Skill becomes a toggle activation with a 4 second cooldown."
+  },
+  {
+   "id": "ability:Ability_Myrmidon4:name",
+   "en": "Forced Evolution"
+  },
+  {
+   "id": "hero:myrmidon:lore",
+   "en": "Myrmidon's allegiance to the Legion was always tenuous at best; the sharkman's joy in the carnage of combat left many suspicious. It was not until a Legion sorcerer uncovered that Myrmidon was himself a member of a shadowy race of deep-sea daemons that true panic set in, but by then it was too late. A trail of blood and devastation marked Myrmidon's escape to the ranks of the Hellbourne. Now, wielding the destructive might of a tsunami, he wreaks havoc among those who once claimed him as an ally."
+  },
+  {
+   "id": "hero:myrmidon:name",
+   "en": "Myrmidon"
+  },
+  {
+   "id": "ability:Ability_Vindicator1:desc",
+   "en": "Deal 95 / 150 / 205 / 260 Magic Damage to all enemies at target location in a 300 radius and Disarm player-controlled enemy units for 1 / 1.25 / 1.5 / 1.75 seconds."
+  },
+  {
+   "id": "ability:Ability_Vindicator1:name",
+   "en": "Sage's Lore"
+  },
+  {
+   "id": "ability:Ability_Vindicator2:desc",
+   "en": "Enhances your attacks against enemies, dealing bonus True damage equal to 0 / 26 / 37 / 48 / 59% of your Intelligence. When attacking Silenced targets, burn 0 / 25 / 30 / 35 / 40 Mana per hit and bonus True Damage is multiplied by 1.5.\n\nGrants 1 Intelligence permanently when you kill a hero, or if an enemy hero dies within 925 radius. Right click to auto-cast.\n\nStaff of the Master increases True Damage to 0 / 33 / 44 / 55 / 66% of your Intelligence, and increases the True Damage multiplier against Silenced targets to 2x. Also grants you 80 Attack Speed."
+  },
+  {
+   "id": "ability:Ability_Vindicator2:name",
+   "en": "Master's Incantation"
+  },
+  {
+   "id": "ability:Ability_Vindicator3:desc",
+   "en": "Summon a Totem at target location that lasts for up to 5 seconds or until it receives 2 attacks.\n\nEnemy units within the radius of the Totem are slowed by 50% Movement Speed Slow. In addition, they are Silenced for 1.5 / 1.9 / 2.3 / 2.7 seconds upon entering the radius."
+  },
+  {
+   "id": "ability:Ability_Vindicator3:name",
+   "en": "Glyph of Silence"
+  },
+  {
+   "id": "ability:Ability_Vindicator4:desc",
+   "en": "Silence all enemy heroes globally for (0.1 * Charges) seconds for a max duration of 3 / 4 / 5 seconds. Enemy heroes also receive a 40% Movement Speed Slow for 1 second.\n\nFinal Chapter gains 20 / 25 / 30 charges when coming off cooldown and 1 charge every 4.5 seconds after that. Maximum of 30 / 40 / 50 charges."
+  },
+  {
+   "id": "ability:Ability_Vindicator4:name",
+   "en": "Final Chapter"
+  },
+  {
+   "id": "hero:vindicator:lore",
+   "en": "From one generation to the next, a reclusive order of hermits have guarded apocryphal writings said to come from the Prophet himself. Vindicator, still early in his lonely quest, is the last of these lonely sentinels, but he has left his exile behind in order to join the battle against the Hellbourne. Using the potent verses inscribed in the Great Book, he wields unique and powerful magic."
+  },
+  {
+   "id": "hero:vindicator:name",
+   "en": "Vindicator"
+  },
+  {
+   "id": "ability:Ability_Martyr1:desc",
+   "en": "Smite an enemy to deal 75 / 100 / 125 / 150 and apply a 15% Movement Speed Slow in a 250 radius around the target, adding up to 100 / 200 / 300 / 400 Magic Damage and 35% Movement Speed Slow based on your missing health.\n\nEvery point of your Intelligence increases the threshold for Max effectiveness by 0.2%."
+  },
+  {
+   "id": "ability:Ability_Martyr1:name",
+   "en": "Retribution"
+  },
+  {
+   "id": "ability:Ability_Martyr2:desc",
+   "en": "Apply a buff to an allied hero for 4 seconds that absorbs 55 / 70 / 85 / 100% of all Damage taken. After the buff ends, the target loses Health equal to 100% of the absorbed Damage (reduced by Magic Armor), down to a minimum of 7% of their Max Health."
+  },
+  {
+   "id": "ability:Ability_Martyr2:name",
+   "en": "Guardian Angel"
+  },
+  {
+   "id": "ability:Ability_Martyr3:desc",
+   "en": "Grants you up to 4 / 8 / 12 / 16 Health Regeneration as your health gets lower.\n\nSwap your current Health and Mana percentages over 6 / 5 / 4 / 3 seconds.\n\nStaff of the Master lets you use this ability on an allied hero within 600 range."
+  },
+  {
+   "id": "ability:Ability_Martyr3:name",
+   "en": "Sol's Conviction"
+  },
+  {
+   "id": "ability:Ability_Martyr4:desc",
+   "en": "Target a hero to channel for up to 1.5 seconds.\n\nTargeting an Ally sets the Health percentages of both of you equal to the higher of the two.\n\nTargeting an Enemy sets the Health percentages of both of you equal to the lower of the two (minimum of 40 / 30 / 20% of their Max Health).\n\nStaff of the Master: Now sets both your Ally target and yourself to 100% health. Removes the minimum for Enemy targets and Roots them for the duration."
+  },
+  {
+   "id": "ability:Ability_Martyr4:name",
+   "en": "Hand in Hand"
+  },
+  {
+   "id": "hero:martyr:lore",
+   "en": "Few clergy of Sol burn with such brilliance that they may ascend to the highest orders of priesthood. Even fewer dare gift their own souls to the Legion, braving an eternity in damnation so that others may prosper in turn. The few who do earn the forsaken title of the Martyr, wielding a battle-ready relic in one hand and carrying the Codex Solaris in the other. To certain death they march; and some say, with more fervor than those who march towards life."
+  },
+  {
+   "id": "hero:martyr:name",
+   "en": "Martyr"
+  },
+  {
+   "id": "ability:Ability_Empath1:desc",
+   "en": "Tether a unit for 5 seconds. If it's an enemy unit, deal 100 / 150 / 200 / 250 True Damage and heals you for 100 / 150 / 190 / 230. If it's an ally unit, heal it by up to 100 / 150 / 200 / 250 while dealing up to 50 / 75 / 100 / 125 Nonlethal True Damage to yourself.\n\nIf As One is active, it will heal your host instead.\n\nIf an enemy target gets more than 200 units away from max Cast Range, the tether breaks, applying a 1.4 / 1.7 / 2 / 2.3 second Stun to the target. An ally target's tether simply expires if broken this way."
+  },
+  {
+   "id": "ability:Ability_Empath1:name",
+   "en": "Essence Link"
+  },
+  {
+   "id": "ability:Ability_Empath2:desc",
+   "en": "Create a wall for 3 / 3.4 / 3.8 / 4.2 seconds that blocks enemy movement. Enemies who come near the wall take 30 / 40 / 50 / 60 Magic Damage per second."
+  },
+  {
+   "id": "ability:Ability_Empath2:name",
+   "en": "Illusory Veil"
+  },
+  {
+   "id": "ability:Ability_Empath3:desc",
+   "en": "Provides a global health regeneration aura to all allied heroes. The aura heals for 1 / 2 / 3 / 4 Health per second plus an additional 0.1 / 0.2 / 0.3 / 0.4% of Max Health per second."
+  },
+  {
+   "id": "ability:Ability_Empath3:name",
+   "en": "Synergy"
+  },
+  {
+   "id": "ability:Ability_Empath4:desc",
+   "en": "Become One with an allied hero, going inside them for up to 30 seconds. While inside, you are invulnerable and gain 1 / 2 / 3 Mana Regeneration while your host receives 30 / 45 / 60 Attack Speed and 35 / 55 / 75 Attack Damage.\n\nFor the duration, grants an additional skill that allows you to apply a burst of a tapering 200 movement speed bonus to your host for 2 seconds.\n\nStaff of the Master decreases cooldown time to 30 seconds and grants your host Staff of the Master's effects while active."
+  },
+  {
+   "id": "ability:Ability_Empath4:name",
+   "en": "As One"
+  },
+  {
+   "id": "hero:empath:lore",
+   "en": "Tied to the lifeforce of all creatures that move across the lands of Newerth, the Empath has suffered greatly in the war against the daemons. Nevertheless, her gift -- and curse -- is a powerful asset for the Legion, for the Empath is able to call on her magic to heal allies, weaken foes, and even merge her essence with other heroes."
+  },
+  {
+   "id": "hero:empath:name",
+   "en": "Empath"
+  },
+  {
+   "id": "ability:Ability_Armadon1:desc",
+   "en": "Hurl a wad of Snot at an enemy unit, applying a stacking -1 / -1.5 / -2 / -2.5 Armor and a stacking -3 / -6 / -9 / -12% Movement Speed per use. Stacks up to 5 times. Initial slow is a 15% Movement Speed slow.\n\nStaff Effect: Additionally, Snot Storm randomly bounces twice to enemy units, prioritizing heroes within 600 units of the main target."
+  },
+  {
+   "id": "ability:Ability_Armadon1:name",
+   "en": "Snot Storm"
+  },
+  {
+   "id": "ability:Ability_Armadon2:desc",
+   "en": "Shower your enemies with quills, dealing 25 / 45 / 65 / 85 Physical Damage. An additional 25 bonus Physical Damage is dealt for every Spine Burst received in the last 13 seconds.\n\nStacks up to 6 times. Can be toggled to auto-cast by right clicking."
+  },
+  {
+   "id": "ability:Ability_Armadon2:name",
+   "en": "Spine Burst"
+  },
+  {
+   "id": "ability:Ability_Armadon3:desc",
+   "en": "Reduces damage taken from behind up to 16 / 24 / 32 / 40% down to 0% at 100 degrees from the back. Releases a Spine Burst for each 130 damage reduced by this ability."
+  },
+  {
+   "id": "ability:Ability_Armadon3:name",
+   "en": "Armordillo"
+  },
+  {
+   "id": "ability:Ability_Armadon4:desc",
+   "en": "Increases Spine Burst's additional damage by 10 / 14 / 18.\n\nOn spell cast, grants 10 / 20 / 30 Attack Damage and 4 / 5 / 6% Movement Speed, plus a stacking bonus 8 / 12 / 16 Attack Damage and 1 / 2 / 3% Movement Speed for 10 seconds.\n\nStaff Effect: Target a location to become a ball and roll there. You are immune to Crowd Control effects during this time, and Armordillo applies in all directions during this time. Upon reaching the destination, Snot Storm and Spine Burst are applied to enemy units within radius."
+  },
+  {
+   "id": "ability:Ability_Armadon4:name",
+   "en": "Restless"
+  },
+  {
+   "id": "hero:armadon:lore",
+   "en": "A stolid and stalwart defender of the weak, whether Man or Beast, the long-lived Armadon refused to take part in the war between the Legion and the Horde, and instead maintained a neutral haven amidst the strife. With the arrival of the Hellbourne, however, Armadon's choice became clear, and he hefted his mighty mace in the service of good. The gruff warrior is now a key hero in the New Legion."
+  },
+  {
+   "id": "hero:armadon:name",
+   "en": "Armadon"
+  },
+  {
+   "id": "ability:Ability_BloodHunter1:desc",
+   "en": "Silence an enemy and enemies around the main target for 4 seconds, dealing 60 Magic Damage and 10 / 20 / 30 / 40 Magic Damage per second.\n\nYour autoattacks against affected targets increase the duration of the Silence by 0.5 seconds."
+  },
+  {
+   "id": "ability:Ability_BloodHunter1:name",
+   "en": "Blood Crazy"
+  },
+  {
+   "id": "ability:Ability_BloodHunter2:desc",
+   "en": "Heals you each time you kill a unit for 10 / 15 / 20 / 25% of their max health (15 / 30 / 45 / 60% for enemy heroes).\n\nTarget an enemy creep to Kill it, triggering the heal portion on Feast.\n\nAt ability level 4, if used on certain Neutral Creeps, Blood Hunter inherits their aura ability. The aura ability is lost upon gaining another one, or if Blood Hunter dies."
+  },
+  {
+   "id": "ability:Ability_BloodHunter2:name",
+   "en": "Feast"
+  },
+  {
+   "id": "ability:Ability_BloodHunter3:desc",
+   "en": "Reveal and gain Sighted of enemy heroes who fall below 25 / 30 / 35 / 40% Health within 1500 / 3000 / 4500 / global range. Your autoattacks deal a bonus 10 / 20 / 30 / 40% of his Base Damage to affected targets.\n\nIf an ally or enemy hero are under these conditions, Blood Hunter gains 10 / 20 / 30 / 40% Movement Speed."
+  },
+  {
+   "id": "ability:Ability_BloodHunter3:name",
+   "en": "Blood Sense"
+  },
+  {
+   "id": "ability:Ability_BloodHunter4:desc",
+   "en": "Shoot out a sharp spike at an enemy's major artery, dealing 250 / 375 / 500 Superior Magic Damage and applying Hemorrhage for 5 / 7 / 9 seconds.\n\nDeals Superior Magic Damage equal to 40 / 60 / 80% of the distance they move over the duration.\n\nTeleporting will not trigger the damage caused by Hemorrhage when the unit is displaced.\n\nStaff of the Master causes Hemorrhage to apply in a radius around the target."
+  },
+  {
+   "id": "ability:Ability_BloodHunter4:name",
+   "en": "Hemorrhage"
+  },
+  {
+   "id": "hero:blood-hunter:lore",
+   "en": "Although the Hunters were members of the Beast Horde in its war against the humans, they always preferred the darkness to the light, and were won over to the Hellbourne with the promise of human blood. They are led by the traitor Blood Hunter, a swift and deadly warrior who feeds on the blood of his enemies and heals with horrifying speed."
+  },
+  {
+   "id": "hero:blood-hunter:name",
+   "en": "Blood Hunter"
+  },
+  {
+   "id": "ability:Ability_Hellbringer1:desc",
+   "en": "Summon a demon in a targeted vector that will deal 80 / 120 / 120 / 160 Magic Damage and apply a 1 second Fear to enemies after a short delay.\n\nCharges refresh every 15 seconds. Max of 1 / 1 / 2 / 2 charges."
+  },
+  {
+   "id": "ability:Ability_Hellbringer1:name",
+   "en": "Demon Strike"
+  },
+  {
+   "id": "ability:Ability_Hellbringer2:desc",
+   "en": "Send a disease ridden wave that deals 150 / 210 / 280 / 360 Magic Damage over 5 / 6 / 7 / 8 seconds."
+  },
+  {
+   "id": "ability:Ability_Hellbringer2:name",
+   "en": "Demonic Wave"
+  },
+  {
+   "id": "ability:Ability_Hellbringer3:desc",
+   "en": "Send your minion to do your bidding at target location, applying a 25% Movement Speed Slow for 5 seconds to enemies within radius. Affected enemies also receive -1 / 2 / 3 / 4 Magic Armor and heal Hellbringer for 15 / 20 / 25 / 30% of Damage they receive for 5 / 6 / 7 / 8 seconds.\n\nThe demon passively heals Hellbringer for 4 / 8 / 12 / 16% of all damage dealt while it is alive."
+  },
+  {
+   "id": "ability:Ability_Hellbringer3:name",
+   "en": "Evil Presence"
+  },
+  {
+   "id": "ability:Ability_Hellbringer4:desc",
+   "en": "Summon a large demon at target location, dealing 100 Magic Damage and another 50 / 100 / 150 Magic Damage over 3 seconds and applying a 1 second Stun to all enemies in the area.\n\nMalphas deals 20 / 40 / 60 Superior Magic Damage per second to enemies in a 225 radius around him, has 20 / 40 / 60 bonus Attack Speed and deals 25% more damage to buildings.\n\nStaff of the Master: A second instance of this ability occurs at the target destination 0.25 seconds after the initial spellcast, spawning a second Malphas. Reduces Malphas Max Health and Attack Damage by 25%."
+  },
+  {
+   "id": "ability:Ability_Hellbringer4:name",
+   "en": "Summon Malphas"
+  },
+  {
+   "id": "hero:hellbringer:lore",
+   "en": "During the war against the Beasts, many humans became experts in summoning daemons to fight alongside the Legion. Some became addicted to this unholy act, and even when the Hellbourne turned against their masters, continued to invoke the dark rituals. One such warlock is known only as Hellbringer, now a captain in the Hellbourne army and perhaps the most despised man on Newerth."
+  },
+  {
+   "id": "hero:hellbringer:name",
+   "en": "Hellbringer"
+  },
+  {
+   "id": "ability:Ability_DementedShaman1:desc",
+   "en": "Entangle an enemy in vines, Mini-Stunning them and applying a 55% Movement Speed Slow scaling to 55 / 70 / 85 / 100% Movement Speed Slow over 2 seconds. Afterwards, they are stunned for 0.3 / 0.6 / 0.9 / 1.2 seconds and take 80 / 120 / 160 / 200 Physical Damage over 8 seconds."
+  },
+  {
+   "id": "ability:Ability_DementedShaman1:name",
+   "en": "Entangle"
+  },
+  {
+   "id": "ability:Ability_DementedShaman2:desc",
+   "en": "Heal an ally for 80 / 100 / 120 / 140. The heal instantly chains to the nearest 2 / 3 / 4 / 5 friendly targets, dealing 80 / 100 / 120 / 140 Physical Damage around themselves."
+  },
+  {
+   "id": "ability:Ability_DementedShaman2:name",
+   "en": "Healing Wave"
+  },
+  {
+   "id": "ability:Ability_DementedShaman3:desc",
+   "en": "Apply Unbreakable to an ally for 5 seconds, granting them 20 / 30 / 40 / 50 bonus Attack Damage. When receiving fatal damage, the target has their health set to 100 / 180 / 260 / 340 + 3 / 4 / 5 / 6% of their Max Health.\n\nWhen off cooldown, Unbreakable is always active on yourself until you take fatal damage, proccing its regular effects, without granting you the bonus damage."
+  },
+  {
+   "id": "ability:Ability_DementedShaman3:name",
+   "en": "Unbreakable"
+  },
+  {
+   "id": "ability:Ability_DementedShaman4:desc",
+   "en": "Create a Storm Cloud at target location, affecting all heroes for 10 / 15 / 20 seconds in a 575 radius.\n\nEnemies lose 2 Armor per second up to -10 / 15 / 20 Armor, then regain that Armor over the rest of the duration. Allies gain 2 Armor per second up to 10 / 15 / 20 Armor, then lose that Armor over the rest of the duration.\n\nStaff of the Master increases the Armor gain/loss and duration to 18 / 24 / 30 seconds and increases the radius to 800."
+  },
+  {
+   "id": "ability:Ability_DementedShaman4:name",
+   "en": "Storm Cloud"
+  },
+  {
+   "id": "hero:demented-shaman:lore",
+   "en": "No greater shame has the Beast Horde than the Demented Shaman: one of their holiest priests, an initiate into their deepest secrets and greatest lore, who betrayed his people and turned to join the Hellbourne. He is a force of corruption and outrage, draining the life of the land to heal those who would destroy it and defeat those who would defend it."
+  },
+  {
+   "id": "hero:demented-shaman:name",
+   "en": "Demented Shaman"
+  },
+  {
+   "id": "ability:Ability_Kraken1:desc",
+   "en": "Drown an enemy with a surge of seawater, dealing 110 / 160 / 210 / 260 Magic Damage and applying -2 / -3 / -4 / -5 Armor and -30% Movement Speed to it for 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Kraken1:name",
+   "en": "Torrent"
+  },
+  {
+   "id": "ability:Ability_Kraken2:desc",
+   "en": "Charge with great strength and speed in a target direction, dealing 60 / 90 / 120 / 150 Magic Damage to enemy units charged past.\n\nWhile charging, pick up any enemy hero encountered. If you slam them into a cliff, building, or tree, deal 50 / 100 / 150 / 200 bonus Magic Damage and stun them for 1 / 1.33 / 1.66 / 2 seconds."
+  },
+  {
+   "id": "ability:Ability_Kraken2:name",
+   "en": "Tsunami Charge"
+  },
+  {
+   "id": "ability:Ability_Kraken3:desc",
+   "en": "Release a devastating slam that deals 55 / 110 / 165 / 220 bonus Physical Damage to targets in a 325 radius. Attacking will reduce cooldown by 1 second.\n\nStaff of the Master reduces cooldown to 3 seconds, and refreshes the cooldown when hitting a unit affected by Release the Kraken."
+  },
+  {
+   "id": "ability:Ability_Kraken3:name",
+   "en": "Splash"
+  },
+  {
+   "id": "ability:Ability_Kraken4:desc",
+   "en": "Summon a Whirlpool at target location for 3 / 4 / 5 seconds after a 1 second delay.\n\nThe Whirlpool deals 50 / 60 / 70 Physical Damage per second, and applies -50% Movement Speed and Restrain to enemies while pulling them toward the center. Enemies who reach the center suffer 200 / 300 / 400 Physical Damage, additional 10 / 15 / 20% physical damage for 3 / 4 / 5 seconds and a 2 / 2.5 / 3 second Immobilize.\n\nStaff of the Master: Enemies are pulled towards the center at a higher rate of 150 / 175 / 200 units per second. By reaching it, enemies are Superior Magic Stunned for 1 second."
+  },
+  {
+   "id": "ability:Ability_Kraken4:name",
+   "en": "Release the Kraken!"
+  },
+  {
+   "id": "hero:kraken:lore",
+   "en": "A scourge upon the seas of Newerth, the Kraken consumed countless victims who were unfortunate enough to travel his waters. Though he be ashore, the Kraken brings the wrath of the ocean to the battlefield, dragging his enemies to depths unknown, unseen, and unwanted."
+  },
+  {
+   "id": "hero:kraken:name",
+   "en": "Kraken"
+  },
+  {
+   "id": "ability:Ability_Gemini1:desc",
+   "en": "Spew out a cone of flame and frost at an enemy or location, dealing 75 / 130 / 185 / 240 Magic Damage, 15 / 30 / 45 / 60 Magic Damage over 3 seconds and a 15 / 20 / 25 / 30% Movement Speed Slow for 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Gemini1:name",
+   "en": "Twin Breath"
+  },
+  {
+   "id": "ability:Ability_Gemini2:desc",
+   "en": "Split into your Fire and Ice essences to travel to target location. The two forms each deal 50 / 85 / 120 / 155 Magic Damage to enemies they touch and recombine at the end, stunning them for 1.25 / 1.5 / 1.75 / 2 second."
+  },
+  {
+   "id": "ability:Ability_Gemini2:name",
+   "en": "Twin Fangs"
+  },
+  {
+   "id": "ability:Ability_Gemini3:desc",
+   "en": "Gain bonuses based on your attributes.\n\n18 / 15 / 12 / 9 Strength grants 1 Armor Penetration\n6 / 5 / 4 / 3 Agility grants 1 Movement Speed\n4 / 2 / 1.33 / 1 Intelligence grants 1 Cast Speed\n\nFire and Ice each gain 60% of the bonuses."
+  },
+  {
+   "id": "ability:Ability_Gemini3:name",
+   "en": "Elemental Force"
+  }
+ ],
+ "count": 102,
+ "chars": 17468
+}

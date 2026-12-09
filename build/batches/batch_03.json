@@ -1,0 +1,359 @@
+{
+ "batch": 3,
+ "segments": [
+  {
+   "id": "hero:electrician:lore",
+   "en": "The finest Legion spies learned mere months ago of a mad archaeologist whose unnatural thirst for knowledge led him into a forbidden pact with the Hellbourne. His discoveries have been used to forge Shocktroopers, men fused with Ancient technology, pulsing with violent energy. These horrifying hybrids bear a tank of liquid lightning upon their backs, and they wield its contents as both sword and shield."
+  },
+  {
+   "id": "hero:electrician:name",
+   "en": "Electrician"
+  },
+  {
+   "id": "ability:Ability_Magebane1:desc",
+   "en": "Burn the enemy's mana with each attack for 10 / 16 / 23 / 30 + 2.4 / 3.6 / 4.8 / 6% of the target's Max Mana and deals Physical Damage equal to 60% of the Mana burned.\n\nIllusions only apply 33% of the mana burn. Attacking Magic-Immune enemies will also apply 33% of the mana burn."
+  },
+  {
+   "id": "ability:Ability_Magebane1:name",
+   "en": "Mana Combustion"
+  },
+  {
+   "id": "ability:Ability_Magebane2:desc",
+   "en": "Blink to target location, dealing 15 / 35 / 55 / 75 Magic Damage and applying a 17 / 23 / 29 / 35% Movement Speed Slow for 2.5 seconds to enemies within radius.\n\nIf an enemy hero is within radius upon teleporting, the cooldown of this ability is reduced by 4 seconds, and you gain a 40 / 70 / 100 / 130 post-damage-mitigation shield that absorbs 50% of incoming Magic Damage for 7 seconds. Master of the Mantra's Attack Speed and ally Magic Damage Reduction effects are also triggered."
+  },
+  {
+   "id": "ability:Ability_Magebane2:name",
+   "en": "Flash of Anti-Magic"
+  },
+  {
+   "id": "ability:Ability_Magebane3:desc",
+   "en": "Grants you 10 / 15 / 20 / 25% Magic Damage reduction. Attacking an enemy hero increases your Attack Speed by 20 / 30 / 40 / 50 for 7 seconds, and provides 6 / 9 / 12 / 15% Magic Damage reduction to other ally player-controlled units within 1200 radius.\n\nActivate to apply Mantra of Anti-Magic on you for 10 seconds that shoots a Mana Flare at any enemy hero that uses an ability within 1200 radius of you, dealing Magic Damage equal to 30 / 50 / 70 / 90% of an ability's Mana Cost to them."
+  },
+  {
+   "id": "ability:Ability_Magebane3:name",
+   "en": "Master of the Mantra"
+  },
+  {
+   "id": "ability:Ability_Magebane4:desc",
+   "en": "Tear a rift in an enemy's mind, stunning them for 0.1 / 0.2 / 0.3 seconds and applying a 1 second Silence and 90% Movement Speed Slow, and dealing 90 / 120 / 150% of the target's missing Mana as Magic Damage to it and enemies around it.\n\nStaff of the Master effect: 60% of the Damage dealt to the main target now propagates to 1 other enemy hero outside of the initial radius & within 800 radius."
+  },
+  {
+   "id": "ability:Ability_Magebane4:name",
+   "en": "Mana Rift"
+  },
+  {
+   "id": "hero:magebane:lore",
+   "en": "A keeper of lost lore and a priest to forgotten gods, Magebane invokes unholy rituals to drain the energy of his enemies and turn it back against them. In less desperate times, heretics such as Magebane would have been burned at the stake, but this is not the first unexpected clemency brought about by the war against the Hellbourne."
+  },
+  {
+   "id": "hero:magebane:name",
+   "en": "Magebane"
+  },
+  {
+   "id": "ability:Ability_Kinesis1:desc",
+   "en": "Places the target in a stasis for up to 1.25 / 1.5 / 1.75 / 2 seconds. The target is Stunned while in stasis, and allies gain 50% damage reduction for the duration. Activate again to end stasis early.\n\nWhen stasis expires, it takes 100 / 160 / 220 / 280 Magic Damage if it's an enemy. Enemies around the target take up to 100 / 160 / 220 / 280 Magic Damage and are Stunned for up to 1 / 1.25 / 1.5 / 1.75 seconds. AoE damage and Stun scales with how long the target was placed in stasis."
+  },
+  {
+   "id": "ability:Ability_Kinesis1:name",
+   "en": "Stasis Smash"
+  },
+  {
+   "id": "ability:Ability_Kinesis2:desc",
+   "en": "Lift the closest tree or creep into the air, making them invulnerable for 8 seconds, if no valid unit is available, lift a piece of ground instead.\n\nYou may throw them by targeting an enemy, dealing 85 / 90 / 95 / 100 Magic Damage per object and applying a 10 / 15 / 20 / 25% Movement Speed Slow for 2 Seconds.\n\nThis ability holds up to 1 / 2 / 3 / 4 charges, which refresh at a pace of one per 4 / 3.3 / 2.6 / 2 seconds.\n\nStaff of the Master Effect: Now bounces twice to enemies within 400 radius."
+  },
+  {
+   "id": "ability:Ability_Kinesis2:name",
+   "en": "Telekinetic Control"
+  },
+  {
+   "id": "ability:Ability_Kinesis3:desc",
+   "en": "Provides a Shield that absorbs Damage equal to 20 / 30 / 40 / 50% of non-DoT Magic Damage attempted to heroes, up to a maximum of 500.\n\nWhile the Shield holds, you gain (10 + Shield/4) Movement Speed."
+  },
+  {
+   "id": "ability:Ability_Kinesis3:name",
+   "en": "Inherent Defense"
+  },
+  {
+   "id": "ability:Ability_Kinesis4:desc",
+   "en": "Lifts the closest 4 / 6 / 8 trees or creeps for up to 8 seconds, if not enough are present, pieces of ground are lifted instead.\n\nCreeps are invulnerable while Lifted. All currently Lifted objects will follow you at Max Movement Speed.\n\nActivate again to throw all Lifted objects at target position, dealing 100 Magic Damage per lifted object in a 300 radius. Must be within 1200 units to throw a Lifted object."
+  },
+  {
+   "id": "ability:Ability_Kinesis4:name",
+   "en": "Mass Control"
+  },
+  {
+   "id": "hero:kinesis:lore",
+   "en": "The Prophet teaches that energy flows through all things, we must only harness it for ourselves. The mages invoke incantations, the priests call upon gods wicked and just, but for the truly powerful, the power is harnessed from within. These are the Disciples of the Way and among them there is one known for his mastery over all - Kinesis. Let the Hellbourne beware the power of his mind."
+  },
+  {
+   "id": "hero:kinesis:name",
+   "en": "Kinesis"
+  },
+  {
+   "id": "ability:Ability_Silhouette1:desc",
+   "en": "When off cooldown, 1 / 2 / 3 / 4 blades orbit around Silhouette, dealing 45 Magic Damage to enemy units they pass through.\n\nActivate to shoot the blades outward, dealing 75 / 150 / 225 / 300 Magic Damage to enemies they pass through.\n\nStaff of the Master: when attacking an enemy hero, the blades fly towards the target, dealing 100 Magic Damage and applying 1 stack of Relentless Salvo per blade hit and putting this ability on cooldown. Each autoattack reduces this ability's cooldown by 1.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Silhouette1:name",
+   "en": "Death Lotus"
+  },
+  {
+   "id": "ability:Ability_Silhouette2:desc",
+   "en": "Target a location to hook and create a chain to the first tree encountered for 6 seconds.\n\nWhile Silhouette is chained to a tree, she gains 100 Movement Speed and Tree Grapple is replaced by two sub-abilities, Sky Dance (launches Silhouette to the tree) and Log Bolas (pulling the tree to Silhouette).\n\nSky Dance and Log Bolas deal 80 / 130 / 180 / 230 Magic Damage and a 1 second Stun to player controlled units."
+  },
+  {
+   "id": "ability:Ability_Silhouette2:name",
+   "en": "Tree Grapple"
+  },
+  {
+   "id": "ability:Ability_Silhouette3:desc",
+   "en": "Your attacks apply Relentless Salvo on the target that lasts 10 seconds and stacks up to 15 times. Attacks deal 4 / 8 / 12 / 16 bonus Physical Damage for each stack of Relentless Salvo on the target.\n\nAfter activating a skill, Silhouette gains 400 Attack Speed for 2 attacks or 4 seconds if the skill is off cooldown.\n\nIllusions can apply Relentless Salvo charges, but do not deal bonus damage."
+  },
+  {
+   "id": "ability:Ability_Silhouette3:name",
+   "en": "Relentless Salvo"
+  },
+  {
+   "id": "ability:Ability_Silhouette4:desc",
+   "en": "Disjoint, dispel all Buffs and Debuffs on yourself and create a Shadow. The Shadow is an illusion that lasts for 20 / 30 / 40 seconds and takes 200 / 150 / 100% of normal damage and deals 100% of normal damage.\n\nCreates a sub-ability which allows you to swap locations with the Shadow."
+  },
+  {
+   "id": "ability:Ability_Silhouette4:name",
+   "en": "Shadow"
+  },
+  {
+   "id": "hero:silhouette:lore",
+   "en": "An orphaned child, Silhouette trained in the Hidden Village of the Scout, working hard towards her goal to become the greatest assassin in Newerth. Unlike her fellow scouts, she was loud, boisterous, and most of all, simply not stealthy. Yet what she lacked in subtlety was made up for with heart, attitude, and the ability to conjure a perfect mirror image of herself. Believe it!"
+  },
+  {
+   "id": "hero:silhouette:name",
+   "en": "Silhouette"
+  },
+  {
+   "id": "ability:Ability_AmunRa1:desc",
+   "en": "Costs 20% Max Health to cast. Grants 0.7 / 1.4 / 2.1 / 2.8 Health Regeneration.\n\nCreate a path of flames in front of you culminating in a meteor. While on the flames, you receive a burst of Movement Speed and are able to walk through anything.\n\nThe meteor inflicts a 1 second Stun and 90 / 140 / 190 / 240 Magic Damage on enemies, healing you for 8% Max Health per enemy hero.\n\nIf you are struck by the meteor, gain 20 / 40 / 60 / 80 Movement Speed for 6 seconds and 5% Max Health is restored."
+  },
+  {
+   "id": "ability:Ability_AmunRa1:name",
+   "en": "Path of Destruction"
+  },
+  {
+   "id": "ability:Ability_AmunRa2:desc",
+   "en": "Costs 10% Max Health to cast. Grants 0.7 / 1.4 / 2.1 / 2.8 Health Regeneration.\n\nShoot 8 projectiles in a star pattern, each dealing 10 / 18 / 26 / 34 + 1 / 1.1 / 1.2 / 1.3% of your Max Health as Magic Damage, reduced by 10% per projectile after the first, and applying a stacking -0.5 Magic Armor and -2% Movement Speed debuff for 3 seconds to enemies they pass through, then remaining there for 2 seconds, after which they return, dealing damage and applying debuffs again."
+  },
+  {
+   "id": "ability:Ability_AmunRa2:name",
+   "en": "Burning Star"
+  },
+  {
+   "id": "ability:Ability_AmunRa3:desc",
+   "en": "Grants 0.7 / 1.4 / 2.1 / 2.8 Health Regeneration.\n\nWhenever you take damage, you deal up to 20 / 30 / 40 / 50 Magic Damage per second to nearby enemy units, based on the amount of damage taken. Gradually removed after not taking damage for 4 seconds.\n\nStaff of the Master: When fully charged, fire a single Burning Star Projectile at a random nearby enemy at a pace of 1 projectile per 1.5 seconds, prioritizing heroes."
+  },
+  {
+   "id": "ability:Ability_AmunRa3:name",
+   "en": "Ashes to Ashes"
+  },
+  {
+   "id": "ability:Ability_AmunRa4:desc",
+   "en": "On death, spend up to 50% of your Max Mana to revive, restoring up to 80% of Max Health based on the percentage of Mana spent. You deal 10 / 15 / 20% extra damage for 10 seconds after reviving."
+  },
+  {
+   "id": "ability:Ability_AmunRa4:name",
+   "en": "Pyroclasmic Rebirth"
+  },
+  {
+   "id": "hero:amun-ra:lore",
+   "en": "The corrupted disciples of Sol harnessed the errant energies of the sun, and from that culmination of twisted nether emerged the ancient daemon god Amun-Ra, abomination of all that is light and holy. Fused together by black fire and fury, this immortal construct threatens to raze the lands with every burning step, defiling everything he touches with heretical fervor."
+  },
+  {
+   "id": "hero:amun-ra:name",
+   "en": "Amun-Ra"
+  },
+  {
+   "id": "ability:Ability_Gunblade1:desc",
+   "en": "Fire 3 Crippling Slugs in a cone at target direction. Enemies hit take 90 / 150 / 210 / 270 Physical Damage and their Movement Speed is slowed by 15 / 20 / 25 / 30%."
+  },
+  {
+   "id": "ability:Ability_Gunblade1:name",
+   "en": "Crippling Slugs"
+  },
+  {
+   "id": "ability:Ability_Gunblade2:desc",
+   "en": "Invoke a Demonic Shield that absorbs Damage equal to 60 / 100 / 140 / 180 + (0.75 / 1 / 1.25 / 1.5 * Agility).\n\nIt lasts 8 / 9 / 10 / 11 seconds and grants 20 / 40 / 60 / 80 Movement Speed while active. Can be activated while Stunned or Silenced when this skill is level 4."
+  },
+  {
+   "id": "ability:Ability_Gunblade2:name",
+   "en": "Demonic Shield"
+  },
+  {
+   "id": "ability:Ability_Gunblade3:desc",
+   "en": "Toggle to swap to Melee Mode.\n\nGrants bonus Attack Damage of up to 20 / 30 / 40 / 50% of your Base Damage based on your proximity to enemy heroes.\n\nIf you are within 200 units of your target, instead you gain +30 / 45 / 60 / 75% Bonus Base Damage and True Strike ( half Bonus Damage when attacking creeps), and your attacks are treated as Melee Attacks."
+  },
+  {
+   "id": "ability:Ability_Gunblade3:name",
+   "en": "Lethal Range"
+  },
+  {
+   "id": "ability:Ability_Gunblade4:desc",
+   "en": "Grapple to an enemy hero, Attaching Yourself and Restraining them for 4 / 5 / 6 seconds, dealing 150 / 250 / 350 Physical Damage and applying a 1 Second Stun and a -3 / 5 / 7 Armor debuff to them for 8 seconds. Grappled target deals 25% less damage to you.\n\nYou may activate this skill again to remove the grapple.\n\nStaff of the Master: Fears all enemies in a 650 radius for 1.5 seconds when reaching the target and applies the same debuff of the main target to all of them. They also deal 25% less damage to you."
+  },
+  {
+   "id": "ability:Ability_Gunblade4:name",
+   "en": "Grappling Shot"
+  },
+  {
+   "id": "hero:gunblade:lore",
+   "en": "All he had known, all he had loved-- killed by the wild beasts. He could hear his own screams echoing in his ears as he dropped to his knees and drew his blade. Driven by madness, he began to carve a cursed symbol into his own flesh. Pain was forgotten and only revenge filled his mind. Soon, the symbol was complete and, bathed in his own rage-filled blood, a bargain was struck. The warrior's wish would be granted. He would be given the power that he so desired and the opportunity to exact his revenge. The now-cursed warrior was given two hell-forged firearms and was reborn as Gunblade, Hell's Ranger. Once a Lawman, now the Sheriff of the Damned."
+  },
+  {
+   "id": "hero:gunblade:name",
+   "en": "Gunblade"
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest1:desc",
+   "en": "Use your influence over the forest to buff an allied unit or structure, providing 3 / 4 / 5 / 6 Health Regeneration and Armor and Camouflage (1 second fade time Invisibility with +10% Movement Speed) for 15 / 30 / 45 / 60 seconds. Invisibility only lasts as long as they are near a tree.\n\nThe next attack will apply a 1.25 / 1.5 / 1.75 / 2 second Root and deal 70 Magic Damage per second if the unit with Camouflage attacks out of stealth."
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest1:name",
+   "en": "Nature's Guidance"
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest2:desc",
+   "en": "Link your mind with nearby trees, bringing 4 of them to life. Animated Trees have 18 / 22 / 26 / 30 Attack Damage, 390 / 460 / 530 / 600 Health, and 300 Movement Speed plus 1.75 per hero level. This ability allows you to have up to 4 Animated Trees.\n\nAnimated Trees are considered trees for all of your abilities."
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest2:name",
+   "en": "Animate Forest"
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest3:desc",
+   "en": "Gain 5 / 10 / 15 / 20 Attack Speed per Animated Tree within a 900 radius, up to 25 / 50 / 75 / 100.\n\nYour attacks have a 20% chance to spawn a Minor Animated Tree for 20 seconds (40% less likely per spawned tree), or 100% versus stationary heroes. They have 170 / 205 / 240 / 275 Health, 18 / 22 / 26 / 30 Attack Damage, and 300 Movement Speed plus 1.75 per hero level.\n\nIllusions have 33% of the original proc chance.\n\nStaff of the Master grants an active ability that enchants a tree, granting 800 Clearvision around the area."
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest3:name",
+   "en": "Strength in Numbers"
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest4:desc",
+   "en": "Call upon the roots in the ground to Immobilize, Disarm, and inflict 125 Magic Damage per second on nearby enemies for 2 / 3 / 4 seconds, also stuns everyone hit for 0.5 seconds. You gain unitwalking for the duration.\n\nEffect also emanates from all of your nearby Animated Trees.\n\nStaff of the Master spawns 3 Animated Trees next to each enemy hero hit for 40 seconds."
+  },
+  {
+   "id": "ability:Ability_KeeperOfTheForest4:name",
+   "en": "Root"
+  },
+  {
+   "id": "hero:keeper-of-the-forest:lore",
+   "en": "An ancient protector of the forest, the Keeper fights to save the lush lands of Newerth he has tended to his whole long life. Possessing a spiritual link to the trees, the Keeper has the ability to see what they see, be hidden amongst them, and even use them as brutal weapons to aid him in battle."
+  },
+  {
+   "id": "hero:keeper-of-the-forest:name",
+   "en": "Keeper of the Forest"
+  },
+  {
+   "id": "ability:Ability_Engineer1:desc",
+   "en": "Throw your Keg at target location, dealing 80 / 150 / 220 / 290 Magic Damage and a 1.6 / 1.9 / 2.2 / 2.5 second Stun in an area around that position.\n\nUnits hit with this ability are pushed away from the impact. You can be pushed, but not damaged or Stunned."
+  },
+  {
+   "id": "ability:Ability_Engineer1:name",
+   "en": "The Keg"
+  },
+  {
+   "id": "ability:Ability_Engineer2:desc",
+   "en": "Deploy a Steam Turret at target location that deals 26 / 44 / 62 / 80 Physical Damage per hit. The Turret has 450 / 475 / 500 / 525 Attack Range and inherits your Inventory and 50% of the Attack Speed granted by Agility from you.\n\nSteam Turret is unaffected by all sources of heals, Health or Mana Regeneration.\n\nSteam Turret dies in 3 hits from melee heroes, Bosses and enemy buildings ( 6 from ranged heroes and 12 hits from other units) and does not aggro Lane Creeps. Its Health regenerates to full after not taking damage for 4 seconds.\n\nYou can destroy your own turret by attacking it."
+  },
+  {
+   "id": "ability:Ability_Engineer2:name",
+   "en": "Steam Turret"
+  },
+  {
+   "id": "ability:Ability_Engineer3:desc",
+   "en": "Apply Overdrive to yourself for 4 / 6 / 8 / 10 seconds. While active, gains 25 Attack Speed per second until the end of the effect. During the effect, nearby towers and turrets receive the bonus too."
+  },
+  {
+   "id": "ability:Ability_Engineer3:name",
+   "en": "Overdrive"
+  },
+  {
+   "id": "ability:Ability_Engineer4:desc",
+   "en": "Create an Energy Field around you that deals 50 / 75 / 100 Magic Damage per second for 6 / 8 / 10 seconds with a Modulator at its center.\n\nEnemies who enter or exit the Field have their Buffs purged, take 100 true damage and get a 2 second Silence and Perplex with a tapering 100% Movement Speed Slow.\n\nKilling the Modulator stops the Energy Field.\n\nStaff of the Master: Energy Field can now be thrown up to 800 units away. Energy Field now procs its effects immediately upon spawning. Now also deals 1.5% of the enemy hero's Max Health per second as Magic Damage."
+  },
+  {
+   "id": "ability:Ability_Engineer4:name",
+   "en": "Energy Field"
+  },
+  {
+   "id": "hero:engineer:lore",
+   "en": "The Engineer is a man driven by more than mere eccentricity. Once a humble, hard-drinking builder in the Legion, he came to master all manner of machines. Wielding a blunderbuss of his own design and hoisting ale and a veritable armory on his back, he is a strange but impressive sight on the battlefield."
+  },
+  {
+   "id": "hero:engineer:name",
+   "en": "Engineer"
+  },
+  {
+   "id": "ability:Ability_Nomad1:desc",
+   "en": "Envelop yourself in a Sandstorm for 4 seconds, granting all Allies within 8 / 12 / 16 / 20% Movement Speed and invisibility with a 0.5 second fade time. Enemies lose -15 / -20 / -25 / -30% Movement Speed."
+  },
+  {
+   "id": "ability:Ability_Nomad1:name",
+   "en": "Sandstorm"
+  },
+  {
+   "id": "ability:Ability_Nomad2:desc",
+   "en": "Grants True Strike and Mirage Strike, which have their cooldowns reset upon a nearby enemy death.\n\n- True Strike: Charge at target enemy with 600 Movement Speed, dealing 80 / 120 / 160 / 200 Bonus Attack Damage and adding 20 / 40 / 60 / 80 Attack Speed for 3 seconds on impact.\n\n- Mirage Strike: Send an illusion at target enemy while you go invisible for 3 seconds, dealing 40 / 60 / 80 / 100 Bonus Attack Damage on impact.\n\nStaff of the Master: grants Magic Immunity to Nomad/the illusion and increases the duration of the buffs provided to Nomad. Also allows Nomad to teleport to the Mirage Strike illusion."
+  },
+  {
+   "id": "ability:Ability_Nomad2:name",
+   "en": "Mirage Strike"
+  },
+  {
+   "id": "ability:Ability_Nomad3:desc",
+   "en": "Grants your next attack a critical of up to 1.3 / 1.6 / 1.9 / 2.2x, based on the number of charges of up to a 100. Attacking creeps only spends half the charges.\n\nYou gain a charge for every 10 distance traveled. If you have less than 20 charges, attacking grants 25."
+  },
+  {
+   "id": "ability:Ability_Nomad3:name",
+   "en": "Wanderer"
+  },
+  {
+   "id": "ability:Ability_Nomad4:desc",
+   "en": "Enter a state of ascension for 1 second. If struck by an attack or spell during this state, counterattack with a massive shockwave, inflicting 2 seconds Stun and 250 / 450 / 650 Magic Damage.\n\nDispels stuns and debuffs when the shockwave is released.\n\nGain 25% Damage Reduction for 5 seconds when the state of ascension expires, increased by 5% for each debuff purged."
+  },
+  {
+   "id": "ability:Ability_Nomad4:name",
+   "en": "Edge Counter"
+  },
+  {
+   "id": "hero:nomad:lore",
+   "en": "The battle-hardened hunter of a hundred clashes first appeared on a dusky eve, a lone messenger and executioner to the Legion from vast desert wastes. Rumored to serve no one, and not unlike the very Sand Wraith he hunts, the Nomad's stern and offsetting demeanor has yet to gain him the trust of Legion soldiers. Nonetheless, his eagle-like reflexes and the swiftness with which he swings his gargantuan blade have made believers of heathens yet."
+  },
+  {
+   "id": "hero:nomad:name",
+   "en": "Nomad"
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant1:desc",
+   "en": "Charge in target direction, dealing 80 / 140 / 200 / 260 Magic Damage and a 1.25 / 1.5 / 1.75 / 2 second Stun to enemy units.\n\nNon-hero units hit will be shot forward, acting as projectiles that deal 12 / 16 / 20 / 24 Magic Damage and a 1.25 / 1.5 / 1.75 / 2 second Stun to enemy heroes.\n\nStaff of the Master: reduces cooldown by 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant1:name",
+   "en": "Trample"
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant2:desc",
+   "en": "Unleash a salvo of water pulses in front of you every second for 4 seconds.\n\nDamage from each pulse starts at 30 / 40 / 50 / 60 Magic Damage and deals an additional 5 / 10 / 15 / 20 Magic damage every second. Max total Magic Damage of 200 / 300 / 400 / 500.\n\nStaff of the Master reduces cooldown by 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant2:name",
+   "en": "Obliterate"
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant3:desc",
+   "en": "Whenever you receive non-DoT Physical Damage from an enemy within radius, you deal Physical Damage to the attacker equal to 20 / 30 / 40 / 50% of your Strength (2x to non-hero units, 0.33x power from illusions).\n\nAttackers also have -30 / 40 / 50 / 60% Healing Received for 0.1 seconds upon attacking you. Gain 5 / 10 / 15 / 20 Health Regeneration per second for 2 seconds upon receiving damage from the front.\n\nStaff of the Master: increases your Strength by 2 for 24 seconds whenever you deal damage to an enemy hero with Trample, Obliterate or Dreams of Madness. This effect stacks, but each stack has a separate timer."
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant3:name",
+   "en": "Maddening Revenge"
+  }
+ ],
+ "count": 88,
+ "chars": 17826
+}

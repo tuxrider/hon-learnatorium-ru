@@ -1,0 +1,12 @@
+{
+ "path": "/ru/learnatorium/heroes",
+ "pages": [
+  975
+ ],
+ "inline": {
+  "renderYear": 2026
+ },
+ "files": {
+  "gamedata": "/assets/gamedata-fd402de4803b.json"
+ }
+}

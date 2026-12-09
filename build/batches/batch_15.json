@@ -1,0 +1,1311 @@
+{
+ "batch": 15,
+ "segments": [
+  {
+   "id": "itemtip:Item_SandScepter:1775",
+   "en": "Ally target (or self): dispels debuffs and grants +40% Movement Speed for 1.5 seconds.\n\nEnemy target: dispels buffs and Immobilizes for 1.5 seconds. Target is also Revealed and Sighted."
+  },
+  {
+   "id": "item:Item_NihilCrystal:desc",
+   "en": "Upon taking an instance of a 60+ Spell Damage from an enemy, regenerate 40 Health and 20 Mana over 10 seconds."
+  },
+  {
+   "id": "item:Item_NihilCrystal:flavor",
+   "en": "A crystal that seemingly resists spell damage."
+  },
+  {
+   "id": "item:Item_NihilCrystal:name",
+   "en": "Nihil Crystal"
+  },
+  {
+   "id": "itemtip:Item_NihilCrystal:1648",
+   "en": "Sustain upon taking Spell Damage.\n+0.5 Mana Regeneration"
+  },
+  {
+   "id": "item:Item_Glowstone:flavor",
+   "en": "The product of a failed attempt to control and stabilize its energies, a Glowstone gives greater Health and magical power to anyone who holds one. &quot;May all failures be so fruitful,&quot; as the alchemist says."
+  },
+  {
+   "id": "item:Item_Glowstone:name",
+   "en": "Glowstone"
+  },
+  {
+   "id": "item:Item_BolsteringArmband:flavor",
+   "en": "Bestowed by King Maliken--before he was corrupted--to his most trusted captains, Bolstering Armbands bestow strength to any who wears them, and a confidence in the righteousness of one's cause."
+  },
+  {
+   "id": "item:Item_BolsteringArmband:name",
+   "en": "Bolstering Armband"
+  },
+  {
+   "id": "itemtip:Item_BolsteringArmband:1245",
+   "en": "+6 Strength"
+  },
+  {
+   "id": "item:Item_Ringmail:flavor",
+   "en": "Ringmail was for years the standard armor issued to soldiers in the Legion of Man. So much of it abounds in Newerth that it can be found in sizes large enough to accommodate even massive beasts and daemons."
+  },
+  {
+   "id": "item:Item_Ringmail:name",
+   "en": "Ringmail"
+  },
+  {
+   "id": "itemtip:Item_Ringmail:1761",
+   "en": "+4 Armor"
+  },
+  {
+   "id": "item:Item_Punchdagger:flavor",
+   "en": "An old mercenary saying warns that one can bring a Punchdagger to a bar, but not to a battlefield. Though they inflict more damage than bare fists, they are hardly the most dangerous of weapons."
+  },
+  {
+   "id": "item:Item_Punchdagger:name",
+   "en": "Punchdagger"
+  },
+  {
+   "id": "itemtip:Item_Punchdagger:1731",
+   "en": "+9 Attack Damage"
+  },
+  {
+   "id": "item:Item_Slayer:flavor",
+   "en": "These double-bladed Axes favored by Hellbourne warriors have been given the common name Charred, an ugly old word for an ugly old weapon. All the same, Slayers are quite powerful and can make short work of an enemy."
+  },
+  {
+   "id": "item:Item_Slayer:name",
+   "en": "Slayer"
+  },
+  {
+   "id": "item:Item_HarkonsBlade:desc",
+   "en": "While active: changes Attack Damage type to Magic at the cost of 50 mana per attack. Attacks also apply Harkon's Blade to the target for 5 seconds."
+  },
+  {
+   "id": "item:Item_HarkonsBlade:flavor",
+   "en": "When active, transforms your attacks into Magic Damage."
+  },
+  {
+   "id": "item:Item_HarkonsBlade:name",
+   "en": "Harkon's Blade"
+  },
+  {
+   "id": "item:Item_Lifetube:flavor",
+   "en": "A specialized device for restoring the Health of its host, the Lifetube accelerates its wearer's metabolic processes, drastically increasing the rate at which one's wounds close and bones mend."
+  },
+  {
+   "id": "item:Item_Lifetube:name",
+   "en": "Lifetube"
+  },
+  {
+   "id": "itemtip:Item_Lifetube:1579",
+   "en": "+4.5 Health/s"
+  },
+  {
+   "id": "item:Item_GoldenApple:desc",
+   "en": "Consumable."
+  },
+  {
+   "id": "item:Item_GoldenApple:flavor",
+   "en": "A perfectly preserved golden apple from ancient times."
+  },
+  {
+   "id": "item:Item_GoldenApple:name",
+   "en": "Golden Apple"
+  },
+  {
+   "id": "itemtip:Item_GoldenApple:1455",
+   "en": "On use, instantly heals 75 Health.\n+1.5 Attack Damage\nNon-stackable & non-shareable"
+  },
+  {
+   "id": "itemtip:Item_GoldenApple:1456",
+   "en": "Instantly heals 75 Health to self."
+  },
+  {
+   "id": "itemtip:Item_GoldenApple:1457",
+   "en": "+1.5 Attack Damage"
+  },
+  {
+   "id": "item:Item_ApprenticesRobe:flavor",
+   "en": "Apprentice's Robes are ornamented with mystic runes that help remind the wearer of certain important rituals and thus lend him the air of greater intelligence than he may personally possess.\"\\t"
+  },
+  {
+   "id": "item:Item_ApprenticesRobe:name",
+   "en": "Apprentice's Robe"
+  },
+  {
+   "id": "item:Item_Steamstaff:flavor",
+   "en": "Hissing and spraying steam in all directions, Steamstaves are loud and ungainly things that nevertheless pack an impressive wallop and move with extra speed due to their interesting mechanics."
+  },
+  {
+   "id": "item:Item_Steamstaff:name",
+   "en": "Steamstaff"
+  },
+  {
+   "id": "item:Item_ShamansHeaddress:flavor",
+   "en": "Adorned with the feathers of the six holy birds of the Beast Horde, a Shaman's Headdress bestows mystic protection while simultaneously revitalizing the wearer and mending his wounds."
+  },
+  {
+   "id": "item:Item_ShamansHeaddress:name",
+   "en": "Shaman's Headdress"
+  },
+  {
+   "id": "item:Item_Manatube:flavor",
+   "en": "A specialized device for enhancing the magical energy of its host, the Manatube infuses its wearer with power drawn from Newerth's ley lines, increasing the rate at which one recovers Mana."
+  },
+  {
+   "id": "item:Item_Manatube:name",
+   "en": "Manatube"
+  },
+  {
+   "id": "item:Item_FauxBow:desc",
+   "en": "Grants 100 Attack Range to ranged heroes and 50 Attack Range to melee heroes."
+  },
+  {
+   "id": "item:Item_FauxBow:flavor",
+   "en": "Is this bow real, or faux?"
+  },
+  {
+   "id": "item:Item_FauxBow:name",
+   "en": "Faux Bow"
+  },
+  {
+   "id": "itemtip:Item_FauxBow:1372",
+   "en": "Grants Agility and AS. Grants ranged heroes Attack Range."
+  },
+  {
+   "id": "itemtip:Item_FauxBow:1373",
+   "en": "+4 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_FauxBow:1374",
+   "en": "+6 Agility"
+  },
+  {
+   "id": "item:Item_Warhammer:flavor",
+   "en": "Blunt, brute damage is the goal of Warhammers, and though they are hardly fine in their craftsmanship, they have done well in the service of Beast shamans and others for centuries."
+  },
+  {
+   "id": "item:Item_Warhammer:name",
+   "en": "Warhammer"
+  },
+  {
+   "id": "item:Item_Quickblade:flavor",
+   "en": "A short dagger suited to rapid stabbing, Quickblades so accustom their wielders to speedy attack that a soldier carrying one finds himself significantly more agile in all things."
+  },
+  {
+   "id": "item:Item_Quickblade:name",
+   "en": "Quickblade"
+  },
+  {
+   "id": "item:Item_PhoenixEgg:desc",
+   "en": "Upon death, if the Egg survives for 6 seconds, you will revive with full health and mana.\n\nThe Egg can be destroyed by enemy hero attacks.\n\nObtained by slaying the Phoenix."
+  },
+  {
+   "id": "item:Item_PhoenixEgg:name",
+   "en": "Phoenix Egg"
+  },
+  {
+   "id": "ability:Ability_Kongor3:desc",
+   "en": "Grants 5% Health Regeneration per second (disabled for 10 seconds upon being attacked).\n\nWhen not on cooldown, blocks the next targeted spell and goes on cooldown."
+  },
+  {
+   "id": "ability:Ability_Kongor3:name",
+   "en": "Null Stone (Kongor)"
+  },
+  {
+   "id": "item:Item_CorruptedSword:flavor",
+   "en": "Can be consumed to permanently gain damage."
+  },
+  {
+   "id": "item:Item_CorruptedSword:name",
+   "en": "Corrupted Sword"
+  },
+  {
+   "id": "itemtip:Item_CorruptedSword:1288",
+   "en": "Double-activate (or target self) to consume this item and permanently gain 35 damage. This effect stacks."
+  },
+  {
+   "id": "itemtip:Item_CorruptedSword:1289",
+   "en": "+70 Attack Damage"
+  },
+  {
+   "id": "item:Item_Phoenix_ItemToken:desc",
+   "en": "Grants the hero an item from a pool of items. The higher the number of charges, the higher tier the item will be.\n\nCannot be used if the main inventory is full."
+  },
+  {
+   "id": "item:Item_Phoenix_ItemToken:name",
+   "en": "Phoenix Item Token"
+  },
+  {
+   "id": "item:Item_ObsidianBell:desc",
+   "en": "This item contains a Magic Armor Penetration and Spell Amplification modifier, which do not stack."
+  },
+  {
+   "id": "item:Item_ObsidianBell:flavor",
+   "en": "60% Magic Armor Penetration\n+18% Spell Amplification"
+  },
+  {
+   "id": "item:Item_ObsidianBell:name",
+   "en": "Obsidian Bell"
+  },
+  {
+   "id": "itemtip:Item_ObsidianBell:1671",
+   "en": "+0 Magic Armor"
+  },
+  {
+   "id": "item:Item_Broadsword:flavor",
+   "en": "Particularly popular among the savage barbarians strong enough to wield two at once, Broadswords are common but deadly blades found across Newerth."
+  },
+  {
+   "id": "item:Item_Broadsword:name",
+   "en": "Broadsword"
+  },
+  {
+   "id": "itemtip:Item_Broadsword:1264",
+   "en": "+18 Attack Damage"
+  },
+  {
+   "id": "item:Item_Hypercrown:desc",
+   "en": "Casts Chain Lightning every 3rd attack."
+  },
+  {
+   "id": "item:Item_Hypercrown:flavor",
+   "en": "Lightning Modifier\nChain Lightning\nElectric Jolt buff"
+  },
+  {
+   "id": "item:Item_Hypercrown:name",
+   "en": "Hypercrown"
+  },
+  {
+   "id": "itemtip:Item_Hypercrown:1513",
+   "en": "Applies Charged Up to target ally hero for 20 seconds."
+  },
+  {
+   "id": "itemtip:Item_Hypercrown:1514",
+   "en": "+100 Attack Speed"
+  },
+  {
+   "id": "item:Item_BeltOfVitality:desc",
+   "en": "This item contains a Stun & Debuff Resistance Modifier which does not stack."
+  },
+  {
+   "id": "item:Item_BeltOfVitality:flavor",
+   "en": "Stun & Debuff Resistance Modifier.\n200 health, 8 health regen"
+  },
+  {
+   "id": "item:Item_BeltOfVitality:name",
+   "en": "Belt Of Vitality"
+  },
+  {
+   "id": "itemtip:Item_BeltOfVitality:1226",
+   "en": "+3 Health/s"
+  },
+  {
+   "id": "item:Item_Beastheart:flavor",
+   "en": "Ripped from some mighty Beast warrior, Beasthearts are daemonic items that grant greater life to one who bloodies his hands with them."
+  },
+  {
+   "id": "item:Item_Beastheart:name",
+   "en": "Beastheart"
+  },
+  {
+   "id": "itemtip:Item_Beastheart:1216",
+   "en": "+230 Max Health"
+  },
+  {
+   "id": "item:Item_Hellflower:name",
+   "en": "Hellflower"
+  },
+  {
+   "id": "itemtip:Item_Hellflower:1484",
+   "en": "Cast to Silence, Perplex & increase Damage Dealt against an enemy"
+  },
+  {
+   "id": "itemtip:Item_Hellflower:1485",
+   "en": "Applies Hellflower to target for 5 seconds."
+  },
+  {
+   "id": "itemtip:Item_Hellflower:1486",
+   "en": "+35 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_Hellflower:1487",
+   "en": "+100% Mana Regeneration"
+  },
+  {
+   "id": "item:Item_Halberd:flavor",
+   "en": "Halberds are mighty polearms, and while every blow from one is quite dangerous, on occasion they will deliver truly fearful attacks on an enemy."
+  },
+  {
+   "id": "item:Item_Halberd:name",
+   "en": "Halberd"
+  },
+  {
+   "id": "item:Item_WindWhistle:desc",
+   "en": "Movement Speed bonus from this item does not stack with itself."
+  },
+  {
+   "id": "item:Item_WindWhistle:flavor",
+   "en": "When you need a small burst of speed"
+  },
+  {
+   "id": "item:Item_WindWhistle:name",
+   "en": "Wind Whistle"
+  },
+  {
+   "id": "itemtip:Item_WindWhistle:1942",
+   "en": "15 Movement Speed"
+  },
+  {
+   "id": "itemtip:Item_WindWhistle:1943",
+   "en": "+15 Movement Speed"
+  },
+  {
+   "id": "item:Item_MightyBlade:flavor",
+   "en": "Mighty Blades are technologically enhanced polearms that are useful primarily for granting improved strength to whomever holds them."
+  },
+  {
+   "id": "item:Item_MightyBlade:name",
+   "en": "Mighty Blade"
+  },
+  {
+   "id": "item:Item_PowerSupply:flavor",
+   "en": "Allows the wielder to absorb Health and Mana from enemy spellcasts."
+  },
+  {
+   "id": "item:Item_PowerSupply:name",
+   "en": "Power Supply"
+  },
+  {
+   "id": "itemtip:Item_PowerSupply:1714",
+   "en": "Restores 10 Health and 15 Mana per charge. Maximum of 15 charges."
+  },
+  {
+   "id": "item:Item_Platemail:flavor",
+   "en": "A beautiful work of craftsmanship and a boon to any warrior fortunate enough to afford it, Platemail is the pinnacle of mundane armor."
+  },
+  {
+   "id": "item:Item_Platemail:name",
+   "en": "Platemail"
+  },
+  {
+   "id": "item:Item_Warpcleft:flavor",
+   "en": "A fissure in reality itself, the Warpcleft distorts time around whoever holds one, allowing him to attack at incredible speeds."
+  },
+  {
+   "id": "item:Item_Warpcleft:name",
+   "en": "Warpcleft"
+  },
+  {
+   "id": "item:Item_BarbedArmor:flavor",
+   "en": "Activate to return pre-mitigated damage to attackers."
+  },
+  {
+   "id": "item:Item_BarbedArmor:name",
+   "en": "Barbed Armor"
+  },
+  {
+   "id": "itemtip:Item_BarbedArmor:1206",
+   "en": "Applies Barbed to self for 4 seconds."
+  },
+  {
+   "id": "itemtip:Item_BarbedArmor:1207",
+   "en": "+15 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_BarbedArmor:1208",
+   "en": "+12 Strength"
+  },
+  {
+   "id": "item:Item_SorceryBoots:flavor",
+   "en": "When activated, replenishes 160 mana to self and nearby allies."
+  },
+  {
+   "id": "item:Item_SorceryBoots:name",
+   "en": "Sorcery Boots"
+  },
+  {
+   "id": "itemtip:Item_SorceryBoots:1819",
+   "en": "Replenishes 160 Mana to self and allies in radius."
+  },
+  {
+   "id": "item:Item_TemporalBeads:desc",
+   "en": "This item contains an Ability Cooldown Reduction Modifier which does not stack."
+  },
+  {
+   "id": "item:Item_TemporalBeads:flavor",
+   "en": "Cooldown Reduction"
+  },
+  {
+   "id": "item:Item_TemporalBeads:name",
+   "en": "Temporal Beads"
+  },
+  {
+   "id": "itemtip:Item_TemporalBeads:1877",
+   "en": "+125 Max Mana"
+  },
+  {
+   "id": "item:Item_VoidTalisman:flavor",
+   "en": "Activation Modifier\nGrants physical immunity but Disarms yourself."
+  },
+  {
+   "id": "item:Item_VoidTalisman:name",
+   "en": "Void Talisman"
+  },
+  {
+   "id": "itemtip:Item_VoidTalisman:1912",
+   "en": "Applies Void Talisman to self for 4 seconds."
+  },
+  {
+   "id": "item:Item_SymbolOfRage:flavor",
+   "en": "Lifesteal Modifier\nUse to temporarily grant massive lifesteal."
+  },
+  {
+   "id": "item:Item_SymbolOfRage:name",
+   "en": "Symbol of Rage"
+  },
+  {
+   "id": "itemtip:Item_SymbolOfRage:1870",
+   "en": "Applies Symbolic Rage to self for 3.5 seconds."
+  },
+  {
+   "id": "heading:Activation",
+   "en": "Activation"
+  },
+  {
+   "id": "heading:Passive Bonuses",
+   "en": "Passive Bonuses"
+  },
+  {
+   "id": "role:Carry",
+   "en": "Carry"
+  },
+  {
+   "id": "role:Hard Support",
+   "en": "Hard Support"
+  },
+  {
+   "id": "role:Jungle",
+   "en": "Jungle"
+  },
+  {
+   "id": "role:Mid",
+   "en": "Mid"
+  },
+  {
+   "id": "role:Offlane",
+   "en": "Offlane"
+  },
+  {
+   "id": "role:Soft Support",
+   "en": "Soft Support"
+  },
+  {
+   "id": "role:Solo Offlane",
+   "en": "Solo Offlane"
+  },
+  {
+   "id": "tag:cc",
+   "en": "cc"
+  },
+  {
+   "id": "tag:magic",
+   "en": "magic"
+  },
+  {
+   "id": "tag:muc",
+   "en": "muc"
+  },
+  {
+   "id": "tag:physical",
+   "en": "physical"
+  },
+  {
+   "id": "tag:protective",
+   "en": "protective"
+  },
+  {
+   "id": "tag:tank",
+   "en": "tank"
+  },
+  {
+   "id": "item:Item_SpellShards:flavor",
+   "en": "+2 Magic Armor Penetration\n+12% Spell Amplification"
+  },
+  {
+   "id": "item:Item_SpellShards:name",
+   "en": "Spellshards"
+  },
+  {
+   "id": "itemtip:Item_SpellShards:1830",
+   "en": "+8 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_SpellShards:1831",
+   "en": "+75% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:Item_SpellShards:1832",
+   "en": "+2 Magic Armor"
+  },
+  {
+   "id": "item:Item_PegasusBoots:flavor",
+   "en": "Movement Modifier\n125 Movement Speed. Use to teleport to units and buildings."
+  },
+  {
+   "id": "item:Item_PegasusBoots:name",
+   "en": "Pegasus Boots"
+  },
+  {
+   "id": "itemtip:Item_PegasusBoots:1680",
+   "en": "+125 Movement Speed"
+  },
+  {
+   "id": "item:Item_PostHaste:flavor",
+   "en": "Movement Modifier\n90 Movement Speed. Use to teleport to units and buildings."
+  },
+  {
+   "id": "item:Item_PostHaste:name",
+   "en": "Post Haste"
+  },
+  {
+   "id": "itemtip:Item_PostHaste:1711",
+   "en": "+90 Movement Speed"
+  },
+  {
+   "id": "item:Item_Searinglight:flavor",
+   "en": "Firebrand, M.Lifesteal, Searing Modifier\nApplies stacking Magic DoT on attacks"
+  },
+  {
+   "id": "item:Item_Searinglight:name",
+   "en": "Searing Light"
+  },
+  {
+   "id": "item:Item_Striders:flavor",
+   "en": "Movement Modifier\n55 Movement Speed. Additional non-combat speed and regen."
+  },
+  {
+   "id": "item:Item_Striders:name",
+   "en": "Striders"
+  },
+  {
+   "id": "item:Item_IronShield:flavor",
+   "en": "Grants a 100% chance to block a small amount of hero damage."
+  },
+  {
+   "id": "item:Item_IronShield:name",
+   "en": "Iron Shield"
+  },
+  {
+   "id": "itemtip:Item_IronShield:1552",
+   "en": "+8 Agility"
+  },
+  {
+   "id": "item:Item_EtherJewel:flavor",
+   "en": "An aquamarine jewel with dormant ether energy within it."
+  },
+  {
+   "id": "item:Item_EtherJewel:name",
+   "en": "Ether Jewel"
+  },
+  {
+   "id": "itemtip:Item_EtherJewel:1368",
+   "en": "+100 Max Mana"
+  },
+  {
+   "id": "item:Item_BloodRuby:flavor",
+   "en": "A shimmery ruby with a glow resembling that of ancient blood."
+  },
+  {
+   "id": "item:Item_BloodRuby:name",
+   "en": "Blood Ruby"
+  },
+  {
+   "id": "item:Item_TrinketOfRestoration:flavor",
+   "en": "2 Health Regeneration"
+  },
+  {
+   "id": "item:Item_TrinketOfRestoration:name",
+   "en": "Trinket of Restoration"
+  },
+  {
+   "id": "itemtip:Item_TrinketOfRestoration:1892",
+   "en": "+2 Health/s"
+  },
+  {
+   "id": "item:Item_Voltstone:desc",
+   "en": "Casts Chain Lightning every 4th attack."
+  },
+  {
+   "id": "item:Item_Voltstone:name",
+   "en": "Voltstone"
+  },
+  {
+   "id": "item:Item_MajorTotem:flavor",
+   "en": "4 Strength\n4 Agility\n4 Intelligence"
+  },
+  {
+   "id": "item:Item_MajorTotem:name",
+   "en": "Major Totem"
+  },
+  {
+   "id": "item:Item_SnakeBracelet:flavor",
+   "en": "Evasion Modifier\n15% Evasion"
+  },
+  {
+   "id": "item:Item_SnakeBracelet:name",
+   "en": "Snake Bracelet"
+  },
+  {
+   "id": "item:Item_PerpetualCogwheel:flavor",
+   "en": "150% Mana Regeneration"
+  },
+  {
+   "id": "item:Item_PerpetualCogwheel:name",
+   "en": "Perpetual Cogwheel"
+  },
+  {
+   "id": "item:Item_FluffyFletchingArrows:name",
+   "en": "Fluffy's Fletching Arrows\\n^vTier III^*"
+  },
+  {
+   "id": "item:Item_FluffyFleetingFeather:name",
+   "en": "Fluffy's Fleeting Feather\\n^vTier I^*"
+  },
+  {
+   "id": "item:Item_HelmOfTheFirelands:name",
+   "en": "Helm of the Firelands\\n^vTier IV^*"
+  },
+  {
+   "id": "item:Item_PickledBrain:flavor",
+   "en": "200 Mana"
+  },
+  {
+   "id": "item:Item_PickledBrain:name",
+   "en": "Pickled Brain"
+  },
+  {
+   "id": "itemtip:Item_PickledBrain:1697",
+   "en": "+200 Max Mana"
+  },
+  {
+   "id": "item:Item_EmberstoneBracers:name",
+   "en": "Emberstone Bracers\\n^vTier II^*"
+  },
+  {
+   "id": "item:Item_FlamekeeperOath:name",
+   "en": "Flamekeeper's Oath\\n^vTier II^*"
+  },
+  {
+   "id": "item:Item_HolyHandGrenade:name",
+   "en": "Holy Hand Grenade\\n^vTier III^*"
+  },
+  {
+   "id": "ability:Ability_BlitzMode_MassTeleport:name",
+   "en": "Ability_BlitzMode_MassTeleport"
+  },
+  {
+   "id": "ability:Ability_BlitzMode_TeleportOut:name",
+   "en": "Ability_BlitzMode_TeleportOut"
+  },
+  {
+   "id": "ability:Ability_Crazy_Hunter_Ability1:name",
+   "en": "Ability_Crazy_Hunter_Ability1"
+  },
+  {
+   "id": "item:Item_LuminousPrism:flavor",
+   "en": "15 Intelligence"
+  },
+  {
+   "id": "item:Item_LuminousPrism:name",
+   "en": "Luminous Prism"
+  },
+  {
+   "id": "item:Item_BrimstonePlate:name",
+   "en": "Brimstone Plate\\n^vTier II^*"
+  },
+  {
+   "id": "item:Item_MagmaGauntlet:name",
+   "en": "Magma Gauntlet\\n^vTier III^*"
+  },
+  {
+   "id": "item:Item_PhoenixTalon:name",
+   "en": "Phoenix's Talon\\n^vTier IV^*"
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher4_Pet:name",
+   "en": "Ability_ForsakenArcher4_Pet"
+  },
+  {
+   "id": "item:Item_BurningTemper:name",
+   "en": "Burning Temper\\n^vTier IV^*"
+  },
+  {
+   "id": "item:Item_CrimsonGuard:name",
+   "en": "Crimson Guard\\n^vTier III^*"
+  },
+  {
+   "id": "item:Item_ObsidianSpear:name",
+   "en": "Obsidian Spear\\n^vTier II^*"
+  },
+  {
+   "id": "item:Item_ShieldOfHonor:name",
+   "en": "Shield of Honor\\n^vTier I^*"
+  },
+  {
+   "id": "item:Item_TwinTikiMask:name",
+   "en": "Twin Tiki Mask\\n^vTier IV^*"
+  },
+  {
+   "id": "ability:Ability_Engineer2_Turret_1:name",
+   "en": "Ability_Engineer2_Turret_1"
+  },
+  {
+   "id": "item:Item_PhoenixVeil:name",
+   "en": "Phoenix's Veil\\n^vTier I^*"
+  },
+  {
+   "id": "ability:Ability_Firecat3b:name",
+   "en": "Together in Bright Spirit"
+  },
+  {
+   "id": "item:Item_HeartOfFire:name",
+   "en": "Heart of Fire\\n^vTier I^*"
+  },
+  {
+   "id": "item:fluffys-fleeting-feather-tier-i:name",
+   "en": "Fluffy's Fleeting Feather"
+  },
+  {
+   "id": "item:fluffys-fletching-arrows-tier-iii:name",
+   "en": "Fluffy's Fletching Arrows"
+  },
+  {
+   "id": "ability:Ability_SotMCat3:name",
+   "en": "Together in Fiery Spirit"
+  },
+  {
+   "id": "ability:Ability_SotMCat4:name",
+   "en": "Rebirth / Lightning Form"
+  },
+  {
+   "id": "item:Item_GoldenReach:name",
+   "en": "Golden Reach\\n^vTier I^*"
+  },
+  {
+   "id": "item:Item_LagunaOrb:name",
+   "en": "Laguna Orb\\n^vTier III^*"
+  },
+  {
+   "id": "ability:Ability_SkeletonBoss2:name",
+   "en": "The King's Marksmanship"
+  },
+  {
+   "id": "item:Item_Chaosbrand:name",
+   "en": "Chaosbrand\\n^vTier IV^*"
+  },
+  {
+   "id": "ability:Ability_SotMCat3b:name",
+   "en": "Together in Icy Spirit"
+  },
+  {
+   "id": "item:Item_LastWail:name",
+   "en": "Last Wail\\n^vTier II^*"
+  },
+  {
+   "id": "ability:Ability_Antlore4:name",
+   "en": "Auto-Heal (All Units)"
+  },
+  {
+   "id": "ability:Ability_Firecat_Stats:name",
+   "en": "Ability_Firecat_Stats"
+  },
+  {
+   "id": "ability:Ability_Glyph_Hellbourne:name",
+   "en": "Demonic Fortification"
+  },
+  {
+   "id": "ability:Ability_Pharaoh4_Ally:name",
+   "en": "Return of the Pharaoh"
+  },
+  {
+   "id": "ability:Ability_SotMCat_Stats:name",
+   "en": "Ability_SotMCat_Stats"
+  },
+  {
+   "id": "ability:Ability_Vulture2:name",
+   "en": "Vulture's Enchantment"
+  },
+  {
+   "id": "item:helm-of-the-firelands-tier-iv:name",
+   "en": "Helm of the Firelands"
+  },
+  {
+   "id": "ability:Ability_Gadget_Scout2:name",
+   "en": "Destroy Electric Eye"
+  },
+  {
+   "id": "ability:Ability_Glyph_Legion:name",
+   "en": "Fortification of Sol"
+  },
+  {
+   "id": "ability:Ability_Icecat_Stats:name",
+   "en": "Ability_Icecat_Stats"
+  },
+  {
+   "id": "ability:Ability_Monarch3b:name",
+   "en": "Noxious Nightcrawler"
+  },
+  {
+   "id": "ability:Ability_Predasaur2:name",
+   "en": "Predasaur's Presence"
+  },
+  {
+   "id": "ability:Ability_Riftwalker4a:name",
+   "en": "Ability_Riftwalker4a"
+  },
+  {
+   "id": "ability:Ability_VagabondAssassin1:name",
+   "en": "The Assassin's Touch"
+  },
+  {
+   "id": "ability:Ability_VagabondLeader2:name",
+   "en": "Presence of a Leader"
+  },
+  {
+   "id": "ability:Ability_Engineer2b:name",
+   "en": "Targeting Algorithm"
+  },
+  {
+   "id": "item:Item_TeleportationStone:name",
+   "en": "Teleportation Stone"
+  },
+  {
+   "id": "ability:Ability_Antlore3:name",
+   "en": "Auto-Heal (Heroes)"
+  },
+  {
+   "id": "ability:Ability_DragonMaster2:name",
+   "en": "Dragonscale's Boon"
+  },
+  {
+   "id": "ability:Ability_Gadget_EmeraldWarden3:name",
+   "en": "Trigger Overgrowth"
+  },
+  {
+   "id": "ability:Ability_Icecat3:name",
+   "en": "Together in Spirit"
+  },
+  {
+   "id": "item:Item_ChargedHammer:name",
+   "en": "Item_ChargedHammer"
+  },
+  {
+   "id": "item:Item_Fleetfeet:flavor",
+   "en": "6 Agility"
+  },
+  {
+   "id": "item:Item_Fleetfeet:name",
+   "en": "Fleetfeet"
+  },
+  {
+   "id": "item:emberstone-bracers-tier-ii:name",
+   "en": "Emberstone Bracers"
+  },
+  {
+   "id": "item:flamekeepers-oath-tier-ii:name",
+   "en": "Flamekeeper's Oath"
+  },
+  {
+   "id": "ability:Ability_OgreLeader1:name",
+   "en": "Immolating Flames"
+  },
+  {
+   "id": "ability:Ability_Solstice4a:name",
+   "en": "Release the Roar!"
+  },
+  {
+   "id": "ability:Ability_TowerGuardian1:name",
+   "en": "Transmutanstein Q"
+  },
+  {
+   "id": "ability:Ability_TowerGuardian2:name",
+   "en": "Transmutanstein W"
+  },
+  {
+   "id": "ability:Ability_Vagabond1:name",
+   "en": "Mystic Orb's Burn"
+  },
+  {
+   "id": "item:holy-hand-grenade-tier-iii:name",
+   "en": "Holy Hand Grenade"
+  },
+  {
+   "id": "ability:Ability_Antking1:name",
+   "en": "Summon Zomblings"
+  },
+  {
+   "id": "ability:Ability_Minotaur2:name",
+   "en": "Minotaur's Vigor"
+  },
+  {
+   "id": "ability:Ability_Tundra3_Patrol_Passive:name",
+   "en": "Patrol (Passive)"
+  },
+  {
+   "id": "item:Item_ShrunkenHead_Consumable:name",
+   "en": "Kong's Tiny Head"
+  },
+  {
+   "id": "item:Item_TokenOfStealth:name",
+   "en": "Token of Stealth"
+  },
+  {
+   "id": "ability:Ability_Catmanleader2:name",
+   "en": "Catman's Wisdom"
+  },
+  {
+   "id": "ability:Ability_ElephantBoss1:name",
+   "en": "Sleeping Powder"
+  },
+  {
+   "id": "ability:Ability_SkeletonBoss1:name",
+   "en": "The King's Grip"
+  },
+  {
+   "id": "ability:Ability_Tundra3_Pet2:name",
+   "en": "Return to Owner"
+  },
+  {
+   "id": "ability:Ability_WolfCommander2:name",
+   "en": "Critical Strike"
+  },
+  {
+   "id": "item:brimstone-plate-tier-ii:name",
+   "en": "Brimstone Plate"
+  },
+  {
+   "id": "item:phoenixs-talon-tier-iv:name",
+   "en": "Phoenix's Talon"
+  },
+  {
+   "id": "item:shield-of-honor-tier-i:name",
+   "en": "Shield of Honor"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden4_b:name",
+   "en": "Forest's Touch"
+  },
+  {
+   "id": "ability:Ability_Ogre1:name",
+   "en": "Icy Cold Armor"
+  },
+  {
+   "id": "ability:Ability_Sporespitter1:name",
+   "en": "Spore Launcher"
+  },
+  {
+   "id": "ability:Ability_Tundra3_Sub:name",
+   "en": "Command Shiver"
+  },
+  {
+   "id": "item:Item_MonsterHunter:name",
+   "en": "Monster Hunter"
+  },
+  {
+   "id": "item:Item_TokenOfSight:name",
+   "en": "Token of Sight"
+  },
+  {
+   "id": "item:Item_TowerTinkerer:name",
+   "en": "Tower Tinkerer"
+  },
+  {
+   "id": "item:burning-temper-tier-iv:name",
+   "en": "Burning Temper"
+  },
+  {
+   "id": "item:magma-gauntlet-tier-iii:name",
+   "en": "Magma Gauntlet"
+  },
+  {
+   "id": "item:obsidian-spear-tier-ii:name",
+   "en": "Obsidian Spear"
+  },
+  {
+   "id": "item:phoenixs-veil-tier-i:name",
+   "en": "Phoenix's Veil"
+  },
+  {
+   "id": "item:twin-tiki-mask-tier-iv:name",
+   "en": "Twin Tiki Mask"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden4_a:name",
+   "en": "Diving Strike"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden4_c:name",
+   "en": "Emerald Storm"
+  },
+  {
+   "id": "ability:Ability_Malphas3:name",
+   "en": "Burning Sword"
+  },
+  {
+   "id": "ability:Ability_NecroMelee_3:name",
+   "en": "Revealing Eye"
+  },
+  {
+   "id": "ability:Ability_Tempest3_Sub:name",
+   "en": "Meteor Strike"
+  },
+  {
+   "id": "ability:Ability_Tundra3_Pet_Coeurl_Ability1:name",
+   "en": "Winter's Bite"
+  },
+  {
+   "id": "ability:Ability_VagabondLeader1:name",
+   "en": "Ground Pound!"
+  },
+  {
+   "id": "ability:Ability_WarBeast_Ability1_Pet_Ability1:name",
+   "en": "Critical Bite"
+  },
+  {
+   "id": "item:Item_TokenOfLife:name",
+   "en": "Token of Life"
+  },
+  {
+   "id": "item:crimson-guard-tier-iii:name",
+   "en": "Crimson Guard"
+  },
+  {
+   "id": "item:heart-of-fire-tier-i:name",
+   "en": "Heart of Fire"
+  },
+  {
+   "id": "ability:Ability_ElephantBoss2:name",
+   "en": "Water Cannon"
+  },
+  {
+   "id": "ability:Ability_ElephantBoss4:name",
+   "en": "Water Spouts"
+  },
+  {
+   "id": "ability:Ability_Predasaur1:name",
+   "en": "Thundercrush"
+  },
+  {
+   "id": "ability:Ability_Silhouette4_Swap:name",
+   "en": "Like a Ninja"
+  },
+  {
+   "id": "ability:Ability_SotMCat1:name",
+   "en": "Light Breath"
+  },
+  {
+   "id": "ability:Ability_Tundra3_Pet:name",
+   "en": "Follow Owner"
+  },
+  {
+   "id": "ability:Ability_VultureSummon1:name",
+   "en": "Fierce Winds"
+  },
+  {
+   "id": "item:golden-reach-tier-i:name",
+   "en": "Golden Reach"
+  },
+  {
+   "id": "ability:Ability_AutomatedCourier:name",
+   "en": "Use Courier"
+  },
+  {
+   "id": "ability:Ability_Catmanleader1:name",
+   "en": "Wild Strike"
+  },
+  {
+   "id": "ability:Ability_DragonMaster1:name",
+   "en": "Burnination"
+  },
+  {
+   "id": "ability:Ability_Firecat1:name",
+   "en": "Fire Breath"
+  },
+  {
+   "id": "ability:Ability_Gauntlet4_Sub:name",
+   "en": "Rocket Fist"
+  },
+  {
+   "id": "ability:Ability_HunterInvis1:name",
+   "en": "On the Hunt"
+  },
+  {
+   "id": "ability:Ability_Malphas4:name",
+   "en": "Destruction"
+  },
+  {
+   "id": "ability:Ability_ManiacLord1:name",
+   "en": "Dread Venom"
+  },
+  {
+   "id": "ability:Ability_Nomad2a:name",
+   "en": "True Strike"
+  },
+  {
+   "id": "ability:Ability_WolfCommander1:name",
+   "en": "Damage Aura"
+  },
+  {
+   "id": "ability:Ability_Icecat1:name",
+   "en": "Ice Breath"
+  },
+  {
+   "id": "ability:Ability_NecroMelee_2:name",
+   "en": "Last Stand"
+  },
+  {
+   "id": "ability:Ability_Pearl3b:name",
+   "en": "Bubble Pop"
+  },
+  {
+   "id": "ability:Ability_SotMCat2:name",
+   "en": "Light Fang"
+  },
+  {
+   "id": "ability:ability_snotter1:name",
+   "en": "Haste Aura"
+  },
+  {
+   "id": "item:chaosbrand-tier-iv:name",
+   "en": "Chaosbrand"
+  },
+  {
+   "id": "item:laguna-orb-tier-iii:name",
+   "en": "Laguna Orb"
+  },
+  {
+   "id": "ability:Ability_Elemental1:name",
+   "en": "Replicate"
+  },
+  {
+   "id": "ability:Ability_Firecat2:name",
+   "en": "Fire Fang"
+  },
+  {
+   "id": "ability:Ability_Minotaur1:name",
+   "en": "Body Slam"
+  },
+  {
+   "id": "ability:Ability_NecroRanged_1:name",
+   "en": "Mana Burn"
+  },
+  {
+   "id": "ability:Ability_Ophelia3_Target:name",
+   "en": "Sacrifice"
+  },
+  {
+   "id": "ability:Ability_Silhouette2_Go:name",
+   "en": "Sky Dance"
+  },
+  {
+   "id": "ability:Ability_Silhouette2_Pull:name",
+   "en": "Log Bolas"
+  },
+  {
+   "id": "ability:Ability_TowerMaster1:name",
+   "en": "Zorgath Q"
+  },
+  {
+   "id": "ability:Ability_TowerMaster2:name",
+   "en": "Zorgath W"
+  },
+  {
+   "id": "ability:Ability_Werebeast1:name",
+   "en": "Far Sight"
+  },
+  {
+   "id": "item:last-wail-tier-ii:name",
+   "en": "Last Wail"
+  },
+  {
+   "id": "ability:Ability_Gadget_Scout2_2:name",
+   "en": "Detonate"
+  },
+  {
+   "id": "ability:Ability_Icecat2:name",
+   "en": "Ice Fang"
+  },
+  {
+   "id": "ability:Ability_Malphas2:name",
+   "en": "Immolate"
+  },
+  {
+   "id": "ability:Ability_NecroMelee_1:name",
+   "en": "Manaburn"
+  },
+  {
+   "id": "ability:Ability_WarBeast_Ability1_Pet_Ability3:name",
+   "en": "^gRoar^*"
+  },
+  {
+   "id": "ability:Ability_Wereboss1:name",
+   "en": "Kamikaze"
+  },
+  {
+   "id": "ability:Ability_ElephantBoss3:name",
+   "en": "Geysers"
+  },
+  {
+   "id": "ability:Ability_Empath5:name",
+   "en": "Faster!"
+  },
+  {
+   "id": "ability:Ability_Icecat4:name",
+   "en": "Rebirth"
+  },
+  {
+   "id": "ability:Ability_Vulture1:name",
+   "en": "Tornado"
+  },
+  {
+   "id": "item:Item_Cheese:name",
+   "en": "Bananas"
+  },
+  {
+   "id": "item:Item_Impaler:name",
+   "en": "Impaler"
+  },
+  {
+   "id": "ability:Ability_Kinesis2_Launch:name",
+   "en": "Launch"
+  },
+  {
+   "id": "ability:Ability_Tundra3_Patrol:name",
+   "en": "Patrol"
+  },
+  {
+   "id": "ability:Ability_Dance:name",
+   "en": "Emote"
+  },
+  {
+   "id": "ability:Ability_ManiacLord2:name",
+   "en": "Mania"
+  },
+  {
+   "id": "item:Item_Raven:name",
+   "en": "Raven"
+  },
+  {
+   "id": "ability:Ability_Antlore1:name",
+   "en": "Heal"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden3_Detonate:name",
+   "en": "Wilt"
+  },
+  {
+   "id": "ability:Ability_Kinesis2_Lift:name",
+   "en": "Lift"
+  }
+ ],
+ "count": 326,
+ "chars": 10379
+}

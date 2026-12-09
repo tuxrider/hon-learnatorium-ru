@@ -1,0 +1,795 @@
+{
+ "batch": 13,
+ "segments": [
+  {
+   "id": "item:Item_DustOfRevelation:desc",
+   "en": "Consumable. Contains 2 charges. Fits in the consumable slot."
+  },
+  {
+   "id": "item:Item_DustOfRevelation:flavor",
+   "en": "A mere sprinkle of the Dust of Revelation and any unseen enemy will shimmer with the glowing powder's sheen. Prepared according to a technique passed down orally for generations among a sect of reclusive holy sisters, it is now a critical war asset for both factions."
+  },
+  {
+   "id": "item:Item_DustOfRevelation:name",
+   "en": "Dust of Revelation"
+  },
+  {
+   "id": "itemtip:Item_DustOfRevelation:1349",
+   "en": "On use, temporarily Reveals stealthed units * Ravens in a large radius.\n2 charges."
+  },
+  {
+   "id": "itemtip:Item_DustOfRevelation:1350",
+   "en": "Enemy units and Ravens in radius are Revealed for 10 seconds, and grants Clearvision in a 1000 radius for 2 seconds."
+  },
+  {
+   "id": "item:Item_ElderParasite:desc",
+   "en": "This item contains a Lifesteal Modifier which does not stack."
+  },
+  {
+   "id": "item:Item_ElderParasite:flavor",
+   "en": "Once, Elder Parasites were borne upon a plaguewind that swept out from the lost cities of the Ancients, bringing a time of madness and butchery to mankind. Now they are quite rare, but ironically prized-the vampirism and Berzerker strength they impart are valuable to those fighting for dominance of Newerth."
+  },
+  {
+   "id": "item:Item_ElderParasite:name",
+   "en": "Elder Parasite"
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:1354",
+   "en": "Lifesteal Modifier\nActivate to gain Attack Speed, Movement Speed and Lifesteal."
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:1355",
+   "en": "Applies Crazed to self for 9 seconds."
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:1356",
+   "en": "+5 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:1357",
+   "en": "+15 Attack Speed"
+  },
+  {
+   "id": "item:Item_Astrolabe:desc",
+   "en": "Applies a Health Regeneration aura to nearby allies. This aura does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_Astrolabe:flavor",
+   "en": "Although not all of the secrets of these Ancient tools have been unlocked, Astrolabes enhance one's abilities, bestow protection and regeneration, and can be activated to give greater protection and even swifter healing."
+  },
+  {
+   "id": "item:Item_Astrolabe:name",
+   "en": "Astrolabe"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:1195",
+   "en": "Activate to heal nearby allies."
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:1196",
+   "en": "Heals allies in radius for 200 Health instantly. This effect can only be applied once every 25 seconds."
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:1197",
+   "en": "+8 Strength"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:1198",
+   "en": "+5 Agility"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:1199",
+   "en": "+5 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:1200",
+   "en": "+1 Magic Armor"
+  },
+  {
+   "id": "item:Item_Frozenlight:desc",
+   "en": "Passively applies a 30% Movement Speed Slow on attack for 3 seconds. Only slows by 15% when wielded by ranged heroes.\n\nSearing: Non-DoT Damage dealt applies a stacking 13 Magic Damage per second for 3 seconds (max of 2 stacks).\n\nThis item contains a Freeze Modifier, Magic Lifesteal Modifier, and a Searing Modifier, none of which stack."
+  },
+  {
+   "id": "item:Item_Frozenlight:flavor",
+   "en": "Freeze, Searing, M.Lifesteal Modifier\nSlows on attack, applies stacking Magic DoT on attacks"
+  },
+  {
+   "id": "item:Item_Frozenlight:name",
+   "en": "Frozen Light"
+  },
+  {
+   "id": "itemtip:Item_Frozenlight:1429",
+   "en": "10% non-DoT Magic Lifesteal (3% vs. non-hero units)"
+  },
+  {
+   "id": "itemtip:Item_Frozenlight:1430",
+   "en": "+16 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_Frozenlight:1431",
+   "en": "+2.5 Mana/s"
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss3:desc",
+   "en": "Grants 5% Health Regeneration per second (disabled for 10 seconds upon being attacked).\n\nWhen Phoenix loses 40% of its Max Health, it knocks back nearby foes and spawns a tornado per nearby (max of 16 tornadoes). Larger tornadoes are spawned for nearby enemy heroes.\n\nThese tornadoes shoot outward from the Phoenix after a short delay, dissipating upon impact and dealing 100 Magic Damage (200 Magic Damage for large tornadoes) + 10% of target's max HP and applying a 40% Movement Speed Slow for 2 seconds."
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss3:name",
+   "en": "Phoenix Fury"
+  },
+  {
+   "id": "item:Item_PsionicHood:desc",
+   "en": "Whenever you receive damage from an enemy, this item gains 1 charge, up to 50. Reduces incoming Magic Damage by 0.4% per charge. Charges are lost at a pace of 20 per second if you haven't taken damage in the last 1.5 seconds."
+  },
+  {
+   "id": "item:Item_PsionicHood:flavor",
+   "en": "Worn by the most powerful psykers and wizards, who need to concentrate on all difficult rituals and spells while in the middle of combat."
+  },
+  {
+   "id": "item:Item_PsionicHood:name",
+   "en": "Psionic Hood"
+  },
+  {
+   "id": "itemtip:Item_PsionicHood:1727",
+   "en": "Magic Armor, Stun & Debuff Resistance Modifier\n10 Magic Armor\nGrants cooldown reduction and magic resistance from taking damage."
+  },
+  {
+   "id": "itemtip:Item_PsionicHood:1728",
+   "en": "+20 Magic Armor"
+  },
+  {
+   "id": "item:Item_Wingbow:desc",
+   "en": "Grants 150 Attack Range and 20% Evasion to ranged heroes.\n\nGrants 75 Attack Range, 35% Evasion, unitwalking, and 25 Movespeed to melee heroes."
+  },
+  {
+   "id": "item:Item_Wingbow:flavor",
+   "en": "Wingbows are the finest bows the Beast Horde ever crafted. Imbued with the blessings of each of the New Gods and pungent with oils and herbal decoctions, these weapons bestow amazing agility to one who wields them, such that his attacks will almost always go true."
+  },
+  {
+   "id": "item:Item_Wingbow:name",
+   "en": "Wingbow"
+  },
+  {
+   "id": "itemtip:Item_Wingbow:1947",
+   "en": "Grants high agility, Evasion, and a different effect if Melee or Ranged."
+  },
+  {
+   "id": "itemtip:Item_Wingbow:1948",
+   "en": "+33 Agility"
+  },
+  {
+   "id": "itemtip:Item_Wingbow:1949",
+   "en": "+20% Evasion"
+  },
+  {
+   "id": "item:Item_GhostMarchers:flavor",
+   "en": "Ghost Marchers not only provide a significant boost to one's speed but also contain clever springs that help the wearer both inflict and shrug off damage. Moreover, these springs can provide occasional quick bursts of speed to get one out of a sticky situation."
+  },
+  {
+   "id": "item:Item_GhostMarchers:name",
+   "en": "Ghost Marchers"
+  },
+  {
+   "id": "itemtip:Item_GhostMarchers:1444",
+   "en": "Movement Modifier\n60 Movement Speed. Use for unitwalking and more speed."
+  },
+  {
+   "id": "itemtip:Item_GhostMarchers:1445",
+   "en": "Applies Phased to self for 3.5 seconds, granting +20% Movement Speed for Melee units (+15% Movement Speed for Ranged units)."
+  },
+  {
+   "id": "itemtip:Item_GhostMarchers:1446",
+   "en": "+22 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_GhostMarchers:1447",
+   "en": "+60 Movement Speed"
+  },
+  {
+   "id": "item:Item_LexTalionis:desc",
+   "en": "Applies an aura (not stackable) to nearby ally units and buildings.\nEvery charge (max 10, gained by Hero kills/assists), gives 1 Atk. DMG.\nNull Stone does not negate its active effect."
+  },
+  {
+   "id": "item:Item_LexTalionis:flavor",
+   "en": "Lowers yours and de/increases the target's (Magic) Armor.\nStore DMG w/Hero kills & assists."
+  },
+  {
+   "id": "item:Item_LexTalionis:name",
+   "en": "Lex Talionis"
+  },
+  {
+   "id": "itemtip:Item_LexTalionis:1574",
+   "en": "Applies Lex Talionis to both yourself and the target for 8 seconds. Every charge additionally decreases/increases 0.2 Armor & 0.1 Magic Armor (if cast on Enemies/Allies) (only on the main target)."
+  },
+  {
+   "id": "itemtip:Item_LexTalionis:1575",
+   "en": "+3 Armor"
+  },
+  {
+   "id": "itemtip:Item_LexTalionis:1576",
+   "en": "+10 Magic Armor"
+  },
+  {
+   "id": "item:Item_AssassinsShroud:flavor",
+   "en": "Legend says that the robes called the Assassin's Shroud were modeled on the accursed garb of the man who struck down the Blind Prophet of Sol centuries ago. Many disagree, noting that a woman killed the Prophet, but whatever its origin, the Shroud bestows more lethal and faster attacks, and gives one the power to fade into shadows and disappear."
+  },
+  {
+   "id": "item:Item_AssassinsShroud:name",
+   "en": "Assassin's Shroud"
+  },
+  {
+   "id": "itemtip:Item_AssassinsShroud:1189",
+   "en": "Use to grant stealth for 11 seconds. Great for initiating and escaping."
+  },
+  {
+   "id": "itemtip:Item_AssassinsShroud:1190",
+   "en": "Applies Assassin's Stealth to self for 11 seconds."
+  },
+  {
+   "id": "itemtip:Item_AssassinsShroud:1191",
+   "en": "+30 Attack Damage"
+  },
+  {
+   "id": "item:Item_StormLance:desc",
+   "en": "Gain 1 charge for every 12.5 units traveled, up to 100. If Storm Lance has at least 50 charges, your next attack against enemy units consumes all charges to deal 0.4 bonus Physical Damage per charge, up to 40 additional Physical Damage."
+  },
+  {
+   "id": "item:Item_StormLance:flavor",
+   "en": "The simplest weapons imbued with enchantments become as dangerous as the higheest qualtiy weapons without. Thus Storm Lances are made - simple spears imbued with lightning grant speed and strike true."
+  },
+  {
+   "id": "item:Item_StormLance:name",
+   "en": "Storm Lance"
+  },
+  {
+   "id": "itemtip:Item_StormLance:1854",
+   "en": "Moving increases damage dealt by your first attack."
+  },
+  {
+   "id": "item:Item_Thunderclaw:flavor",
+   "en": "Cut from the limb of a rare creature that lurks in the fetid swamps of the west, Thunderclaws have long been a favorite weapon of the Beast Horde. The jolting energy within gives new agility to whoever holds one and inflicts searing pain on any enemy it strikes. In rare circumstances, some linkage of the wielder's own lifeforce and the necrotic Thunderclaw results in a blast of energy that electrocutes nearby foes."
+  },
+  {
+   "id": "item:Item_Thunderclaw:name",
+   "en": "Thunderclaw"
+  },
+  {
+   "id": "itemtip:Item_Thunderclaw:1880",
+   "en": "Lightning Modifier\nUnleash a Chain Lighting every few attacks."
+  },
+  {
+   "id": "item:Item_VeiledRot:desc",
+   "en": "Consumable. Fits in the consumable slot.\n\nStock: 3/5 (Initial/Max)\nRestock Time: 3 minutes"
+  },
+  {
+   "id": "item:Item_VeiledRot:flavor",
+   "en": "A horrid concoction created to hide predators from prey."
+  },
+  {
+   "id": "item:Item_VeiledRot:name",
+   "en": "Veiled Rot"
+  },
+  {
+   "id": "itemtip:Item_VeiledRot:1908",
+   "en": "Activate to give yourself and your nearby units invisibility for 30 seconds."
+  },
+  {
+   "id": "itemtip:Item_VeiledRot:1909",
+   "en": "Activate to give yourself and your nearby units invisibility and +20% Movement Speed for 30 seconds. This invisibility cannot be seen through with revelation.\n\nWalking within a 1000 radius of a visible enemy or tower removes the effect and disables the item."
+  },
+  {
+   "id": "item:Item_Shieldbreaker:desc",
+   "en": "After obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded 2 times."
+  },
+  {
+   "id": "item:Item_Shieldbreaker:flavor",
+   "en": "Forged by Hellbourne slaves, Shieldbreaker mauls appear to be little more than huge spiked clubs, but the despair and anger poured into their makers gives them the power to inflict massive harm. Each blow of a Shieldbreaker destroys some of its victim's armor, as if the weapon hungered to reach the flesh and blood beneath."
+  },
+  {
+   "id": "item:Item_Shieldbreaker:name",
+   "en": "Shieldbreaker"
+  },
+  {
+   "id": "itemtip:Item_Shieldbreaker:1801",
+   "en": "Reduces enemy Armor on attack.\nCan be upgraded 2 times."
+  },
+  {
+   "id": "item:Item_MockOfBrilliance:desc",
+   "en": "Applies an aura to nearby enemies, dealing Magic Damage over time. Grants 15% Evasion."
+  },
+  {
+   "id": "item:Item_MockOfBrilliance:flavor",
+   "en": "Few remain of the eighteen mighty hammers forged by the fabled Beast shaman Torgash. Known as his Mocks because they were said to mock the efforts of humanity to resist the Beast Horde, these powerful weapons glow with inner power, burning nearby enemies."
+  },
+  {
+   "id": "item:Item_MockOfBrilliance:name",
+   "en": "Mock of Brilliance"
+  },
+  {
+   "id": "itemtip:Item_MockOfBrilliance:1637",
+   "en": "Grants an aura that deals Magic Damage over time to nearby enemies & Evasion to the owner."
+  },
+  {
+   "id": "itemtip:Item_MockOfBrilliance:1638",
+   "en": "On use, turns off the aura."
+  },
+  {
+   "id": "itemtip:Item_MockOfBrilliance:1639",
+   "en": "+15% Evasion"
+  },
+  {
+   "id": "item:Item_DesertScream:desc",
+   "en": "Increases the Cast Range of your Abilities & Items by 200.\n\nThese effects do not stack with themselves.\n\nCannot boost the Cast Range of Drunken Master's Stagger."
+  },
+  {
+   "id": "item:Item_DesertScream:flavor",
+   "en": "Immobilizes enemies & dispels, grants casting range."
+  },
+  {
+   "id": "item:Item_DesertScream:name",
+   "en": "Desert Scream"
+  },
+  {
+   "id": "itemtip:Item_DesertScream:1324",
+   "en": "Launch a projectile at target location. Allies have their debuffs dispelled and gain 40% Movement Speed for 1.5 seconds, while enemies have ther buffs removed and are Immobilized, Sighted and Revealed for 1.5 seconds."
+  },
+  {
+   "id": "itemtip:Item_DesertScream:1325",
+   "en": "+25% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:Item_DesertScream:1326",
+   "en": "+350 Max Mana"
+  },
+  {
+   "id": "item:Item_RingOfSorcery:flavor",
+   "en": "Though many debate whether there is truly magic on Newerth or merely secrets and half-understood technology that outstrip mortal comprehension, Rings of Sorcery are considered magical by most, for they not only provide limited protection but also bestow enormous reserves of Mana and can rapidly replenish an exhausted sorcerer's power."
+  },
+  {
+   "id": "item:Item_RingOfSorcery:name",
+   "en": "Ring of Sorcery"
+  },
+  {
+   "id": "itemtip:Item_RingOfSorcery:1752",
+   "en": "When activated, replenishes 135 mana to self and nearby allies."
+  },
+  {
+   "id": "itemtip:Item_RingOfSorcery:1753",
+   "en": "Replenishes 135 Mana to self and allies in radius."
+  },
+  {
+   "id": "itemtip:Item_RingOfSorcery:1754",
+   "en": "+250 Max Mana"
+  },
+  {
+   "id": "item:Item_MastersLegacy:desc",
+   "en": "Boosts the abilities of many heroes."
+  },
+  {
+   "id": "item:Item_MastersLegacy:flavor",
+   "en": "Boosts the abilities of an ally hero.\nGain bonus Stats when obtained"
+  },
+  {
+   "id": "item:Item_MastersLegacy:name",
+   "en": "Master's Legacy"
+  },
+  {
+   "id": "itemtip:Item_MastersLegacy:1625",
+   "en": "Activate and target another ally hero to permanently boost their abilities with any Staff of the Master effects they may have (only if they have an ability that can be boosted).\n\nThis can only be done once and only on heroes who aren't already boosted. Losing the item will remove the boost from the ally and put the item on a 1 minute cooldown."
+  },
+  {
+   "id": "itemtip:Item_MastersLegacy:1626",
+   "en": "+15 Agility"
+  },
+  {
+   "id": "item:Item_PortalKey:flavor",
+   "en": "Portal Keys tear asunder the already tenuous barriers between the dimensions of Newerth and enable one to instantly teleport a modest distance. Because of the volatile energies released, however, a Portal Key can never be used by one who has recently been injured, lest he be torn asunder himself."
+  },
+  {
+   "id": "item:Item_PortalKey:name",
+   "en": "Portal Key"
+  },
+  {
+   "id": "itemtip:Item_PortalKey:1707",
+   "en": "Grants the ability to teleport short distances."
+  },
+  {
+   "id": "itemtip:Item_PortalKey:1708",
+   "en": "Teleport self to target position.\n\nGoes on a 3 second cooldown if damaged by another player, or when picked up."
+  },
+  {
+   "id": "item:Item_GrimoireOfPower:desc",
+   "en": "This item contains a Searing Modifier, Magic Lifesteal Modifier and Ability Cooldown Reduction Modifier, none of which stack.\n\nSearing: Non-DoT Damage dealt applies 30 Magic Damage per second for 3 seconds."
+  },
+  {
+   "id": "item:Item_GrimoireOfPower:flavor",
+   "en": "Searing, Magic Lifesteal Modifier\nCooldown Reduction, +Spell Damage"
+  },
+  {
+   "id": "item:Item_GrimoireOfPower:name",
+   "en": "Grimoire of Power"
+  },
+  {
+   "id": "itemtip:Item_GrimoireOfPower:1464",
+   "en": "25% non-DoT Magic Lifesteal (7% vs. non-hero units)"
+  },
+  {
+   "id": "itemtip:Item_GrimoireOfPower:1465",
+   "en": "Activate to grant an extra 50% Magic Lifesteal to self for 5 seconds."
+  },
+  {
+   "id": "itemtip:Item_GrimoireOfPower:1466",
+   "en": "+30 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_GrimoireOfPower:1467",
+   "en": "+4 Mana/s"
+  },
+  {
+   "id": "itemtip:Item_GrimoireOfPower:1468",
+   "en": "+150 Max Mana"
+  },
+  {
+   "id": "item:Item_NomesWisdom:flavor",
+   "en": "Rumor spread throughout the Forests of Caldavar that a new relic had been conjured by the crazed alchemist Nome. The artifact radiated a rejuvenating aura that soothed even the deepest wounds from battle. Now, with the war for control getting increasingly intense, both Hellbourne and Legion desperately tried utilizing the unique item and quickly added it to their arsenals."
+  },
+  {
+   "id": "item:Item_NomesWisdom:name",
+   "en": "Nome's Wisdom"
+  },
+  {
+   "id": "itemtip:Item_NomesWisdom:1651",
+   "en": "Magic Armor Modifier\nGrants a mana regen and healing aura."
+  },
+  {
+   "id": "item:Item_Steamboots:flavor",
+   "en": "In many ways the paragon of military footwear, Steamboots improve not only marching speed but also a warrior's rate of attack. Most amazingly of all, however, by turning a dial on the boots' heel, they can be set to bestow agility, strength, or even intelligence. Truly, a mechanical marvel!"
+  },
+  {
+   "id": "item:Item_Steamboots:name",
+   "en": "Steamboots"
+  },
+  {
+   "id": "itemtip:Item_Steamboots:1846",
+   "en": "Movement Modifier\n60 Movement Speed. Can cycle between stat bonuses."
+  },
+  {
+   "id": "itemtip:Item_Steamboots:1847",
+   "en": "+10 Strength|Agility|Intelligence when changed"
+  },
+  {
+   "id": "itemtip:Item_Steamboots:1848",
+   "en": "Cycle through attribute bonus."
+  },
+  {
+   "id": "item:Item_NullStone:flavor",
+   "en": "At the cost of countless lives, a technique for creating Refined Glowstones was perfected. These amazing items strengthen the holder in all respects, rapidly restore Health and Magic energy, and negate enemy Magic. Whatever the cost, they are worth it."
+  },
+  {
+   "id": "item:Item_NullStone:name",
+   "en": "Null Stone"
+  },
+  {
+   "id": "itemtip:Item_NullStone:1654",
+   "en": "Periodically blocks single-target abilities."
+  },
+  {
+   "id": "itemtip:Item_NullStone:1655",
+   "en": "When not on cooldown, negates a single targeted spell."
+  },
+  {
+   "id": "itemtip:Item_NullStone:1656",
+   "en": "Transfers your spell negation ability to another ally hero for up to 15 seconds."
+  },
+  {
+   "id": "item:Item_UltorsHeavyPlate:desc",
+   "en": "Grants a 60% chance to block 70 damage (40 for ranged) from enemy attacks. Only blocks for 0.5x the amount when damaged by gadgets."
+  },
+  {
+   "id": "item:Item_UltorsHeavyPlate:name",
+   "en": "Ultor's Heavy Helm"
+  },
+  {
+   "id": "itemtip:Item_UltorsHeavyPlate:1902",
+   "en": "Use to grant allies and structures damage block."
+  },
+  {
+   "id": "itemtip:Item_UltorsHeavyPlate:1903",
+   "en": "Applies Heavy Helmed to allied heroes and structures in radius for 8 seconds. Units cannot be affected by Ultor's Heavy Helm more than once every 45 seconds.\n\nArmor bonus does not stack with Shield of the Five or Plated Greaves."
+  },
+  {
+   "id": "itemtip:Item_UltorsHeavyPlate:1904",
+   "en": "+275 Max Health"
+  },
+  {
+   "id": "item:Item_FlameBelcher:desc",
+   "en": "Grants 150 Attack Range to ranged heroes and 75 Attack Range and 5 Armor to melee heroes. Can knockback enemies."
+  },
+  {
+   "id": "item:Item_FlameBelcher:flavor",
+   "en": "True dwarven engineering marvel, adorned with runes and sculpted heads."
+  },
+  {
+   "id": "item:Item_FlameBelcher:name",
+   "en": "Flame Belcher"
+  },
+  {
+   "id": "itemtip:Item_FlameBelcher:1382",
+   "en": "Attack Range with ability to knock enemies back."
+  },
+  {
+   "id": "itemtip:Item_FlameBelcher:1383",
+   "en": "Blast enemies in front of you, dealing 250 Physical Damage to enemies hit, Stunning them for 1 second. If you are Ranged, it will knock them back, otherwise it will pull them to you."
+  },
+  {
+   "id": "itemtip:Item_FlameBelcher:1384",
+   "en": "+7 Agility"
+  },
+  {
+   "id": "item:Item_StaffOfTheMaster:flavor",
+   "en": "Those most immersed in the secret arts of Newerth, Man and Beast alike, bear a winged Staff of the Master as a mark of their rank. Thought perhaps a sign of some conspiratorial order, it is more likely carried out of the desire to gain the intelligence, Health, and Mana of the staffs, and the ambition to unlock its secret powers."
+  },
+  {
+   "id": "item:Item_StaffOfTheMaster:name",
+   "en": "Staff of the Master"
+  },
+  {
+   "id": "itemtip:Item_StaffOfTheMaster:1838",
+   "en": "Boosts the abilities of many heroes. Check your ability tooltips for compatibility."
+  },
+  {
+   "id": "item:Item_ToxinClaws:desc",
+   "en": "Passively applies Poison to enemies you attack for 3 seconds. Poison only applies a 4% Movement Speed Slow and removes 3 Health from the target per second (after reduction from Magic Armor) when wielded by a ranged hero.\n\nThis effect propagates to illusions for 33% of the duration.\n\nDoes not refund any gold when sold."
+  },
+  {
+   "id": "item:Item_ToxinClaws:flavor",
+   "en": "Freeze Modifier\nAdds Poison (HP removal over time) to your attacks."
+  },
+  {
+   "id": "item:Item_ToxinClaws:name",
+   "en": "Toxin Claws"
+  },
+  {
+   "id": "itemtip:Item_ToxinClaws:1888",
+   "en": "+4% Movement Speed"
+  },
+  {
+   "id": "itemtip:Item_ToxinClaws:1889",
+   "en": "+3 Magic Armor"
+  },
+  {
+   "id": "item:Item_CrownGreaves:desc",
+   "en": "Shares cooldown with Shield of the Five and other similar effects."
+  },
+  {
+   "id": "item:Item_CrownGreaves:flavor",
+   "en": "Movement Modifier\n70 Movement Speed. Use to grant Armor to allies. Grants general Aura."
+  },
+  {
+   "id": "item:Item_CrownGreaves:name",
+   "en": "Crown Greaves"
+  },
+  {
+   "id": "itemtip:Item_CrownGreaves:1298",
+   "en": "Grants +2 Armor to allied heroes/structures and applies Crown Guard to allied non-hero units in radius for 30 seconds. Also grants Physical Immunity to all affected units for 2 seconds.\n\nDoes not stack with other similar effects."
+  },
+  {
+   "id": "itemtip:Item_CrownGreaves:1299",
+   "en": "+4 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_CrownGreaves:1300",
+   "en": "+70 Movement Speed"
+  },
+  {
+   "id": "item:Item_OblivionHammer:desc",
+   "en": "This item contains Bashing properties. Items and abilities with Bashing properties contain a shared cooldown time."
+  },
+  {
+   "id": "item:Item_OblivionHammer:flavor",
+   "en": "Bash Modifier\nGrants a chance to Stun a target on attack. Cast to Stun an enemy."
+  },
+  {
+   "id": "item:Item_OblivionHammer:name",
+   "en": "Oblivion Hammer"
+  },
+  {
+   "id": "itemtip:Item_OblivionHammer:1665",
+   "en": "On use, Stuns the target for 1.5 seconds. Cannot be used more than once every 30 seconds.\n\nCannot be used on a target that has been affected by Oblivion Hammer within the last 7 seconds."
+  },
+  {
+   "id": "itemtip:Item_OblivionHammer:1666",
+   "en": "+50 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_OblivionHammer:1667",
+   "en": "+300 Max Health"
+  },
+  {
+   "id": "item:Item_SpellSunder:flavor",
+   "en": "Dealing Magic Damage causes additional damage based on target's health."
+  },
+  {
+   "id": "item:Item_SpellSunder:name",
+   "en": "Spell Sunder"
+  },
+  {
+   "id": "itemtip:Item_SpellSunder:1827",
+   "en": "When you deal Magic Damage to a player-controlled unit, applies a debuff that deals 4% of target's current Health in Magic Damage per second and reduces health regeneration by 75% for 3 seconds.\n\nDebuff damage is reduced to 33% if you deal DoT damage instead.\n\nSpell Sunder's debuffs do not stack with itself or activate from its own DoT."
+  },
+  {
+   "id": "item:Item_AmuletOfExile:desc",
+   "en": "Gain 3 mana per Enemy unit killed."
+  },
+  {
+   "id": "item:Item_AmuletOfExile:flavor",
+   "en": "Those who fail in the study of Newerth's secrets, yet nevertheless find favor in the eyes of their masters, are often given Talismans of Exile. These bestow modest magical strength fit for an apprentice as well as certain limited powers that might help the exiled one survive in a hostile world."
+  },
+  {
+   "id": "item:Item_AmuletOfExile:name",
+   "en": "Amulet of Exile"
+  },
+  {
+   "id": "itemtip:Item_AmuletOfExile:1169",
+   "en": "3 Strength\n3 Agility\n6 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_AmuletOfExile:1170",
+   "en": "+3 Strength"
+  },
+  {
+   "id": "itemtip:Item_AmuletOfExile:1171",
+   "en": "+3 Agility"
+  },
+  {
+   "id": "itemtip:Item_AmuletOfExile:1172",
+   "en": "+6 Intelligence"
+  },
+  {
+   "id": "item:Item_BlightStones:desc",
+   "en": "Consumable. Contains 3 charges."
+  },
+  {
+   "id": "item:Item_BlightStones:flavor",
+   "en": "A favorite tool of the daemons, Blight Stones drain the life out of the ancient trees of Newerth to gradually restore the Health of those who invoke them. So helpful are these bleak runes that many among the Legion are known to carry them as well, despite being deemed anathema by learned Beast shamans."
+  },
+  {
+   "id": "item:Item_BlightStones:name",
+   "en": "Blight Stones"
+  },
+  {
+   "id": "itemtip:Item_BlightStones:1235",
+   "en": "Consumes a tree, regenerating 100 Health over 16 seconds.\n3 charges."
+  },
+  {
+   "id": "item:Item_Flayer:flavor",
+   "en": "A tool used by the Beboliths of the Eighth Circle to strip the flesh from their victims, a Flayer can also be used as a weapon by any warrior with a strong enough stomach. With its razor-sharp double blades and cruel, hooked prongs, the weapon is dangerous under normal circumstances and virtually lethal when it strikes the occasional critical blow."
+  },
+  {
+   "id": "item:Item_Flayer:name",
+   "en": "Flayer"
+  },
+  {
+   "id": "itemtip:Item_Flayer:1393",
+   "en": "+75 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_Flayer:1394",
+   "en": "+20% Critical Chance"
+  },
+  {
+   "id": "itemtip:Item_Flayer:1395",
+   "en": "+140% Critical Damage"
+  },
+  {
+   "id": "item:Item_ShadowMist:desc",
+   "en": "Consumable. Fits in the consumable slot.\n\nStock: 1/2 (Initial/Max)\nRestock Time: 10 minutes"
+  },
+  {
+   "id": "item:Item_ShadowMist:flavor",
+   "en": "On use, cloaks the user and nearby allied heroes."
+  },
+  {
+   "id": "item:Item_ShadowMist:name",
+   "en": "Shadow Mist"
+  },
+  {
+   "id": "itemtip:Item_ShadowMist:1788",
+   "en": "Activate to give yourself and nearby allies invisibility and +20% Movement Speed for 30 seconds. This invisibility cannot be seen through with revelation.\n\nWalking within a 1000 radius of a visible enemy or tower removes the effect and disables the item."
+  },
+  {
+   "id": "item:Item_IoynStone:desc",
+   "en": "Copies a major rune without consuming it, storing 3 charges of a lesser effect.\n\nEffect does not stack with other Ioyn Stones or Bottles."
+  },
+  {
+   "id": "item:Item_IoynStone:flavor",
+   "en": "A stone that can capture the essence of a Rune to use on other Allies later."
+  },
+  {
+   "id": "item:Item_IoynStone:name",
+   "en": "Ioyn Stone"
+  },
+  {
+   "id": "itemtip:Item_IoynStone:1542",
+   "en": "A stone that can copy the essence of a Rune to use on other Allies later."
+  },
+  {
+   "id": "itemtip:Item_IoynStone:1543",
+   "en": "Target a rune to copy and store it's effect (does not consume a major rune)."
+  },
+  {
+   "id": "itemtip:Item_IoynStone:1544",
+   "en": "+60 Max Health"
+  },
+  {
+   "id": "itemtip:Item_IoynStone:1545",
+   "en": "+45 Max Mana"
+  },
+  {
+   "id": "item:Item_SwordOfTheHigh:flavor",
+   "en": "The High Knights who served Maliken Grimm during his crusades--and are said to have joined him among the daemonic host--were each given a mystical sword, known as a Sword of the High. Some have been recovered, some are lost, but each is preciously valued, for they are honed to such razor sharpness that they inflict terrible damage on any enemy in their path."
+  },
+  {
+   "id": "item:Item_SwordOfTheHigh:name",
+   "en": "Sword of the High"
+  },
+  {
+   "id": "itemtip:Item_SwordOfTheHigh:1867",
+   "en": "+64 Attack Damage"
+  },
+  {
+   "id": "item:Item_AcolytesStaff:flavor",
+   "en": "As a student of the hidden forces of Newerth ascends in rank, he is awarded an Acolyte's Staff. By augmenting the acolyte's already impressive mental prowess, the crystalline staff is meant to open the way to the final secrets and eventual masterhood. In these times of strife, however, the staffs have found their way into many bloody and untutored hands."
+  },
+  {
+   "id": "item:Item_AcolytesStaff:name",
+   "en": "Acolyte's Staff"
+  },
+  {
+   "id": "itemtip:Item_AcolytesStaff:1151",
+   "en": "+25 Intelligence"
+  },
+  {
+   "id": "item:Item_BloodChalice:flavor",
+   "en": "No pain, no gain!"
+  },
+  {
+   "id": "item:Item_BloodChalice:name",
+   "en": "Blood Chalice"
+  },
+  {
+   "id": "itemtip:Item_BloodChalice:1238",
+   "en": "Use to sacrifice 175 Health to gain 100 Mana."
+  },
+  {
+   "id": "itemtip:Item_BloodChalice:1239",
+   "en": "On use, consumes 175 Health and grants 100 Mana.\n\nRecovers the consumed health if an enemy hero dies within range in the next 15 seconds. If not used, an enemy death will, instead, charge the Blood Chalice.\n\nIf charged, using the chalice will consume the charge instead of health. Max of 1 charge."
+  },
+  {
+   "id": "itemtip:Item_BloodChalice:1240",
+   "en": "+3 Intelligence"
+  },
+  {
+   "id": "item:Item_Frostburn:desc",
+   "en": "Passively applies a 30% Movement Speed Slow on attack for 3 seconds. Only slows by 15% when wielded by ranged heroes.\n\nThis item contains a Freeze Modifier which does not stack.\n\nThis item's Movement Speed bonus does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_Frostburn:flavor",
+   "en": "Freeze, Firebrand Modifier\nGrants a powerful slowing attack and blazing fast speed."
+  },
+  {
+   "id": "item:Item_Frostburn:name",
+   "en": "Frostburn"
+  },
+  {
+   "id": "itemtip:Item_Frostburn:1410",
+   "en": "+10 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_Frostburn:1411",
+   "en": "+16 Strength"
+  }
+ ],
+ "count": 197,
+ "chars": 17920
+}

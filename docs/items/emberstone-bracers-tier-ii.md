@@ -1,0 +1,40 @@
+# Наручи Углекамня (Emberstone Bracers)
+
+## Эффекты и описания
+
+- Реликвия, выжженная в бытие смертью вечной Жар-птицы.
+
+Этот предмет содержит пассивный бонус модификатора сокращения перезарядки способностей, который не складывается с другими предметами с модификатором сокращения перезарядки способностей.
+- Когда вы наносите непериодический урон, на цель накладывается дебафф, снижающий скорость передвижения на 40% и постепенно ослабевающий в течение 0,5 сек. Может срабатывать не чаще одного раза в 2 сек на одной цели.
+
+### Активация
+
+### Пассивные бонусы
+
+- +10 Силы
+- +10 ловкости
+- +10 интеллекта
+
+<details><summary>Оригинал (EN)</summary>
+
+- A relic scorched into existence by the death of the eternal Firebird.
+
+This item contains a passive Ability Cooldown Reduction Modifier bonus which does not stack with other Ability Cooldown Reduction Modifier items.
+- Whenever you deal non-DOT damage, apply a debuff that reduces Movement Speed by 40% tapering over 0,5 seconds. Can proc once per 2 seconds on a given target.
+
+**Activation**
+- 2.0s CD
+
+**Passive Bonuses**
+- +10 Strength
+- +10 Agility
+- +10 Intelligence
+
+</details>
+
+---
+
+## Технические данные
+
+- Внутреннее имя: `None` · id: `None`
+- Источник: <https://heroesofnewerth.com/ru/learnatorium/items/emberstone-bracers-tier-ii>

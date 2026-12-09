@@ -1,0 +1,455 @@
+{
+ "batch": 7,
+ "segments": [
+  {
+   "id": "ability:Ability_PuppetMaster3:desc",
+   "en": "Grants every 4th Attack a 1.5 / 1.75 / 2 / 2.25x Critical Strike with 25 / 50 / 75 / 100% Splash Damage.\n\nNot attacking for 12 / 10 / 8 / 6 seconds removes 1 charge on the skill, reducing the number of attacks to proc the next Whiplash instance."
+  },
+  {
+   "id": "ability:Ability_PuppetMaster3:name",
+   "en": "Whiplash"
+  },
+  {
+   "id": "ability:Ability_PuppetMaster4:desc",
+   "en": "Grants 15 / 30 / 45 Attack Speed.\n\nTarget an enemy unit to spawn an attackable 500 / 750 / 1000 Health Puppet linked to them with a leash range of 1500. The Puppet deals Magic Damage to the target equal to 110 / 120 / 130% of the incoming damage.\n\nAll Debuffs and Stuns applied to the Puppet are transferred to the linked target. Upon reaching 0 HP, Voodoo Puppet persists for another 1.5 / 2.25 / 3 seconds.\n\nStaff of the Master increases the Magic Damage taken to 130 / 155 / 180%. Leash range increased to 2000 units."
+  },
+  {
+   "id": "ability:Ability_PuppetMaster4:name",
+   "en": "Voodoo Puppet"
+  },
+  {
+   "id": "hero:puppet-master:lore",
+   "en": "Although all the daemons of the Hellbourne ranks are terrifying, few deserve to be called \"creepy.\" Yet that is the best word for the Puppet Master, whose smirks and gibbers and cackles of glee bespeak not just the specter of death, but something worse. His puppets are offenses to life -- either false things imbued with stolen life, or living things twisted to his will."
+  },
+  {
+   "id": "hero:puppet-master:name",
+   "en": "Puppet Master"
+  },
+  {
+   "id": "ability:Ability_Pestilence1:desc",
+   "en": "Take Flight to increase your Movement Speed by 15 / 30 / 45 / 60% and gain unitwalking for 10 seconds.\n\nFlight can be activated again once for 25 Mana to fly to a target location with 600 / 750 / 900 / 1050 Range, reducing the bonus movement speed by half afterwards.\n\nGoes on a 3 second cooldown if damaged by a player-controlled unit."
+  },
+  {
+   "id": "ability:Ability_Pestilence1:name",
+   "en": "Flight"
+  },
+  {
+   "id": "ability:Ability_Pestilence2:desc",
+   "en": "Call on the aid of your underground insect brethren to strike nearby enemies, dealing 75 / 125 / 175 / 225 Physical Damage and stunning them for 1.25 / 1.5 / 1.75 / 2 seconds and a -20% Movement Speed for 2 seconds afterwards."
+  },
+  {
+   "id": "ability:Ability_Pestilence2:name",
+   "en": "Impale"
+  },
+  {
+   "id": "ability:Ability_Pestilence3:desc",
+   "en": "Grants your attacks a 25% chance to Bash, stunning for 0.9 / 1 / 1.1 / 1.2 seconds and dealing 40 / 60 / 80 / 100 bonus Physical Damage.\n\nIf Gore is off-cooldown, when killing a lane creep, their body is launched 700 units in the direction that you are facing, dealing 40 / 60 / 80 / 100 Physical damage and applying a 0.5 / 0.55 / 0.6 / 0.65 second Stun.\n\nNon-hero enemies receive a 2 second Stun.\n\nDoes not stack with other forms of Bash."
+  },
+  {
+   "id": "ability:Ability_Pestilence3:name",
+   "en": "Gore"
+  },
+  {
+   "id": "ability:Ability_Pestilence4:desc",
+   "en": "Release a swarm of locusts at an enemy to Reveal it and apply -7 / -12 / -17 Armor for 16 / 20 / 24 seconds.\n\nStaff of the Master causes the ability to apply to all enemies in a targeted cone area, and deals 50 / 100 / 150 Physical Damage on impact."
+  },
+  {
+   "id": "ability:Ability_Pestilence4:name",
+   "en": "Swarm"
+  },
+  {
+   "id": "hero:pestilence:lore",
+   "en": "Once a councilor to the Moon Queen, Pestilence betrayed his people -- for as a male, he could never have come to rule them himself. With his own powers augmented by the Hellbourne, he is as strong as the queen he served in the past. But his arts are unholy: mindless, ravenous insects he calls forth, cruel and violent skills he deploys."
+  },
+  {
+   "id": "hero:pestilence:name",
+   "en": "Pestilence"
+  },
+  {
+   "id": "ability:Ability_Chipper1:desc",
+   "en": "Shoot a rocket in target direction, hitting the first enemy it touches. The rocket deals 90 / 100 / 110 / 120 Magic Damage and applies a Mini-Stun. It deals an additional 7% Max Health to non-boss units if it travelled 2000 units or more.\n\nIf the target is affected by Tar Toss, they will burn for 15 / 20 / 25 / 30 Magic Damage per second for each rocket hit. The rocket grants vision around itself.\n\nMax of 1 / 2 / 3 / 4 charges and recharge time of 3 / 2.66 / 2.33 / 2 seconds.\n\nStaff of the Master: Increases number of charges to 3 / 4 / 5 / 6, and damage is now dealt in a 250 radius."
+  },
+  {
+   "id": "ability:Ability_Chipper1:name",
+   "en": "Rocket Barrage"
+  },
+  {
+   "id": "ability:Ability_Chipper2:desc",
+   "en": "Smother target location in tar, applying up to -20 / -40 / -60 / -80% Movement Speed and -10 / -20 / -30 / -40% Attack Speed to enemy units at the center for up to 2 / 3 / 4 / 5 seconds .\n\nThe further away a unit is from the center of the tar, the weaker the slow."
+  },
+  {
+   "id": "ability:Ability_Chipper2:name",
+   "en": "Tar Toss"
+  },
+  {
+   "id": "ability:Ability_Chipper3:desc",
+   "en": "Channel the energy of a neutron field to shield to an Ally for 20 seconds, absorbing 105 / 200 / 295 / 380 Magic Damage.\n\nYou receive mana equal to half the damage absorbed."
+  },
+  {
+   "id": "ability:Ability_Chipper3:name",
+   "en": "Focus Buffer"
+  },
+  {
+   "id": "ability:Ability_Chipper4:desc",
+   "en": "Create Saw Blades in a line that last for 8 seconds.\n\nDeals 200 / 300 / 400 Magic Damage to enemies who touch the blades, followed by 75 / 125 / 175 Magic Damage per second and Restrain if they are touching the blades."
+  },
+  {
+   "id": "ability:Ability_Chipper4:name",
+   "en": "Sawblade Showdown"
+  },
+  {
+   "id": "hero:the-chipper:lore",
+   "en": "The elusive chiprel race has spent countless years avoiding conflict, but the Hellbourne are not a threat easily ignored. The Chipper has taken action, piloting an advanced tactical combat and acorn collection machine. Armed with missiles, tar dispensers, and deployable saw blades, The Chipper is ready for war."
+  },
+  {
+   "id": "hero:the-chipper:name",
+   "en": "The Chipper"
+  },
+  {
+   "id": "ability:Ability_Blacksmith1:desc",
+   "en": "Hurl a scorching Fireball at an enemy, dealing 95 / 155 / 215 / 275 Magic Damage and stunning for 1.5 seconds. Increase stun duration by 0.3 per multicast."
+  },
+  {
+   "id": "ability:Ability_Blacksmith1:name",
+   "en": "Fireball"
+  },
+  {
+   "id": "ability:Ability_Blacksmith2:desc",
+   "en": "Throw a Flaming hammer at an enemy to light them on fire, dealing 20 / 25 / 30 / 35 Magic Damage per second and applying -15 / -20 / -25 / -30% Movement Speed and tapering -1 / -2 / -3 / -4 Magic Armor for 5 / 6 / 7 / 8 seconds."
+  },
+  {
+   "id": "ability:Ability_Blacksmith2:name",
+   "en": "Flaming Hammer"
+  },
+  {
+   "id": "ability:Ability_Blacksmith3:desc",
+   "en": "Buff an ally with Frenzy for 30 seconds, granting 6 / 9 / 12 / 15% Movement Speed, 20 / 30 / 40 / 50 Attack Speed, and 30 Cast Speed. Grants you an additional 10% Movement Speed and 10 / 15 / 20 / 25 Attack Speed."
+  },
+  {
+   "id": "ability:Ability_Blacksmith3:name",
+   "en": "Frenzy"
+  },
+  {
+   "id": "ability:Ability_Blacksmith4:desc",
+   "en": "Grants Fireball and Frenzy a chance to multicast up to 2 / 3 / 4 times.\n\nDecreases Fireball's cooldown by 1 / 2 / 3 seconds but increases Mana Cost by 10 / 40 / 70.\nIncreases Flaming Hammer's AoE by 100 / 200 / 300.\nDecreases Frenzy's cooldown by 5 / 10 / 15 seconds.\n\nStaff of the Master adds Risky Cast to this ability, costing 30% of your Max Mana to cast an instance of level 4 Fireball on an enemy unit.\n\nYour auto attacks also have a 15% chance to cast Fireball, Flaming Hammer, and/or Frenzy. These casts cannot multi-cast and do not share cooldown with your normal abilities."
+  },
+  {
+   "id": "ability:Ability_Blacksmith4:name",
+   "en": "Chaotic Flames"
+  },
+  {
+   "id": "hero:blacksmith:lore",
+   "en": "The smoke-blackened foundries of the Iron City have long been known to produce the endless stream of weapons and armor that make the Legion's war against the Hellbourne possible. But now, as manpower becomes harder to replace than supplies, the very Blacksmiths themselves have joined the battlefield, bringing strength earned through decades of toil and a mastery over fire itself."
+  },
+  {
+   "id": "hero:blacksmith:name",
+   "en": "Blacksmith"
+  },
+  {
+   "id": "ability:Ability_Revenant1:desc",
+   "en": "Target yourself or an ally to add a bonus 50 / 80 / 110 / 140 Magic Damage to their next 2 attacks. Enemies affected also receive a stacking 20%, 4 second Movement Speed Slow.\n\nBuff lasts 5 seconds per attack."
+  },
+  {
+   "id": "ability:Ability_Revenant1:name",
+   "en": "Defile"
+  },
+  {
+   "id": "ability:Ability_Revenant2:desc",
+   "en": "Target a unit to deal 15 / 25 / 35 / 45 Magic Damage per second for 6 seconds to enemies within a 300 unit radius.\n\nEnemies affected suffer -1 / 2 / 3 / 4 Magic Armor."
+  },
+  {
+   "id": "ability:Ability_Revenant2:name",
+   "en": "Mortification"
+  },
+  {
+   "id": "ability:Ability_Revenant3:desc",
+   "en": "Target yourself or an ally to grant them a 12 / 15 / 18 / 21 second Stealth with a 1 second fade time.\n\nAttacking out this stealth will reduce the target's Armor by 1 / 2 / 3 / 4."
+  },
+  {
+   "id": "ability:Ability_Revenant3:name",
+   "en": "Essence Shroud"
+  },
+  {
+   "id": "ability:Ability_Revenant4:desc",
+   "en": "You may now cast all of your abilities while affected by Essence Shroud and upgrades your abilities as you level up Manifestation:\n• Level 1 - Essence Shroud increases Movement Speed by 18%.\n• Level 2 - Defile also grants an Attack Speed buff of 120, spent by any attack.\n• Level 3 - Mortification reduces healing, lifesteal and regeneration received by 33%.\n\nReplicates your abilities on up to 0 / 1 / 2 additional targets in range.\n\nThis skill can be upgraded at levels 4, 8 and 12.\n\nStaff of the Master: The level of this ability is increased by one, up to level 4.\nAt level 4 of Manifestation, your abilities replicate on up to 4 additional targets in range."
+  },
+  {
+   "id": "ability:Ability_Revenant4:name",
+   "en": "Manifestation"
+  },
+  {
+   "id": "hero:revenant:lore",
+   "en": "Risen from the souls of the fallen and forgotten, the revenant courses through battle a fiery remembrance of the ill fate that the damned of war are destined to fulfill. Soldiers and sorcerers alike cringe at the revenant's silent howl, a savage memory of battles past. Those who look into its empty gaze will find nothing but oblivion."
+  },
+  {
+   "id": "hero:revenant:name",
+   "en": "Revenant"
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood1:desc",
+   "en": "Load an Explosive Flare at target location, dealing 25 / 50 / 75 / 100 Magic Damage and an additional 50 / 100 / 150 / 200 Magic Damage over 2 seconds to enemies hit.\n\nInitial damage affects buildings. Slows Movement Speed by 15 / 20 / 25 / 30%. Grants vision in the area for 4 seconds."
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood1:name",
+   "en": "Explosive Flare"
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood2:desc",
+   "en": "Grants attacks a 40% chance to apply an additional 16 / 34 / 52 / 70 Physical Damage and 0.05 / 0.1 / 0.15 / 0.2 second Stun to enemy units.\n\nIllusions cannot proc the Stun."
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood2:name",
+   "en": "Hollowpoint Shells"
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood3:desc",
+   "en": "Grants 75 / 150 / 225 / 300 attack range and vision.\n\nProvides allied units within radius a 30 / 40 / 50 / 60% Chance to gain True Strike on their attacks."
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood3:name",
+   "en": "Dead Eye"
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood4:desc",
+   "en": "Target an enemy up to 2000 / 2500 / 3000 units away. After channeling for 1.7 seconds, fire a powerful shot that deals 350 / 525 / 700 Magic Damage and stuns for 0.2 seconds. The channel is cancelled if the target moves more than 4000 units away.\n\nStaff of the Master reduces the Mana Cost to 100 / 200 / 300 and shoots a second Money Shot with 35% power to the nearest enemy hero within 1500 radius of the target. Money Shot no longer has a cancel range, and its cooldown now resets whenever you kill an enemy hero."
+  },
+  {
+   "id": "ability:Ability_FlintBeastwood4:name",
+   "en": "Money Shot"
+  },
+  {
+   "id": "hero:flint-beastwood:lore",
+   "en": "For years, the Beasts told of a twisted man-thing that stalked them through the Rulian marshes, leaving a trail of corpses in his wake. The humans dubbed him \"Flint Beastwood\" -- playing on his flint-lock firearms and his residence in the Beasts' forests. Fast to draw, fast to kill, fast to laugh about the deed, Flint has now spread his carnage beyond the marshes to wherever he can find the Legion."
+  },
+  {
+   "id": "hero:flint-beastwood:name",
+   "en": "Flint Beastwood"
+  },
+  {
+   "id": "ability:Ability_Rampage1:desc",
+   "en": "Charge towards an enemy unit through all terrains, pouncing on them when close and dealing 100 / 140 / 180 / 220 Physical Damage and stunning for 1 / 1.2 / 1.4 / 1.6 seconds while knocking them back.\n\nEnemy heroes in your way will be Horned Striked. If the target dies early, Stampede will be placed on a 10 second cooldown instead.\n\nStaff of the Master effects: grants Magic Immunity while active. Stampede's cooldown will refresh upon a hero kill/assist."
+  },
+  {
+   "id": "ability:Ability_Rampage1:name",
+   "en": "Stampede"
+  },
+  {
+   "id": "ability:Ability_Rampage2:desc",
+   "en": "Grants 4 / 6 / 8 / 10% Movement Speed.\n\nTrample for 4 seconds, gaining Unitwalking and disarming yourself and causing you to emit a shockwave every 225 units travelled. Each shockwave deals 15 / 30 / 45 / 60 + 25% of your Attack Damage as Physical Damage.\n\nStaff of the Master also grants you 40% Stun and Debuff Resistance while trampling."
+  },
+  {
+   "id": "ability:Ability_Rampage2:name",
+   "en": "Might of the Herd"
+  },
+  {
+   "id": "ability:Ability_Rampage3:desc",
+   "en": "Grants your next attack 60 / 90 / 120 / 150 bonus Physical Damage and applies a 80% Movement Speed Slow for 1.5 / 2 / 2.5 / 3 seconds to the target.\n\nGrants a 15% Movement Speed boost for 1.5 seconds after. Illusions deal 33% damage upon proccing. Reduces cooldown by 1 second for every 1000 units travelled."
+  },
+  {
+   "id": "ability:Ability_Rampage3:name",
+   "en": "Horned Strike"
+  },
+  {
+   "id": "ability:Ability_Rampage4:desc",
+   "en": "Chain up an enemy hero to drag them behind you for 3 / 3.5 / 4 seconds, while granting you 50 / 75 / 100% Slow Resistance. The target will take 35 / 45 / 55% of the distance as Physical Damage as it is dragged."
+  },
+  {
+   "id": "ability:Ability_Rampage4:name",
+   "en": "The Chains That Bind"
+  },
+  {
+   "id": "hero:rampage:lore",
+   "en": "A ranger of the vast plains of Seradati, Rampage has captured in his human form the strength of the Beasts. Atop his mighty rhino Horatio, Rampage smashes through enemy lines and moves at times with unnerving speed."
+  },
+  {
+   "id": "hero:rampage:name",
+   "en": "Rampage"
+  },
+  {
+   "id": "ability:Ability_VoodooJester1:desc",
+   "en": "Throw a wretched mix of cursed chemicals at an enemy unit, stunning them for 1.5 seconds. Bounces to random nearby visible enemies 2 / 4 / 6 / 8 times, dealing 50 Magic Damage and stunning them for 1 second.\n\nCreeps are stunned for 5 seconds and take 75 / 100 / 125 / 150 Magic Damage"
+  },
+  {
+   "id": "ability:Ability_VoodooJester1:name",
+   "en": "Acid Cocktail"
+  },
+  {
+   "id": "ability:Ability_VoodooJester2:desc",
+   "en": "Target an ally to apply Good Mojo or an enemy to apply Bad Mojo for 8 seconds.\n\nGood Mojo heals the target for 15 / 25 / 35 / 45 Health per second (0.5x for other allies in radius).\n\nBad Mojo deals 15 / 25 / 35 / 45 Magic Damage per second to the target (0.5x for other enemies in radius)."
+  },
+  {
+   "id": "ability:Ability_VoodooJester2:name",
+   "en": "Mojo"
+  },
+  {
+   "id": "ability:Ability_VoodooJester3:desc",
+   "en": "Curse the very ground the enemy walks on, dealing 8 / 12 / 16 / 20 Magic Damage per second for 12 seconds.\n\nIn addition, every 4 seconds, Cursed targets take 16 / 24 / 32 / 40% of Health lost in Magic Damage since Cursed was applied."
+  },
+  {
+   "id": "ability:Ability_VoodooJester3:name",
+   "en": "Cursed Ground"
+  },
+  {
+   "id": "ability:Ability_VoodooJester4:desc",
+   "en": "Channel a deadly invulnerable Spirit Ward at target location for up to 8 seconds that attacks the nearest enemy hero, dealing 60 / 90 / 120 Physical Damage per hit. At level 3, the attacks will bounce to an additional target.\n\nStaff of the Master increases the Spirit Ward's Damage to 90 / 120 / 150 and increases the number of bounces to 0 / 1 / 2 additional targets, and is no longer channeling (but still cancels if Stunned, Silenced or killed)."
+  },
+  {
+   "id": "ability:Ability_VoodooJester4:name",
+   "en": "Spirit Ward"
+  },
+  {
+   "id": "hero:voodoo-jester:lore",
+   "en": "The Voodoo Jester haunts the dreams of countless warriors with his demented laughter, glowing eyes, and deadly magic. It is said that every time a child weeps, his power grows stronger, though some believe this rumor was invented by parents to quiet their unruly children."
+  },
+  {
+   "id": "hero:voodoo-jester:name",
+   "en": "Voodoo Jester"
+  },
+  {
+   "id": "ability:Ability_AttributeBoost:desc",
+   "en": "Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it cannot act, loses 55 / 95 / 135 Health per second and you heal 55 / 95 / 135 Health per second, but you are also Restrained for the duration. Dying or Teleporting causes you to spit the enemy back out."
+  },
+  {
+   "id": "ability:Ability_AttributeBoost:name",
+   "en": "Gorge"
+  },
+  {
+   "id": "ability:Ability_Devourer1:desc",
+   "en": "Launch your Guttling Hook towards a target location, pulling the first unit it latches on to you. Enemies are Mini-Stunned and take 135 / 210 / 285 / 360 Physical Damage."
+  },
+  {
+   "id": "ability:Ability_Devourer1:name",
+   "en": "Guttling Hook"
+  },
+  {
+   "id": "ability:Ability_Devourer2:desc",
+   "en": "Toggleable.\n\nAllow your body to decay to release a poisonous gas at the cost of draining your own health over time, dealing 30 / 60 / 90 / 120 Magic Damage per second. Nearby enemies are slowed by -20% Movement Speed."
+  },
+  {
+   "id": "ability:Ability_Devourer2:name",
+   "en": "Decay"
+  },
+  {
+   "id": "ability:Ability_Devourer3:desc",
+   "en": "Grants 0 / 2 / 3 / 4 / 5 Magic Armor.\n\nPermanently gain 0 / 1 / 1.25 / 1.5 / 1.75 Strength when a nearby enemy hero dies."
+  },
+  {
+   "id": "ability:Ability_Devourer3:name",
+   "en": "Cadaver Armor"
+  },
+  {
+   "id": "ability:Ability_Devourer4:desc",
+   "en": "Feast on an enemy's flesh for up to 3 seconds, dealing 75 / 125 / 175 Magic Damage per second and Healing you for that amount and stunning them. For each second that Devour is channeled, you temporarily gain increased radius on Decay.\n\nStaff of the Master: grants the Gorge subability, which you can use to swallow enemies whole, disabling them and causes them to lose 55 / 95 / 135 Health per second and healing you for 55 / 95 / 135 Health per second, but you are also Restrained for the duration."
+  },
+  {
+   "id": "ability:Ability_Devourer4:name",
+   "en": "Devour"
+  },
+  {
+   "id": "hero:devourer:lore",
+   "en": "Consuming and destroying all in its path, the corpulent, putrid Devourer exists only to feed. No pain can match the agony of its hunger, and so it shrugs off all attacks, spreading its rot and disease across the battlefield like doom itself."
+  },
+  {
+   "id": "hero:devourer:name",
+   "en": "Devourer"
+  },
+  {
+   "id": "ability:Ability_Swiftblade1:desc",
+   "en": "Work yourself into a Blade Frenzy for 5 seconds, dealing 75 / 95 / 115 / 135 Magic Damage per second to nearby enemies while making you unable to crit.\n\nDispels debuffs and grants Magic Immunity."
+  },
+  {
+   "id": "ability:Ability_Swiftblade1:name",
+   "en": "Blade Frenzy"
+  },
+  {
+   "id": "ability:Ability_Swiftblade2:desc",
+   "en": "Grants a 10 / 15 / 20 / 25% chance to deal your Attack Damage to an attacking enemy hero. This effect is disabled while Counter Attack is active.\n\nActivate to block all incoming autoattacks for 1.6 / 1.9 / 2.2 / 2.5 seconds, while countering with your autoattacks against the next 1 / 2 / 3 / 4 hero attacks during this time. These counterattacks proc Way of the Sword.\n\nStaff of the Master grants Counter Attack invulnerability & a Blink Strike effect when Counter Attack expires if you block a hero attack while it was active."
+  },
+  {
+   "id": "ability:Ability_Swiftblade2:name",
+   "en": "Counter Attack"
+  },
+  {
+   "id": "ability:Ability_Swiftblade3:desc",
+   "en": "Grants a 15 / 20 / 25 / 30% chance of dealing a 1.75x critical attack."
+  },
+  {
+   "id": "ability:Ability_Swiftblade3:name",
+   "en": "Way of the Sword"
+  },
+  {
+   "id": "ability:Ability_Swiftblade4:desc",
+   "en": "Swiftly slash an enemy unit and Mini-Stun it and then slash it or other nearby enemy units again, becoming invulnerable and dealing 200 Physical Damage and teleporting to it. Resets attack cooldown when cast.\n\nSwift Slashes up to 3 / 5 / 8 slashes and regular autoattack instances can trigger while Swift Slashing.\n\nStaff of the Master increases the Swift Slashes count to 5 / 7 / 10 and reduces cooldown to 110 / 100 / 90 seconds."
+  },
+  {
+   "id": "ability:Ability_Swiftblade4:name",
+   "en": "Swift Slashes"
+  },
+  {
+   "id": "hero:swiftblade:lore",
+   "en": "The unique armor worn by this mysterious warrior is said to have been uncovered in the ruins of an ancient city. Whether the armor imbues the famed speed and pinpoint accuracy possessed by the warrior called Swiftblade, or whether he would be equally mighty without it, none can say."
+  },
+  {
+   "id": "hero:swiftblade:name",
+   "en": "Swiftblade"
+  },
+  {
+   "id": "ability:Ability_Dampeer1:desc",
+   "en": "Instill terror within nearby foes, dealing 75 / 125 / 175 / 225 Magic Damage and applying a 1 second Fear.\n\nIncrease the damage by 40 and the fear duration by 0.25 seconds for each Essence Dampeer possesses."
+  },
+  {
+   "id": "ability:Ability_Dampeer1:name",
+   "en": "Terrorize"
+  },
+  {
+   "id": "ability:Ability_Dampeer2:desc",
+   "en": "Take flight towards an enemy. Every time you pass through an enemy, deal 80 / 110 / 140 / 170 Magic Damage to them and you are healed for 16 / 22 / 28 / 34.\n\nIncreases the damage by 30 and heal by 10 for each Essence you possess."
+  },
+  {
+   "id": "ability:Ability_Dampeer2:name",
+   "en": "Vampiric Flight"
+  },
+  {
+   "id": "ability:Ability_Dampeer3:desc",
+   "en": "Grants nearby allied melee units 15 / 20 / 25 / 30% Lifesteal. Ranged allies gain 2.5 / 5 / 7.5 / 10% Lifesteal.\n\nToggle to affect only nearby allied heroes.\n\nGain 15 Attack Speed for each Essence you possess."
+  },
+  {
+   "id": "ability:Ability_Dampeer3:name",
+   "en": "Bloodthirst"
+  },
+  {
+   "id": "ability:Ability_Dampeer4:desc",
+   "en": "Take a massive bite of an enemy's flesh, dealing 200 / 300 / 400 Magic Damage to them while you are healed for the damage done. Deals 30 / 50 / 70 more damage for each Essence you possess and kills creeps instantly.\n\nAdds an Essence whenever Consume is used, or 3 Essences if it kills an enemy hero. You may hold up to 3 Essences at a time. Upon death, you lose 1 Essence.\n\nStaff of the Master increases the Essence cap from 3 to 6. If Dampeer has more than 3 Essences on death, he loses 2 instead of 1."
+  },
+  {
+   "id": "ability:Ability_Dampeer4:name",
+   "en": "Consume"
+  },
+  {
+   "id": "hero:dampeer:lore",
+   "en": "In the darkest days of the war, when starvation stalked the land, it is said that some men turned to eating the flesh of the dead -- and then, the flesh of the living. Perhaps that is the origin of Dampeer, a monster who feeds on the lifeforce of his foes, spreading terror before his tattered wings, his pants the only remnants of his humanity."
+  },
+  {
+   "id": "hero:dampeer:name",
+   "en": "Dampeer"
+  },
+  {
+   "id": "ability:Ability_Accursed1:desc",
+   "en": "Burst the air around a target at the cost of 50 / 75 / 100 / 125 Magic Damage to yourself, dealing 100 / 150 / 200 / 250 Magic Damage if it's an enemy or healing for 100 / 150 / 200 / 250 Health if it's an ally."
+  },
+  {
+   "id": "ability:Ability_Accursed1:name",
+   "en": "Cauterize"
+  },
+  {
+   "id": "ability:Ability_Accursed2:desc",
+   "en": "Cover an Ally in a shield of flames for 15 seconds, removing Debuffs and stuns and absorbing up to 110 / 140 / 170 / 200 damage.\n\nIf the shield hits its limit, it explodes and deals 110 / 140 / 170 / 200 Magic Damage to nearby enemies."
+  },
+  {
+   "id": "ability:Ability_Accursed2:name",
+   "en": "Fire Shield"
+  }
+ ],
+ "count": 112,
+ "chars": 17558
+}

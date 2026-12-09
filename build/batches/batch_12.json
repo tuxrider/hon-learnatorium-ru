@@ -1,0 +1,619 @@
+{
+ "batch": 12,
+ "segments": [
+  {
+   "id": "itemtip:Item_IconOfTheGoddess:1522",
+   "en": "Grants bonus HP & Mana Regeneration per enemy hero death near you."
+  },
+  {
+   "id": "itemtip:Item_IconOfTheGoddess:1523",
+   "en": "+-70% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:Item_IconOfTheGoddess:1524",
+   "en": "+450 Max Health"
+  },
+  {
+   "id": "item:Item_AdevesCloak:desc",
+   "en": "While off cooldown, taking damage from player-controlled enemy sources starts a 3 second timer on the item and starts accumulating damage. The timer is refreshed each time you take damage from player-controlled enemy sources.\n\nIf the accumulated post-mitigation damage exceeds 20% of your Max Health or 300 (whichever is higher) while the timer is active, the item is placed on cooldown and Adeve's Protection is applied for 3 seconds.\n\nAdeve's Protection grants 15 / 25 Health Regeneration and 10 / 20 Mana Regeneration, 20 / 50% Debuff and Stun Reduction, 20 / 50% Damage Reduction, and 85 / 60% Damage Output reduction."
+  },
+  {
+   "id": "item:Item_AdevesCloak:flavor",
+   "en": "A cloak from a mysterious mage focused on warding off unexpected lethal bursts of damage."
+  },
+  {
+   "id": "item:Item_AdevesCloak:name",
+   "en": "Adeve's Cloak"
+  },
+  {
+   "id": "itemtip:Item_AdevesCloak:1155",
+   "en": "Anti-burst passive\nCan be upgraded 1 time."
+  },
+  {
+   "id": "itemtip:Item_AdevesCloak:1156",
+   "en": "+150 Max Health"
+  },
+  {
+   "id": "itemtip:Item_AdevesCloak:1157",
+   "en": "+120 Max Mana"
+  },
+  {
+   "id": "item:Item_DaemonicBreastplate:desc",
+   "en": "Applies a positive armor aura to nearby allied units and structures and a negative armor aura to nearby enemy units and structures.\n\nPower of the aura can be swapped on use."
+  },
+  {
+   "id": "item:Item_DaemonicBreastplate:flavor",
+   "en": "Daemonic Breastplates carry within them damned souls shrieking out for blood sacrifices. These spirits help defend not only the wearer but his allies, but far more importantly weaken the defenses of foes and accelerate the attacks of the wearer and any nearby friends."
+  },
+  {
+   "id": "item:Item_DaemonicBreastplate:name",
+   "en": "Daemonic Breastplate"
+  },
+  {
+   "id": "itemtip:Item_DaemonicBreastplate:1306",
+   "en": "Grants an armor and attack speed aura to allies. Reduces armor of enemies."
+  },
+  {
+   "id": "itemtip:Item_DaemonicBreastplate:1307",
+   "en": "Currently in Enemy Mode\n\nOn use, swaps between Ally or Enemy mode.\n\nIn Ally mode, passively grants:\nAllies: +7 Armor/25 Attack Speed\nEnemies: -3 Armor\n\nIn Enemy mode, passively grants:\nAllies: +3 Armor/25 Attack Speed\nEnemies: -7 Armor"
+  },
+  {
+   "id": "item:Item_Riftshards:desc",
+   "en": "On attack, grants a 25% chance to deal a 1.25 / 1.5 / 1.75 / 2x critical strike and 2.5 / 5 / 7.5 / 10% of the target's Max Health as bonus damage (except vs. Bosses).\n\nAfter obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded 3 times."
+  },
+  {
+   "id": "item:Item_Riftshards:flavor",
+   "en": "When Hellbourne rifts are closed, they leave behind unhealed scars that taint the land for years. Daemon and mortal alike have discovered that Riftshards harvested from this unholy ground can be used as powerful enhancements to weapons, especially given their occasional tendency to explode for massive damage.\n\nAfter obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded three times."
+  },
+  {
+   "id": "item:Item_Riftshards:name",
+   "en": "Riftshards"
+  },
+  {
+   "id": "itemtip:Item_Riftshards:1749",
+   "en": "Grants a chance to deal critical strikes on attack.\nCan be upgraded 3 times."
+  },
+  {
+   "id": "item:Item_FrostfieldPlate:desc",
+   "en": "Gain 3 mana per Enemy unit killed.\n\nGrants an aura to reduce enemy Attack Speed."
+  },
+  {
+   "id": "item:Item_FrostfieldPlate:flavor",
+   "en": "In the bitterly cold northern reaches of Newerth, enterprising scholars have found a means to forge armor from ice itself. The famous Frostfield Plate armor not only keeps its wearer's mind bracingly alert, it also chills and slows any nearby foe. Perhaps most remarkably, at the flip of a switch the armor can release the explosive cold stored within."
+  },
+  {
+   "id": "item:Item_FrostfieldPlate:name",
+   "en": "Frostfield Plate"
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:1415",
+   "en": "Grants an aura to reduce enemy Attack Speed. Activate to heavily Slow nearby enemies."
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:1416",
+   "en": "Releases an expanding ring of ice that deals 200 Magic Damage to enemies in radius and applies Frostfield for 4 seconds.\n\nGrants 800 day and night Clearvision around self on cast for 2 seconds."
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:1417",
+   "en": "+35 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:1418",
+   "en": "+14 Armor"
+  },
+  {
+   "id": "item:Item_NullfireBlade:desc",
+   "en": "Burns the targets mana, dealing damage based on the mana burnt.\n\nCan be upgraded 2 times. Level 2+ activation dispels buffs on enemy targets, while Level 3 activation can target self to dispel debuffs."
+  },
+  {
+   "id": "item:Item_NullfireBlade:flavor",
+   "en": "Forged on a plane of Hell devoid of matter or energy, the Nullfire Blade seeks always to destroy magic around it, whether by burning it out of a foe or stripping him of enchantments. In addition, the vortex of emptiness it projects around itself bestows both speed and insight to one who wields it."
+  },
+  {
+   "id": "item:Item_NullfireBlade:name",
+   "en": "Nullfire Blade"
+  },
+  {
+   "id": "itemtip:Item_NullfireBlade:1660",
+   "en": "Mana Combustion Modifier\nBurns enemy mana and slows.\nCan be upgraded 2 times."
+  },
+  {
+   "id": "itemtip:Item_NullfireBlade:1661",
+   "en": "Target an enemy unit to apply a Tapering 60% Movement Speed Slow to them for 4 seconds. Deals 800 True Damage to summoned units and instantly kills illusions."
+  },
+  {
+   "id": "item:Item_DoomBringer:desc",
+   "en": "This item cannot be dropped, sold, moved to stash or destroyed, and cannot enter the Flying Courier's inventory.\n\nEach hero kill adds 1 charge to Doom Bringer, increasing its Bonus Attack Damage by 10 per charge, up to a maximum of 20 charges. Charges are not lost upon dropping the item."
+  },
+  {
+   "id": "item:Item_DoomBringer:flavor",
+   "en": "The ultimate craft work of Hellbourne smiths are Doom Bringer blades, so powerful that even the daemons themselves fear them. The swords, ensouled with the spirits of great but sinful warriors, are so proud that they will abandon a master who falls in battle rather than serve one they deem a failure."
+  },
+  {
+   "id": "item:Item_DoomBringer:name",
+   "en": "Doom Bringer"
+  },
+  {
+   "id": "itemtip:Item_DoomBringer:1333",
+   "en": "This item will drop on death if killed by an enemy player."
+  },
+  {
+   "id": "itemtip:Item_DoomBringer:1334",
+   "en": "300 Damage.\nDrops upon wielder's death.\nCannot be destroyed."
+  },
+  {
+   "id": "itemtip:Item_DoomBringer:1335",
+   "en": "+300 Attack Damage"
+  },
+  {
+   "id": "item:Item_WhisperingHelm:flavor",
+   "en": "Whispering Helms are gifts from the Hellbourne to their corrupted lieutenants. Although the helmets provide both armor and enhanced attacking power, as well as the ability to drain the life out of an enemy, it is the spirits within the helms-which both drive the wearer mad and can be called upon to dominate the minds of lesser creatures-that are most terrifying."
+  },
+  {
+   "id": "item:Item_WhisperingHelm:name",
+   "en": "Whispering Helm"
+  },
+  {
+   "id": "itemtip:Item_WhisperingHelm:1937",
+   "en": "Lifesteal Modifier\nGrants lifesteal and the ability to mind control enemy units."
+  },
+  {
+   "id": "itemtip:Item_WhisperingHelm:1938",
+   "en": "Dominates the target, taking control of it and switching its team permanently. You can only Dominate one unit at a time.\n\nThe unit gains a minimum Max Health of 700, 1 Mana Regeneration, bonus Damage equal to 15% of your own and bonus Movement Speed equal to 10% of your own."
+  },
+  {
+   "id": "item:Item_AlacrityBand:flavor",
+   "en": "Alacrity Bands were conjured by The Divine Coterie as a means to quicken their tumbling, juggling, and stage combat in order to further impress their audiences. They didn't care if the crowd was made of peasants or nobles -- they just wanted to put on an amazing show. When a half-drunk and superstitious baron accused them of witchcraft for possessing such agility and ordered them burned at the stake, the performers found another purpose for the Alacrity Bands: defending oneself and attacking one's assailant with a stunning level of speed and zeal. It was a short matter of time before the accessories were carried into battle, and the mass graves began to fill faster than ever."
+  },
+  {
+   "id": "item:Item_AlacrityBand:name",
+   "en": "Alacrity Band"
+  },
+  {
+   "id": "itemtip:Item_AlacrityBand:1160",
+   "en": "+30 Attack Speed"
+  },
+  {
+   "id": "item:Item_Stormspirit:desc",
+   "en": "The Movement Speed bonus on this item stacks with itself and other movement speed items."
+  },
+  {
+   "id": "item:Item_Stormspirit:flavor",
+   "en": "Ever since the War of the Ancients, wild Stormspirits have scourged the surface of Newerth. With the right rituals and words of binding, a Stormspirit can be bound as a familiar, bestowing enhanced magical powers, the spirit's own speed, and the ability to call forth the winds against one's foes."
+  },
+  {
+   "id": "item:Item_Stormspirit:name",
+   "en": "Stormspirit"
+  },
+  {
+   "id": "itemtip:Item_Stormspirit:1858",
+   "en": "Cast to envelop the target hero in an invulnerable cyclone for 2 seconds."
+  },
+  {
+   "id": "itemtip:Item_Stormspirit:1859",
+   "en": "Applies Cycloned to target hero for 2 seconds.\n\nAfter it ends, applies Windswept to the target for 1 second. Cannot apply Stormspirit to a target who has already been affected within 3 seconds after the target has landed."
+  },
+  {
+   "id": "itemtip:Item_Stormspirit:1860",
+   "en": "+25 Movement Speed"
+  },
+  {
+   "id": "item:Item_Codex:desc",
+   "en": "After obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded 4 times."
+  },
+  {
+   "id": "item:Item_Codex:flavor",
+   "en": "The antiquarian monks of the Merugian Order, long since vanished from Newerth, are known for the illuminated manuscripts hidden in their far-flung monasteries. Filled with the uncovered secrets of the Ancients, a Merugian Codex can help one gain a better understanding of the world, so much so that he grows in all abilities and even combat prowess. Moreover, the books contain devastating sorceries derived from Ancient technology."
+  },
+  {
+   "id": "item:Item_Codex:name",
+   "en": "Codex"
+  },
+  {
+   "id": "itemtip:Item_Codex:1281",
+   "en": "Cast to deal massive Magic Damage to a target.\nCan be upgraded 4 times."
+  },
+  {
+   "id": "itemtip:Item_Codex:1282",
+   "en": "Deals 375 / 500 / 625 / 750 / 875 Magic Damage to target."
+  },
+  {
+   "id": "itemtip:Item_Codex:1283",
+   "en": "+4 Strength"
+  },
+  {
+   "id": "itemtip:Item_Codex:1284",
+   "en": "+4 Agility"
+  },
+  {
+   "id": "itemtip:Item_Codex:1285",
+   "en": "+14 Intelligence"
+  },
+  {
+   "id": "item:Item_Dreamcatcher:desc",
+   "en": "When an enemy hero dies within 1000 radius of you, Dreamcatcher gains a charge.\n\nEach use consumes 1 charge. This item does not get negated by Null Stone. While not at max charges, passively gains 1 charge every 3 minutes."
+  },
+  {
+   "id": "item:Item_Dreamcatcher:flavor",
+   "en": "This item is a dream."
+  },
+  {
+   "id": "item:Item_Dreamcatcher:name",
+   "en": "Dreamcatcher"
+  },
+  {
+   "id": "itemtip:Item_Dreamcatcher:1339",
+   "en": "Charge with hero deaths. Use charges to heal or damage."
+  },
+  {
+   "id": "itemtip:Item_Dreamcatcher:1340",
+   "en": "Target an ally (or self) to heal them for 300 Health over 10 seconds and increase their healing and regeneration by 50% for the duration. Taking damage from enemies except for Lane Creeps reduces the effectiveness of the state by 60%.\n\nTarget an enemy to deal 300 Magic Damage over 10 seconds and reduce their healing by 75% for the duration."
+  },
+  {
+   "id": "itemtip:Item_Dreamcatcher:1341",
+   "en": "+5 Strength"
+  },
+  {
+   "id": "itemtip:Item_Dreamcatcher:1342",
+   "en": "+20 Movement Speed"
+  },
+  {
+   "id": "itemtip:Item_Dreamcatcher:1343",
+   "en": "+250 Max Health"
+  },
+  {
+   "id": "item:Item_WardOfSight:desc",
+   "en": "Consumable. Fits in the consumable slot.\n\nStock: 2/4 (Initial/Max)\nRestock Time: 2 minutes 30 seconds\nDisabled on Couriers"
+  },
+  {
+   "id": "item:Item_WardOfSight:flavor",
+   "en": "Only one quarry in all the lands of Newerth yields up the stone that can be used to make Wards of Sight -- mystic columns that serve as unmanned look-out towers. The art of carving these menhirs is a close-kept secret of a single family of craftsmen, fortunately one large enough not to be at risk of a daemonic raid."
+  },
+  {
+   "id": "item:Item_WardOfSight:name",
+   "en": "Ward of Sight"
+  },
+  {
+   "id": "itemtip:Item_WardOfSight:1923",
+   "en": "Place to temporarily grant vision of the nearby area for 6 minutes."
+  },
+  {
+   "id": "itemtip:Item_WardOfSight:1924",
+   "en": "Places a Ward of Sight at target location which lasts 6 minutes or until destroyed.\n\nThe Ward of Sight provides 1700 day and night vision and is Stealthed. Dies in 4 hits."
+  },
+  {
+   "id": "item:Item_Dawnbringer:desc",
+   "en": "Passively applies a 30% Movement Speed Slow on attack for 3 seconds. Only slows by 15% when wielded by ranged heroes.\n\nSearing: Non-DoT Damage dealt applies a stacking 20 Magic Damage per second for 3 seconds (max of 2 stacks).\n\nThis item contains a Freeze Modifier, a Magic Lifesteal Modifier, and a Searing Modifier, neither of which stack.\n\nThis item's Movement Speed bonus does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_Dawnbringer:flavor",
+   "en": "Freeze, Searing, Firebrand Modifier\nSlows on attack, applies stacking Magic DoT on attacks"
+  },
+  {
+   "id": "item:Item_Dawnbringer:name",
+   "en": "Dawnbringer"
+  },
+  {
+   "id": "itemtip:Item_Dawnbringer:1314",
+   "en": "15% non-DoT Magic Lifesteal (5% vs. non-hero units)"
+  },
+  {
+   "id": "itemtip:Item_Dawnbringer:1315",
+   "en": "+25 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_Dawnbringer:1316",
+   "en": "+20 Strength"
+  },
+  {
+   "id": "itemtip:Item_Dawnbringer:1317",
+   "en": "+20 Agility"
+  },
+  {
+   "id": "itemtip:Item_Dawnbringer:1318",
+   "en": "+3 Mana/s"
+  },
+  {
+   "id": "itemtip:Item_Dawnbringer:1319",
+   "en": "+30% Movement Speed"
+  },
+  {
+   "id": "itemtip:Item_Dawnbringer:1320",
+   "en": "+15% Lifesteal"
+  },
+  {
+   "id": "item:Item_KuldrasSheepstick:flavor",
+   "en": "Few shamanic implements are as unnerving as Totems of Kuldra: living, speaking, writhing staves that impart wisdom, strength, and speed and help their masters tap into the hidden flows of Mana and thus restore their power more speedily. Despite these ample benefits, most humans are loath to wield the pagan tools."
+  },
+  {
+   "id": "item:Item_KuldrasSheepstick:name",
+   "en": "Kuldra's Sheepstick"
+  },
+  {
+   "id": "itemtip:Item_KuldrasSheepstick:1560",
+   "en": "50 Intelligence\nCast to temporarily transfigure an enemy, disabling them."
+  },
+  {
+   "id": "itemtip:Item_KuldrasSheepstick:1561",
+   "en": "Applies Transfigured to target for 3.5 seconds. Instantly kills enemy illusions and dispels stealth.\n\nPurging Kuldra's Sheepstick's debuff will result in reducing its current duration by 80% and making that state unpurgeable."
+  },
+  {
+   "id": "itemtip:Item_KuldrasSheepstick:1562",
+   "en": "+50 Intelligence"
+  },
+  {
+   "id": "item:Item_SavageMace:desc",
+   "en": "Grants a 100% chance to gain True Strike, causing your attacks to always hit.\n\nOn attack, grants a 40% chance to deal 120 Bonus Physical Damage to target and Stun for 0.1 seconds.\n\nThis effect propagates to illusions for 33% of power but does not apply the Stun."
+  },
+  {
+   "id": "item:Item_SavageMace:flavor",
+   "en": "Long possessed solely by the greatest chieftains of the barbarian tribes, Savage Maces are among the most prized weapons for any warrior, Man, Beast, or Hellbourne. These axes inflict massive damage at great speed and often smash into their target with such force as to inflict extra injury."
+  },
+  {
+   "id": "item:Item_SavageMace:name",
+   "en": "Savage Mace"
+  },
+  {
+   "id": "itemtip:Item_SavageMace:1779",
+   "en": "Grants a chance to Mini-Stun on attack.\nGrants True Strike"
+  },
+  {
+   "id": "itemtip:Item_SavageMace:1780",
+   "en": "+60 Attack Damage"
+  },
+  {
+   "id": "item:Item_BoundEye:desc",
+   "en": "Reveals stealthed units nears its possessor. Can be activated to reveal Wards and Ravens.\n\nCannot be sold. Once dropped or transferred, it can no longer be picked up again by a Flying Courier."
+  },
+  {
+   "id": "item:Item_BoundEye:flavor",
+   "en": "Through a powerful and religiously suspect ritual learned in part from Beast shamans, it is possible to link a Ward of Revelation to a soldier, creating a Bound Eye that he can carry into battle and use to descry stealthed enemies."
+  },
+  {
+   "id": "item:Item_BoundEye:name",
+   "en": "Bound Eye"
+  },
+  {
+   "id": "itemtip:Item_BoundEye:1254",
+   "en": "This item will drop on death."
+  },
+  {
+   "id": "itemtip:Item_BoundEye:1255",
+   "en": "Reveals stealth around the wielder.\nDrops upon wielder's death."
+  },
+  {
+   "id": "itemtip:Item_BoundEye:1256",
+   "en": "Reveals and gives sight of Wards and Ravens in radius for 10 seconds. Vision of wards linger for 4 seconds."
+  },
+  {
+   "id": "item:Item_HelmOfTheBlackLegion:desc",
+   "en": "Passively grants a 50% chance to block 60 damage (30 for ranged) from enemy attacks. Does not block damage caused by gadgets."
+  },
+  {
+   "id": "item:Item_HelmOfTheBlackLegion:flavor",
+   "en": "Whispered rumors speak of the Black Legion, a band of brutal and heartless warriors who destroyed any who betrayed King Maliken during his conquest of human lands. All that remains of this fabled legion are relics such as their horned, enchanted helmets, fiercely sought after by warriors who aspire to equal prowess. The helms boost Health and recovery and often deflect significant damage."
+  },
+  {
+   "id": "item:Item_HelmOfTheBlackLegion:name",
+   "en": "Helm of the Black Legion"
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheBlackLegion:1491",
+   "en": "Grants Health, Health regeneration, and a high chance to block Attack Damage."
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheBlackLegion:1492",
+   "en": "+7 Health/s"
+  },
+  {
+   "id": "item:Item_AlchemistsBones:desc",
+   "en": "Consumes a charge when used. Gains a charge when bought and every 120 seconds (2 minutes). Maximum of 2 charges. Cannot be dropped & can only own 1 of this item."
+  },
+  {
+   "id": "item:Item_AlchemistsBones:flavor",
+   "en": "By plunging the Alchemist's Bones into ones own flesh, a warrior can gain the power to transform lesser creatures into solid gold. The strange powers of this necrotic gift also instill an almost hyperactive energy to their host, which manifests itself in frenetic attacks."
+  },
+  {
+   "id": "item:Item_AlchemistsBones:name",
+   "en": "Alchemist's Bones"
+  },
+  {
+   "id": "itemtip:Item_AlchemistsBones:1164",
+   "en": "Kills the target creep and gives bonus gold."
+  },
+  {
+   "id": "itemtip:Item_AlchemistsBones:1165",
+   "en": "Kills target enemy creep. Grants 190 Gold from the kill, while experience earned from the kill is multiplied by 2."
+  },
+  {
+   "id": "item:Item_Insanitarius:flavor",
+   "en": "In the deep jungles, a degenerate race is said to have worshipped the Hellbourne with exotic and unnatural rites. The only evidence of this cult are Insanitarius masks. Donning one bestows immediate battle rag--increased strength and Attack Speed, the ability to shrug off minor wounds, and rapid recovery from injuries. And by whispering a secret phrase, the wearer can invoke truly Insane Strength."
+  },
+  {
+   "id": "item:Item_Insanitarius:name",
+   "en": "Insanitarius"
+  },
+  {
+   "id": "itemtip:Item_Insanitarius:1536",
+   "en": "Activate to greatly increase Strength and damage while draining your own Health."
+  },
+  {
+   "id": "itemtip:Item_Insanitarius:1537",
+   "en": "Instantly replenishes 525 Health when toggled on and applies Insanitarius to self until toggled off."
+  },
+  {
+   "id": "itemtip:Item_Insanitarius:1538",
+   "en": "+5 Health/s"
+  },
+  {
+   "id": "item:Item_PhantasmalTreads:desc",
+   "en": "Gain 1 charge for every 12.5 units traveled, up to 100. If Phantasmal Treads has at least 50 charges, your next attack against enemy units consumes all charges to deal 1.2 bonus Physical Damage per charge, up to 120 additional Physical Damage."
+  },
+  {
+   "id": "item:Item_PhantasmalTreads:flavor",
+   "en": "Worn by the assassins, these boots contain the essence of powerful wraiths."
+  },
+  {
+   "id": "item:Item_PhantasmalTreads:name",
+   "en": "Phantasmal Treads"
+  },
+  {
+   "id": "itemtip:Item_PhantasmalTreads:1686",
+   "en": "Movement Modifier\n85 Movement Speed. Use for unitwalking and more speed. Move to deal critical strike."
+  },
+  {
+   "id": "itemtip:Item_PhantasmalTreads:1687",
+   "en": "Applies Phased to self for 3.5 seconds, granting +25% Movement Speed for Melee units (+20% Movement Speed for Ranged units) and 75% Slow Resistance."
+  },
+  {
+   "id": "itemtip:Item_PhantasmalTreads:1688",
+   "en": "+1 Movement Speed"
+  },
+  {
+   "id": "item:Item_Energizer:flavor",
+   "en": "Craving power without end, Newerth's best magicians finally evoked this mystical artifact. Although simple of design, this device enabled both the Hellbourne hordes and the Legion armies to move with speed unparalleled by anything known before. The appearance of Blitz was only a natural consequence, perceiving a challenge he could best."
+  },
+  {
+   "id": "item:Item_Energizer:name",
+   "en": "Energizer"
+  },
+  {
+   "id": "itemtip:Item_Energizer:1363",
+   "en": "Activate to grant 50 Movement Speed and 25 Attack Speed to nearby allies for 6 seconds."
+  },
+  {
+   "id": "itemtip:Item_Energizer:1364",
+   "en": "Activate to grant 50 Movement Speed and 25 Attack Speed to allies in radius for 6 seconds.\n\nNon-hero player controlled units gain Unitwalking."
+  },
+  {
+   "id": "itemtip:Item_Energizer:1365",
+   "en": "+-25% Mana Regeneration"
+  },
+  {
+   "id": "item:Item_SinnersInscription:desc",
+   "en": "Applies an aura to all nearby allies (visuals only on Allied Heroes). This aura does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_SinnersInscription:flavor",
+   "en": "Enhanced Tablet of Command's active effects, Abyssal Skull's aura."
+  },
+  {
+   "id": "item:Item_SinnersInscription:name",
+   "en": "Sinner's Inscription"
+  },
+  {
+   "id": "itemtip:Item_SinnersInscription:1809",
+   "en": "Pushes target player-controlled unit 600 units in the direction it is facing destroying trees within 100 radius of the target while being pushed.\n\nIf it's an allied unit, increases movement speed of the target by 15% for 1.5 seconds.\nIf it's an enemy unit, reduces movement speed by 15% for 1.5 seconds.\n\nInterrupts channeling.\n\nCannot be cast on immobilized or restrained targets."
+  },
+  {
+   "id": "item:Item_RingOfTheTeacher:desc",
+   "en": "Applies a mana regeneration and Armor aura to nearby allies. This aura does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_RingOfTheTeacher:flavor",
+   "en": "Many sages who ply the mystic arts take on apprentices from time to time. In such cases, Rings of the Teacher are commonly seen flashing on their fingers, for these curious relics restore the magical powers of those around the wielder and provide a small defensive aura to protect against misfiring rituals. They also give off a small electrical charge for chastising idle pupils, a popular feature."
+  },
+  {
+   "id": "item:Item_RingOfTheTeacher:name",
+   "en": "Ring of the Teacher"
+  },
+  {
+   "id": "itemtip:Item_RingOfTheTeacher:1758",
+   "en": "Grants a minor Armor and mana regeneration aura."
+  },
+  {
+   "id": "item:Item_RunedCleaver:flavor",
+   "en": "Forged by craftsmen in the Cult of Ambias--master smiths of all races who have abandoned all allegiances to devote themselves to their art--Runed Cleavers are truly amazing weapons. In great, cleaving strokes, they inflict massive damage, not only to a target but to surrounding enemies, while healing the wielder and restoring his mystic energies."
+  },
+  {
+   "id": "item:Item_RunedCleaver:name",
+   "en": "Runed Cleaver"
+  },
+  {
+   "id": "itemtip:Item_RunedCleaver:1764",
+   "en": "Melee heroes gain splash damage on attack. Ranged heroes do not benefit."
+  },
+  {
+   "id": "itemtip:Item_RunedCleaver:1765",
+   "en": "Destroys target tree or deals your Attack Damage to an enemy creep, gadget or ward.\n\nCooldown is set to 5 seconds if targeting a tree, gadget or ward."
+  },
+  {
+   "id": "item:Item_StarscribeBoots:desc",
+   "en": "Gain 3 mana per Enemy unit killed.\n\nApplies a Health Regeneration aura to nearby allies. This aura does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_StarscribeBoots:flavor",
+   "en": "When activated, replenishes 250 Health & 200 Mana to self and nearby allies.\n\nIf an allied hero has less than 30% of Health, Star blessing is applied providing 12 Health Regeneration and 8 armor for 10s."
+  },
+  {
+   "id": "item:Item_StarscribeBoots:name",
+   "en": "Starscribe Boots"
+  },
+  {
+   "id": "itemtip:Item_StarscribeBoots:1842",
+   "en": "Replenishes 250 Health & 200 Mana to self and allies in radius.\n\nIf an allied hero has less than 30% of Health, Star blessing is applied providing 12 Health Regeneration and 8 armor for 10s."
+  },
+  {
+   "id": "itemtip:Item_StarscribeBoots:1843",
+   "en": "+11 Agility"
+  },
+  {
+   "id": "item:Item_AbyssalFlower:desc",
+   "en": "This item can be disassembled."
+  },
+  {
+   "id": "item:Item_AbyssalFlower:flavor",
+   "en": "Harvested in lands untouched by Newerth's sun, Hellflowers stink of death and are covered in burning thorns. They are prized despite this because the aroma heightens the intellect and induces a sort of battle-frenzy of rapid, powerful attacks. Moreover, the thorns' prick hastens the recovery of magical powers, and when the flower blooms, it sears an enemy's very soul."
+  },
+  {
+   "id": "item:Item_AbyssalFlower:name",
+   "en": "Abyssal Flower"
+  },
+  {
+   "id": "itemtip:Item_AbyssalFlower:1138",
+   "en": "Cast to Silence an enemy."
+  },
+  {
+   "id": "itemtip:Item_AbyssalFlower:1139",
+   "en": "Applies Abyssal Flower to target for 3 seconds."
+  },
+  {
+   "id": "itemtip:Item_AbyssalFlower:1140",
+   "en": "+24 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_AbyssalFlower:1141",
+   "en": "+20 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_AbyssalFlower:1142",
+   "en": "+12 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_AbyssalFlower:1143",
+   "en": "+0% Mana Regeneration"
+  },
+  {
+   "id": "item:Item_ShieldOfTheFive:desc",
+   "en": "Shares cooldown with Plated Greaves."
+  },
+  {
+   "id": "item:Item_ShieldOfTheFive:flavor",
+   "en": "Each of the five disciples of the Blind Prophet possessed a mighty shield that would enhance his abilities, protect him, and--when called upon--protect those around him. Although what are now called Shields of the Five are not authentic relics of this heroic band, they have been crafted to provide the same benefits."
+  },
+  {
+   "id": "item:Item_ShieldOfTheFive:name",
+   "en": "Shield of the Five"
+  },
+  {
+   "id": "itemtip:Item_ShieldOfTheFive:1796",
+   "en": "Activate to grant nearby allies bonus Armor."
+  },
+  {
+   "id": "itemtip:Item_ShieldOfTheFive:1797",
+   "en": "Applies Courage to allied units and structures in radius for 30 seconds.\n\nDoes not stack with Plated Greaves or Ultor's Heavy Helm."
+  }
+ ],
+ "count": 153,
+ "chars": 17968
+}

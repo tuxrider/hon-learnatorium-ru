@@ -1,0 +1,531 @@
+{
+ "batch": 11,
+ "segments": [
+  {
+   "id": "ability:Ability_SoulReaper1:desc",
+   "en": "Release a soul at every nearby unit. Souls deal 75 / 150 / 225 / 300 Magic Damage to enemies while allies are healed for 60 / 85 / 110 / 135.\n\nStaff of the Master: Increases damage dealt by 10% of target's current Health and healing done by 5% of target's missing health."
+  },
+  {
+   "id": "ability:Ability_SoulReaper1:name",
+   "en": "Judgment"
+  },
+  {
+   "id": "ability:Ability_SoulReaper2:desc",
+   "en": "Slowly deplete enemies' life totals around you, causing them to lose .4 / .6 / .8 / 1% of their max Health per second.\n\nActivate to double the health loss effect and slow enemies by 4 / 6 / 8 / 10% for the duration but halve the range for 10 seconds."
+  },
+  {
+   "id": "ability:Ability_SoulReaper2:name",
+   "en": "Withering Presence"
+  },
+  {
+   "id": "ability:Ability_SoulReaper3:desc",
+   "en": "Stores up to 10 charges when nearby units are killed by you or your allies.\n\nTarget yourself or an allied hero to consume all charges and restore mana equal to 10 / 20 / 30 / 40 per charge to the target.\n\nYou may autocast this ability to always consume all charges on yourself."
+  },
+  {
+   "id": "ability:Ability_SoulReaper3:name",
+   "en": "Inhuman Nature"
+  },
+  {
+   "id": "ability:Ability_SoulReaper4:desc",
+   "en": "Carry out a demonic execution against an enemy unit, stunning them for 1.5 seconds and dealing 40 / 65 / 90% of the target's missing Health as Magic Damage."
+  },
+  {
+   "id": "ability:Ability_SoulReaper4:name",
+   "en": "Demonic Execution"
+  },
+  {
+   "id": "hero:soul-reaper:lore",
+   "en": "The Soul Reaper is born in the depths of Hell itself and has risen to the surface on a mission to capture the souls of Newerth. With the authority to instantly judge those he comes in contact with, even the strongest of the Legion wither when he approaches."
+  },
+  {
+   "id": "hero:soul-reaper:name",
+   "en": "Soul Reaper"
+  },
+  {
+   "id": "ability:Ability_Legionnaire1:desc",
+   "en": "Taunt nearby enemies, gaining 8 / 12 / 16 / 20 Armor and forcing them to attack you for 2 / 2.4 / 2.8 / 3.2 seconds."
+  },
+  {
+   "id": "ability:Ability_Legionnaire1:name",
+   "en": "Taunt"
+  },
+  {
+   "id": "ability:Ability_Legionnaire2:desc",
+   "en": "Charge at an enemy unit with 100 / 200 / 300 / 400 bonus Movement Speed and 0 / 2 / 4 / 6 Armor and Magic Armor. Upon reaching, deal 150 / 200 / 250 / 300% of your Base Damage to enemies in a cone and apply -50% Attack Damage and 50% Attack Speed to them for 4 / 5 / 6 / 7 seconds."
+  },
+  {
+   "id": "ability:Ability_Legionnaire2:name",
+   "en": "Terrifying Charge"
+  },
+  {
+   "id": "ability:Ability_Legionnaire3:desc",
+   "en": "Gain a charge that lasts for 5 seconds when attacked. Each charge gives a 9% chance to spin your battle axe and deal 125 / 155 / 190 / 220 Physical Damage to nearby enemies.\n\nAutomatically spins if no spins occur after 9 attacks."
+  },
+  {
+   "id": "ability:Ability_Legionnaire3:name",
+   "en": "Whirling Blade"
+  },
+  {
+   "id": "ability:Ability_Legionnaire4:desc",
+   "en": "Attempt to Decapitate an injured enemy unit, Instantly killing them if they have less than 300 / 450 / 600 Health.\n\nOtherwise, deal 150 / 250 / 350 Magic Damage to it.\n\nStaff of the Master Now instantly refreshes all of your abilities whenever you successfully Decapitate a hero."
+  },
+  {
+   "id": "ability:Ability_Legionnaire4:name",
+   "en": "Decapitate"
+  },
+  {
+   "id": "hero:legionnaire:lore",
+   "en": "Legionnaires, the namesakes of the Legion itself, bring unflinching power to the battlefield. With their massive battle-axes, these warriors spread carnage among their foes and cleave bloody swaths through enemy ranks. Even those daemons born of fear itself can be terrified by these heroes of the Legion."
+  },
+  {
+   "id": "hero:legionnaire:name",
+   "en": "Legionnaire"
+  },
+  {
+   "id": "ability:Ability_PollywogPriest1:desc",
+   "en": "Jolt an enemy unit dealing 105 / 170 / 235 / 300 Magic Damage to it and all enemies behind it in a cone.\n\nStaff of the Master reduces cooldown to 4 seconds and increases Attack Speed of Voodoo Wards in the area by 175 for 1 second."
+  },
+  {
+   "id": "ability:Ability_PollywogPriest1:name",
+   "en": "Electric Jolt"
+  },
+  {
+   "id": "ability:Ability_PollywogPriest2:desc",
+   "en": "Turn an enemy unit into a bullfrog for 1.25 / 2 / 2.75 / 3.5 seconds, leaving it unable to attack, cast spells, or use items. Instantly kills enemy illusions and dispels stealth.\n\nIf cast on self, during the duration, you cannot attack, cast spells, or use items but have 50% evasion and a Movement Speed boost of +35%."
+  },
+  {
+   "id": "ability:Ability_PollywogPriest2:name",
+   "en": "Morph"
+  },
+  {
+   "id": "ability:Ability_PollywogPriest3:desc",
+   "en": "Channel to hold an enemy unit with your tongue for 2.5 / 3.25 / 4.0 / 4.75 seconds, dealing 40 / 50 / 60 / 70 Magic Damage per second and suppressing them."
+  },
+  {
+   "id": "ability:Ability_PollywogPriest3:name",
+   "en": "Tongue Tied"
+  },
+  {
+   "id": "ability:Ability_PollywogPriest4:desc",
+   "en": "Summon 8 controllable Voodoo Wards at target location. The wards will attack nearby enemies, dealing 40 / 65 / 90 Physical Damage per attack (25% less damage vs. Structures), and die from 2 attacks."
+  },
+  {
+   "id": "ability:Ability_PollywogPriest4:name",
+   "en": "Voodoo Wards"
+  },
+  {
+   "id": "hero:pollywog-priest:lore",
+   "en": "For centuries, every great Frog of the marsh peoples has wielded both political and magical power as the chief priest of the Wild Cults. Called upon by his Beast brethren in this time of war, the Pollywog Priest has come forth to use those powers in defense of his people and Newerth itself."
+  },
+  {
+   "id": "hero:pollywog-priest:name",
+   "en": "Pollywog Priest"
+  },
+  {
+   "id": "ability:Ability_Thunderbringer1:desc",
+   "en": "Zap an enemy unit with lightning, bouncing between the closest 3 / 5 / 7 / 9 enemies, dealing 85 / 100 / 115 / 130 Magic Damage to each."
+  },
+  {
+   "id": "ability:Ability_Thunderbringer1:name",
+   "en": "Chain Lightning"
+  },
+  {
+   "id": "ability:Ability_Thunderbringer2:desc",
+   "en": "Blast an enemy unit with thunder lightning, dealing 105 / 180 / 255 / 330 Magic Damage and Stunning for 0.1 / 0.2 / 0.3 / 0.4 seconds. Provides 1000/700 day/night clearvision and reveals stealthed units for 5 seconds.\n\nCan target an Ally to instead grant 60 / 75 / 90 / 105 Movement Speed for 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Thunderbringer2:name",
+   "en": "Blast of Lightning"
+  },
+  {
+   "id": "ability:Ability_Thunderbringer3:desc",
+   "en": "Deals 2.5 / 4 / 5.5 / 7% of their current health in Magic Damage to enemy heroes each time you deal Ability Damage to them. Damage is reduced to half if affected hero is farther than 1100 units from you."
+  },
+  {
+   "id": "ability:Ability_Thunderbringer3:name",
+   "en": "Lightning Rod"
+  },
+  {
+   "id": "ability:Ability_Thunderbringer4:desc",
+   "en": "Spawn a Thunder Cloud at target location for 9 seconds, releasing 4 / 5 / 6 lightning strikes over the duration, hitting all enemy units in a 600 radius, dealing 250 Magic Damage and applying a 25% Movement Speed Slow to enemies for 1 second."
+  },
+  {
+   "id": "ability:Ability_Thunderbringer4:name",
+   "en": "Thunder Cloud"
+  },
+  {
+   "id": "hero:thunderbringer:lore",
+   "en": "Unlike the wild lightning he commands, the Thunderbringer is marked by his calm patience and careful adherence to the ancient Beast protocols and etiquette. Though considered a bit of a fogey by others, he is an undeniable master of shamanic lore and a powerful wielder of mystic energies."
+  },
+  {
+   "id": "hero:thunderbringer:name",
+   "en": "Thunderbringer"
+  },
+  {
+   "id": "ability:Ability_Chronos1:desc",
+   "en": "Leap to target location, dealing 80 / 120 / 160 / 200 Magic Damage and applying a 20 / 25 / 30 / 35% Movement Speed Slow for 3 seconds to enemies around you upon arrival."
+  },
+  {
+   "id": "ability:Ability_Chronos1:name",
+   "en": "Time Leap"
+  },
+  {
+   "id": "ability:Ability_Chronos2:desc",
+   "en": "Grants a 25% chance to quickly Heal 50 / 60 / 70 / 80% of any damage taken."
+  },
+  {
+   "id": "ability:Ability_Chronos2:name",
+   "en": "Rewind"
+  },
+  {
+   "id": "ability:Ability_Chronos3:desc",
+   "en": "Grants your attacks a 25% chance to deal Bash, stunning for 1 second and dealing 45 / 70 / 95 / 120 bonus Magic Damage.\n\nProc chance increases by 3x if the target is affected by Chronofield.\n\nDoes not stack with other forms of Bash."
+  },
+  {
+   "id": "ability:Ability_Chronos3:name",
+   "en": "Curse of Ages"
+  },
+  {
+   "id": "ability:Ability_Chronos4:desc",
+   "en": "Create a Chronofield at target location for 3 / 4 / 5 seconds. All non-owned units within the Chronofield are Frozen. You gain Unitwalking and 1000 Movement Speed while inside the Chronofield.\n\nStaff of the Master increases duration to 4 / 5 / 6 seconds and lowers the cooldown to 120 seconds. Allies are slowed instead of being frozen."
+  },
+  {
+   "id": "ability:Ability_Chronos4:name",
+   "en": "Chronofield"
+  },
+  {
+   "id": "hero:chronos:lore",
+   "en": "The greatest inventors of the Human Legion dreamed of making an army of machine warriors to spare humans the bloody cost of war. Only one was ever created, for no one could ever find a way to quicken him. When the Hellbourne fed a stolen soul into its mechanical shell, they brought the Chronos to life and gained the benefit of this artificial monster's mastery over time itself."
+  },
+  {
+   "id": "hero:chronos:name",
+   "en": "Chronos"
+  },
+  {
+   "id": "ability:Ability_Madman1:desc",
+   "en": "Gain Stalk for 3.5 seconds, granting you Stealth with a 0.5 second fade time and +50 / 75 / 100 / 125% Movement Speed. While Stalk is active, you deal 90 / 100 / 110 / 120 Magic Damage to any enemy you pass through."
+  },
+  {
+   "id": "ability:Ability_Madman1:name",
+   "en": "Stalk"
+  },
+  {
+   "id": "ability:Ability_Madman2:desc",
+   "en": "Quickly roll to target location and back, dealing 100 / 165 / 230 / 295 Magic Damage and slowing Movement Speed by -30 / -37 / -44 / -50% for 3.5 seconds to enemies passed through."
+  },
+  {
+   "id": "ability:Ability_Madman2:name",
+   "en": "Barrel Roll"
+  },
+  {
+   "id": "ability:Ability_Madman3:desc",
+   "en": "Grants 5 / 6 / 7 / 8% bonus damage for 3 seconds when dealing non-DoT Damage.\n\nStacks up to 3 / 4 / 5 / 6 times on the same enemy."
+  },
+  {
+   "id": "ability:Ability_Madman3:name",
+   "en": "Gash"
+  },
+  {
+   "id": "ability:Ability_Madman4:desc",
+   "en": "Gain 5 / 7 / 9% Movement Speed and 80 / 120 / 160 Attack Speed for 30 seconds.\n\nStaff of the Master Delays your death for 4 seconds while active and refreshes your other spell cooldowns upon triggering. Death delay duration extends by 4 seconds for every kill you get."
+  },
+  {
+   "id": "ability:Ability_Madman4:name",
+   "en": "Berserk"
+  },
+  {
+   "id": "hero:the-madman:lore",
+   "en": "No one knows for certain the identity of this masked and demented murderer. Some say he was confined for eons in the deepest pit of Hell, a villain so black at heart that even the Hellbourne treated him as a pariah, yet so deadly that they were forced to call upon him in their war with the Legion. Others say he is a man, just a man, but driven mad by the endless carnage he has witnessed."
+  },
+  {
+   "id": "hero:the-madman:name",
+   "en": "The Madman"
+  },
+  {
+   "id": "ability:Ability_Hammerstorm1:desc",
+   "en": "Throw your mighty hammer at an enemy, dealing toolvalue1 Magic Damage and stunning for toolvalue2 seconds in an area around it.\n\nStaff of the Master increases range to 900, increases projectile speed, and lets you activate this skill again within the next 3 seconds to teleport to the hammer on the ground, dealing your Attack Damage in the area."
+  },
+  {
+   "id": "ability:Ability_Hammerstorm1:name",
+   "en": "Hammer Throw"
+  },
+  {
+   "id": "ability:Ability_Hammerstorm2:desc",
+   "en": "Grants toolvalue1 Armor.\n\nRally nearby allies with a powerful battle cry, providing 15% Movement Speed and toolvalue2 Armor for 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Hammerstorm2:name",
+   "en": "Galvanize"
+  },
+  {
+   "id": "ability:Ability_Hammerstorm3:desc",
+   "en": "Empower your attacks with toolvalue1% Splash. Can toggle this ability on and off."
+  },
+  {
+   "id": "ability:Ability_Hammerstorm3:name",
+   "en": "Mighty Swing"
+  },
+  {
+   "id": "ability:Ability_Hammerstorm4:desc",
+   "en": "Unleash the savage fury inside you, adding toolvalue1% Base Damage to your attacks for 30 seconds.\n\nStaff of the Master: After activation, now emits an aura that increases the Base Damage of other ally heroes within 900 radius by toolvalue2%."
+  },
+  {
+   "id": "ability:Ability_Hammerstorm4:name",
+   "en": "Brute Strength"
+  },
+  {
+   "id": "hero:hammerstorm:lore",
+   "en": "Mighty and stoic, this famed warrior left behind the ruins of his home for a place in King Maliken's first Legion. From boyhood on, he has known nothing but battle, and his silent determination and deadly strength have earned him the epithet \"Hammerstorm.\" Every blow of his hammer resounds like a death knell across the battlefield."
+  },
+  {
+   "id": "hero:hammerstorm:name",
+   "en": "Hammerstorm"
+  },
+  {
+   "id": "item:Item_Puzzlebox:desc",
+   "en": "After obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded 2 times.\n\nStock: 2/9 (Initial/Max)\nRestock Time: 10 minutes"
+  },
+  {
+   "id": "item:Item_Puzzlebox:flavor",
+   "en": "Any with the patience to master a Puzzlebox gains great intelligence, and then finds himself charged with a boost of unholy strength. These artifacts, once unlocked, provide a gateway to the Abyss, and can be used to call forth enslaved daemons to do battle."
+  },
+  {
+   "id": "item:Item_Puzzlebox:name",
+   "en": "Puzzlebox"
+  },
+  {
+   "id": "itemtip:Item_Puzzlebox:1735",
+   "en": "Use to summon two minions. Melee minion Reveals stealth.\nCan be upgraded 2 times."
+  },
+  {
+   "id": "itemtip:Item_Puzzlebox:1736",
+   "en": "Spawns a Puzzlebox Wizard and Puzzlebox Mauler under your control for 35 seconds. Both Minions have 450 / 650 / 850 Health, 6 / 8 / 10 Armor, 12 Magic Armor, and 350 / 370 / 390 Movement Speed.\n\nPuzzlebox Wizard\n- 40 / 65 / 90 Attack Damage, 500 Attack Range\n- Can cast Mana Burn: Burns 125 / 175 / 225 Mana from target and deal Magic Damage equal to 100% of Mana burnt. Has an aura that grants +3 / 6 / 9% Movement Speed and 3 / 6 / 9 Attack Speed to allies.\n\nPuzzlebox Mauler\n- 35 / 55 / 75 Attack Damage. Attacks burn 25 / 50 / 75 Mana and deal Physical Damage equal to 100% of Mana burnt.\n- Reveals enemies and wards in a 300 / 650 / 1000 radius. Deals 200 / 400 / 600 True Damage to killer."
+  },
+  {
+   "id": "ability:Ability_Pebbles1:desc",
+   "en": "Summon forth an eruption of Stalagmites at target location, dealing 100 / 160 / 220 / 280 Magic Damage to enemies and stunning them for 2 seconds. Units affected by Chuck take double damage from Stalagmites.\n\nCasting in the sequence Stalagmites -> Chuck will yield the highest potential combo damage."
+  },
+  {
+   "id": "ability:Ability_Pebbles1:name",
+   "en": "Stalagmites"
+  },
+  {
+   "id": "ability:Ability_Pebbles2:desc",
+   "en": "Throw the nearest unit within range at another unit, dealing 70 / 140 / 210 / 280 Magic Damage to nearby enemy units. The thrown unit takes 20% of that as additional Magic Damage."
+  },
+  {
+   "id": "ability:Ability_Pebbles2:name",
+   "en": "Chuck"
+  },
+  {
+   "id": "ability:Ability_Pebbles3:desc",
+   "en": "Grants you 2 / 4 / 6 / 8 Armor and -10 / -20 / -30 / -40% debuff duration."
+  },
+  {
+   "id": "ability:Ability_Pebbles3:name",
+   "en": "Slab Skin"
+  },
+  {
+   "id": "ability:Ability_Pebbles4:desc",
+   "en": "Grants you 40 / 80 / 120 Base Damage, 10 / 20 / 30 Movement Speed, and 50 / 100 / 150 Cast Range to Stalagmites, and increases Chuck thrown damage to 35 / 50 / 65% of the AoE Damage, but increases your Base Attack Time to 1.9 / 2.1 / 2.3.\n\nStaff of the Master grants the ability to Chuck up to 3 targets."
+  },
+  {
+   "id": "ability:Ability_Pebbles4:name",
+   "en": "Enlarge"
+  },
+  {
+   "id": "hero:pebbles:lore",
+   "en": "The elemental creatures of Newerth have long kept away from mortal struggles, seeking instead to heal the destruction left in their wake. In the current war, however, some elementals have taken arm against the daemons, and the huge and implacable Pebbles is one of them."
+  },
+  {
+   "id": "hero:pebbles:name",
+   "en": "Pebbles"
+  },
+  {
+   "id": "item:Item_FrostwolfsSkull:desc",
+   "en": "Passively applies Freeze to target for 3 seconds when attacking or casting a single-target ability within 1500 range.\n\nFreeze applies a 40% Movement Speed Slow if wielded by a melee hero, or a 20% Movement Speed Slow if wielded by a ranged hero."
+  },
+  {
+   "id": "item:Item_FrostwolfsSkull:flavor",
+   "en": "One of the New Gods worshipped by the beasts is the Frostwolf, a fabled creature personifying cold vengeance. In his honor, the frozen heads of white wolves are fashioned into totems known as Frostwolf's Skulls. These holy skulls grant a freezing attack, enormous growth in all abilities, and greater Health and magical potential."
+  },
+  {
+   "id": "item:Item_FrostwolfsSkull:name",
+   "en": "Frostwolf's Skull"
+  },
+  {
+   "id": "itemtip:Item_FrostwolfsSkull:1422",
+   "en": "Freeze Modifier\nAttacks & single-target spells slow enemies."
+  },
+  {
+   "id": "itemtip:Item_FrostwolfsSkull:1423",
+   "en": "Activate to spawn 2 Scouting Frost Wolves that seek out the nearest enemy heroes within radius, Sighting and Revealing them and applying a 20% Movement Speed Slow for 3 seconds.\n\nAfter activating it this way, can activate again within the next 40 seconds to send Dire Frost Wolves to impact nearby enemy player-controlled units, dealing 100 Magic Damage and applying 50% Movement Speed Slow to enemies in radius for 4 seconds, applying a 1 second Root on initial impact."
+  },
+  {
+   "id": "itemtip:Item_FrostwolfsSkull:1424",
+   "en": "+26 Strength"
+  },
+  {
+   "id": "itemtip:Item_FrostwolfsSkull:1425",
+   "en": "+40% Movement Speed"
+  },
+  {
+   "id": "item:Item_WardOfRevelation:desc",
+   "en": "Consumable. Fits in the consumable slot.\n\nStock: 2/6 (Initial/Max)\nRestock Time: 1 minute\nDisabled on Couriers"
+  },
+  {
+   "id": "item:Item_WardOfRevelation:flavor",
+   "en": "Only one quarry in all the lands of Newerth yields up the stone that can be used to make Wards of Revelation -- mystic columns that reveal anything that passes nearby, even creatures that normally would be invisible. The art of carving these menhirs is a close-kept secret of a single family of craftsmen, fortunately one large enough not to be at risk of a daemonic raid."
+  },
+  {
+   "id": "item:Item_WardOfRevelation:name",
+   "en": "Ward of Revelation"
+  },
+  {
+   "id": "itemtip:Item_WardOfRevelation:1918",
+   "en": "Place to temporarily Reveal stealth in the nearby area for 3 minutes."
+  },
+  {
+   "id": "itemtip:Item_WardOfRevelation:1919",
+   "en": "Places a Ward of Revelation at target location, which lasts 3 minutes or until destroyed. The Ward of Revelation provides 200 day and night vision, Reveals stealthed units and wards in a 850 radius, and is Stealthed.\n\nUpon placement, will grant vision of all enemy Wards in fog within 425 radius for 12 seconds if they had already been placed.\n\nDies in 4 hits.\n\nWhen an enemy ward is destroyed, its bounty will go the owner of the closest Ward of Revelation within range (if possible)."
+  },
+  {
+   "id": "ability:Ability_NightHound1:desc",
+   "en": "Throw a Smoke Bomb at target location that lasts for 4 / 4.5 / 5 / 5.5 seconds.\n\nEnemies in the smoke are Silenced, have a 40 / 50 / 60 / 70% Miss chance and -25% Movement Speed."
+  },
+  {
+   "id": "ability:Ability_NightHound1:name",
+   "en": "Smoke Bomb"
+  },
+  {
+   "id": "ability:Ability_NightHound2:desc",
+   "en": "Teleport behind a unit, attacking with bonus 25 / 50 / 75 / 100 Physical Damage if it's an enemy.\n\nStaff of the Master: grants 2 charges and allows Pounce to target an area as well, attacking all enemies within 300 radius and triggering Backstab automatically."
+  },
+  {
+   "id": "ability:Ability_NightHound2:name",
+   "en": "Pounce"
+  },
+  {
+   "id": "ability:Ability_NightHound3:desc",
+   "en": "Adds 30 / 60 / 90 / 120% of Agility to your attack as damage when attacking from behind."
+  },
+  {
+   "id": "ability:Ability_NightHound3:name",
+   "en": "Backstab"
+  },
+  {
+   "id": "ability:Ability_NightHound4:desc",
+   "en": "Grants 6 / 12 / 18 Agility and permanent stealth with a 4 / 3.25 / 2.5 second fade time.\n\nGetting silenced will break stealth. This skill can be upgraded at levels 1, 6 and 11."
+  },
+  {
+   "id": "ability:Ability_NightHound4:name",
+   "en": "Invisibility"
+  },
+  {
+   "id": "hero:night-hound:lore",
+   "en": "Scurrilous rumors of unnatural parentage have haunted this proud, leonine warrior his entire life. He long served in the Beast Horde as a shadowy scout and assassin before taking on a comparable role in the new Legion. Wherever he came from, Night Hound is a welcome ally and a deadly foe."
+  },
+  {
+   "id": "hero:night-hound:name",
+   "en": "Night Hound"
+  },
+  {
+   "id": "ability:Ability_WretchedHag1:desc",
+   "en": "Haunt an enemy unit with a bat, dealing 50 / 75 / 100 / 125 Magic Damage and applying tapering -20 / -30 / -40 / -50% Movement Speed for 15 seconds. The target takes 15 / 25 / 40 / 50 Magic Damage every 3 seconds for the duration."
+  },
+  {
+   "id": "ability:Ability_WretchedHag1:name",
+   "en": "Haunt"
+  },
+  {
+   "id": "ability:Ability_WretchedHag2:desc",
+   "en": "Teleport to target location."
+  },
+  {
+   "id": "ability:Ability_WretchedHag2:name",
+   "en": "Flash of Darkness"
+  },
+  {
+   "id": "ability:Ability_WretchedHag3:desc",
+   "en": "Unleash a high frequency scream that deals 85 / 165 / 225 / 300 Magic Damage in an area around you."
+  },
+  {
+   "id": "ability:Ability_WretchedHag3:name",
+   "en": "Sonar Scream"
+  },
+  {
+   "id": "ability:Ability_WretchedHag4:desc",
+   "en": "Unleash a torrent of magical bats in a target direction, dealing 300 / 425 / 550 Magic Damage to enemies in a cone. Applies the current level of Haunt to anyone hit.\n\nStaff of the Master changes the damage type to Superior Magic Damage, increases the damage done to 350 / 550 / 750 and decreases the cooldown to 80 seconds."
+  },
+  {
+   "id": "ability:Ability_WretchedHag4:name",
+   "en": "Bat Blast"
+  },
+  {
+   "id": "hero:wretched-hag:lore",
+   "en": "The Wretched Hag haunted Newerth's darkness long before the Hellbourne spilled forth. A fiendish hag fatted off the flesh of children and virgin brides, she keeps as her only company a swarm of bats -- the only creatures that can abide her shrieking cries."
+  },
+  {
+   "id": "hero:wretched-hag:name",
+   "en": "Wretched Hag"
+  },
+  {
+   "id": "item:Item_OpheliasPact:desc",
+   "en": "Can be purchased once per player. Cannot be dropped. Rewards are permanent.\n\nForm a pact with Ophelia. Earn 25 points to unlock a permanent Raven upgrade of your choice.\n\nHow to earn points:\n- Assist in a Kill: +1 pt\n- Stack a neutral camp: +3 pts\n- Place a Ward of Sight: +2 pts\n- Destroy an enemy Ward of Sight: +3 pts\n- Place a Raven: +1 pt\n\nUpon reaching 25 points, choose one of three permanent rewards:\n\nWatcher's Unity: Raven gains +300 sight range, +30 seconds duration, and gives Clearvision for 10 seconds upon landing.\n\nRavenSeer: Gain an aura that reveals Ravens in 1000 radius and +400 cast range for Ravens.\n\nRavenBane: Raven kills enemy Ravens upon landing in a 1300 radius. Reduce the Raven cooldown by 30 seconds for each enemy Raven killed.\n\nAll rewards grant an extra 50 gold upon killing enemy Ravens."
+  },
+  {
+   "id": "item:Item_OpheliasPact:flavor",
+   "en": "Ophelia is taking care of the jungle."
+  },
+  {
+   "id": "item:Item_OpheliasPact:name",
+   "en": "Ophelia's Pact"
+  },
+  {
+   "id": "itemtip:Item_OpheliasPact:1677",
+   "en": "Earn 25 points through support actions to unlock a permanent Raven upgrade of your choice."
+  },
+  {
+   "id": "item:Item_SacrificialStone:desc",
+   "en": "A charge is gained every time a nearby enemy casts a spell. When activated, all charges are removed.\n\nOn death, Heals allies within 1200 radius for 50 Health.\n\nSacrificial Stone glows after getting a hero kill or assist, granting +2 Intelligence, and reduces death timer by 8 seconds. The glow dissipates after death.\n\nDeath timer reduction does not work in Mid Wars."
+  },
+  {
+   "id": "item:Item_SacrificialStone:flavor",
+   "en": "All it takes is the heart of an innocent--tormented to the point of despair before being ripped untimely from its host--to create the bleeding rock known as a Sacrificial Stone. These accursed but prized artifacts both bestow and restore Health and Magic, and boost the rate at which one learns from battle. Despite these many boons, only the most desperate warrior would claim such a thing."
+  },
+  {
+   "id": "item:Item_SacrificialStone:name",
+   "en": "Sacrificial Stone"
+  },
+  {
+   "id": "itemtip:Item_SacrificialStone:1769",
+   "en": "Reduces respawn time.\nBoosts Healing, Heals on Death"
+  },
+  {
+   "id": "itemtip:Item_SacrificialStone:1770",
+   "en": "Restores 12 Health and 15 Mana per charge. Maximum of 15 charges."
+  },
+  {
+   "id": "itemtip:Item_SacrificialStone:1771",
+   "en": "+7 Strength"
+  },
+  {
+   "id": "itemtip:Item_SacrificialStone:1772",
+   "en": "+7 Intelligence"
+  },
+  {
+   "id": "item:Item_IconOfTheGoddess:desc",
+   "en": "Gains a charge and applies Gift of the Goddess to self for 15 seconds if an enemy hero dies within 1000 range.\n\nEach charge grants +1.5 Health Regeneration and 25% Mana Regeneration. Max of 25 charges (15 charges in Mid Wars).\n\n50% of charges are lost on death, up to a maximum of 4 charges. Grants a bonus 100 Max Health & 100 Max Mana for every 5 charges.\n\nGift of the Goddess' healing and Mana Regeneration is reduced by 50% in Mid Wars. Cannot be dropped if you have taken damage within the last 8 seconds."
+  },
+  {
+   "id": "item:Item_IconOfTheGoddess:flavor",
+   "en": "The most holy symbol of the Beast religion is the Icon of the Goddess Earth. The reverence poured into these objects redounds to whomever possesses them, granting great Health and Magic, and helping to restore mystic energies and close wounds."
+  },
+  {
+   "id": "item:Item_IconOfTheGoddess:name",
+   "en": "Icon of the Goddess"
+  }
+ ],
+ "count": 131,
+ "chars": 17944
+}

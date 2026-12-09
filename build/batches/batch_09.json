@@ -1,0 +1,511 @@
+{
+ "batch": 9,
+ "segments": [
+  {
+   "id": "ability:Ability_Nymphora2:desc",
+   "en": "Shoot forth a wisp in target direction which will then return back to you, dealing 50 / 80 / 110 / 140 Magic Damage and stunning for 1 / 1.1 / 1.2 / 1.3 seconds each time the wisp touches enemy units."
+  },
+  {
+   "id": "ability:Ability_Nymphora2:name",
+   "en": "Nymphora's Zeal"
+  },
+  {
+   "id": "ability:Ability_Nymphora3:desc",
+   "en": "Bless an ally with your grace, restoring 85 / 160 / 230 / 300 Mana over 3 seconds and granting 100 Movement Speed for the duration.\n\nExpires upon taking Damage from enemy player-controlled units."
+  },
+  {
+   "id": "ability:Ability_Nymphora3:name",
+   "en": "Grace of the Nymph"
+  },
+  {
+   "id": "ability:Ability_Nymphora4:desc",
+   "en": "Channel for 5 seconds to teleport to target location with the nearest 1 / 2 / 3 allied heroes.\n\nStaff of the Master reduces cast time to 3.5 seconds, increases the number of teleported heroes to 3 / 4 / 5 & teleport radius, and automatically casts Volatile Pod, Grace of the Nymph and 4 instances of Nymphora's Zeal (stun only) in a 600 radius of your targeted location when the channel finishes."
+  },
+  {
+   "id": "ability:Ability_Nymphora4:name",
+   "en": "Teleport"
+  },
+  {
+   "id": "hero:nymphora:lore",
+   "en": "Nymphora has long been a protectress of Newerth's secret beauties, its secluded glades and crystal springs. One might think that the paragon of butterflies and skylarks would have little role in the brutal carnage that has engulfed the world, but one need only see the tiny fangs Revealed by her smile to know that she holds secret dangers of her own."
+  },
+  {
+   "id": "hero:nymphora:name",
+   "en": "Nymphora"
+  },
+  {
+   "id": "ability:Ability_Rhapsody1:desc",
+   "en": "Sing a mind-shattering verse to an enemy unit, dealing 50 / 60 / 65 / 70 Magic Damage and stunning for 1 second. Staccato then gains 1 / 2 / 3 / 4 charges for 5 seconds. Consume a charge to deal 50 Magic Damage and stunning for 0.25 second Stun to the target."
+  },
+  {
+   "id": "ability:Ability_Rhapsody1:name",
+   "en": "Staccato"
+  },
+  {
+   "id": "ability:Ability_Rhapsody2:desc",
+   "en": "Create a dance floor at target location for 6 seconds. Enemies on the dance floor take 18 / 27 / 36 / 45 Magic Damage per second (0.75x if moving) and allies heal 10 / 18 / 26 / 34 Health per second (1.25x if moving)."
+  },
+  {
+   "id": "ability:Ability_Rhapsody2:name",
+   "en": "Disco Inferno"
+  },
+  {
+   "id": "ability:Ability_Rhapsody3:desc",
+   "en": "Provides nearby allied heroes 0 / 0.5 / 1 / 1.5 / 2 Magic Armor Penetration, 0 / 8 / 12 / 16 / 20% Healing Output Increase, and 0 / 20 / 40 / 60 / 80 Cast Speed.\n\nActivate this ability to cast Disco Inferno on yourself and have its effects follow you for the duration."
+  },
+  {
+   "id": "ability:Ability_Rhapsody3:name",
+   "en": "Arcane Hymn"
+  },
+  {
+   "id": "ability:Ability_Rhapsody4:desc",
+   "en": "Channel for up to 4 / 5 / 6 seconds, granting other allies 100% Physical and Magic Damage Reduction in a 500 radius.\n\nStaff of the Master allows you to move while channeling. Increases duration to 5 / 6 / 7."
+  },
+  {
+   "id": "ability:Ability_Rhapsody4:name",
+   "en": "Protective Melody"
+  },
+  {
+   "id": "hero:rhapsody:lore",
+   "en": "A long, long time ago, I can still remember how that Rhapsody came to join the Legion. She knew if she had her chance, she could make the Malphas sing and dance, and maybe it would stop killing her fans. But then she ran into Slither, who poisoned her fans there and hither, she could no longer bear it, so she did so swear it. She pledged her life to the Legion cause, took Jeraziah as her boss, who consoled Rhapsody for her loss, and vowed to be at her side."
+  },
+  {
+   "id": "hero:rhapsody:name",
+   "en": "Rhapsody"
+  },
+  {
+   "id": "ability:Ability_Riftwalker1:desc",
+   "en": "Tear a hole in reality, collapsing in on itself after a 1.5 second delay, dealing 120 / 160 / 200 / 240 Magic Damage and pulling enemies in the radius towards the center. Deals an additional 10 / 12 / 14 / 16 damage for every enemy hero pulled."
+  },
+  {
+   "id": "ability:Ability_Riftwalker1:name",
+   "en": "Cascade Event"
+  },
+  {
+   "id": "ability:Ability_Riftwalker2:desc",
+   "en": "Apply a 30 / 35 / 40 / 45% Movement Speed Slow to an enemy for 4 seconds. Every time the target takes damage, the Slow is increased by 4 / 6 / 8 / 10%, up to 50 / 65 / 80 / 95%."
+  },
+  {
+   "id": "ability:Ability_Riftwalker2:name",
+   "en": "Shared Existence"
+  },
+  {
+   "id": "ability:Ability_Riftwalker3:desc",
+   "en": "Rip a temporary hole through the cosmos, instantly damaging enemies inside of the inner radius for 80 / 140 / 170 / 200 Magic Damage.\n\nThe Rift lingers for 3.6 seconds, dealing Magic Damage every 0.6 seconds. The damage increases with each pulse, up to a max of 150 / 200 / 250 / 300 Magic Damage over the whole duration."
+  },
+  {
+   "id": "ability:Ability_Riftwalker3:name",
+   "en": "Rift Burn"
+  },
+  {
+   "id": "ability:Ability_Riftwalker4:desc",
+   "en": "Channel for 0.5 to 2 seconds to teleport to target location, dealing up to 250 / 350 / 450 Magic Damage and up to 2 / 2.25 / 2.5 seconds Stun in the area.\n\nStaff of the Master Activate again to teleport back dragging all enemies with you. Increases cast range to 1400."
+  },
+  {
+   "id": "ability:Ability_Riftwalker4:name",
+   "en": "Wormhole"
+  },
+  {
+   "id": "hero:riftwalker:lore",
+   "en": "Manipulator of the forbidden arts, she reaches into the realms of the ancient evils. She seeks to discover more secrets that the Legion has forgotten, lest the Elder Gods awaken. Tapping into the darkness, she draws forth unholy power to aid the hordes of her liege. Do not let her pleasant demeanor fool you. The Riftwalker fears nothing and will serve only those who will aid her mad quest for power."
+  },
+  {
+   "id": "hero:riftwalker:name",
+   "en": "Riftwalker"
+  },
+  {
+   "id": "ability:Ability_Parasite1:desc",
+   "en": "Leech the essence of an enemy, dealing 90 / 150 / 210 / 270 Magic Damage and stealing 50 / 75 / 100 / 125 Movement Speed for 4 seconds."
+  },
+  {
+   "id": "ability:Ability_Parasite1:name",
+   "en": "Leech"
+  },
+  {
+   "id": "ability:Ability_Parasite2:desc",
+   "en": "Take control of target creep and hide yourself within, granting it 20 / 40 / 60 / 80 Attack Speed, 2 / 3 / 4 / 5 times Parasite's level in Damage, and 25 / 50 / 75 / 100 Movement Speed.\n\nThe unit loses 2.25 / 1.5 / 0.75 / 0% of its Max Health per second and receives +20% Damage from player-controlled enemy units.\n\nCan kill the controlled creep and heal Parasite for 30 / 40 / 50 / 60% of its current Health.\n\nHas a minimum cooldown of 3 seconds when leaving an infested creep.\n\nStaff of the Master: Allows you to control ancients."
+  },
+  {
+   "id": "ability:Ability_Parasite2:name",
+   "en": "Infest"
+  },
+  {
+   "id": "ability:Ability_Parasite3:desc",
+   "en": "Attacks and abilities against non-Boss units inflicts them with Draining Venom, reducing all damage taken from it and increasing all damage dealt to it by you by 6 / 12 / 18 / 24%.\n\nDraining Venom is also applied when you attack a target with a unit you Infest, or if you use an ability on a target."
+  },
+  {
+   "id": "ability:Ability_Parasite3:name",
+   "en": "Draining Venom"
+  },
+  {
+   "id": "ability:Ability_Parasite4:desc",
+   "en": "Leap to target enemy, swapping your Debuffs for their Buffs, dealing 250 / 400 / 550 Magic Damage and applying a 2 / 3 / 4 second Silence to it."
+  },
+  {
+   "id": "ability:Ability_Parasite4:name",
+   "en": "Facehug"
+  },
+  {
+   "id": "hero:parasite:lore",
+   "en": "While the world above burned, within the deepest crevices of Newerth an abominable conglomeration of sentient gels, pathogens, and other lurkers of the deep simmered in a primordial pool, slowly evolving and multiplying. From this cesspool emerged the Parasite, sickeningly intelligent and chaotically evil."
+  },
+  {
+   "id": "hero:parasite:name",
+   "en": "Parasite"
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple1:desc",
+   "en": "Unleash an Electric Tide that deals 35 / 55 / 75 / 95 to 75 / 115 / 155 / 195 Magic Damage in an area around you.\n\nDamage is greater the farther the enemy is from you and damage is dealt on both the expansion and contraction of the Tide. Briefly grants vision around you."
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple1:name",
+   "en": "Electric Tide"
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple2:desc",
+   "en": "Link yourself with an enemy hero, stealing their attack damage and granting you vision around them. Drains up to 65 / 130 / 195 / 260 Attack Damage over 10 seconds, maintaining the damage for 13 seconds after the drain ends.\n\nIf the target gets more than 200 units away from max Cast Range, the drain ends early."
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple2:name",
+   "en": "Corrupted Conduit"
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple3:desc",
+   "en": "Grants +4 / 8 / 12 / 16% Movement Speed and zaps enemies who target you with spells for 40 / 80 / 120 / 160 Magic Damage and -80% Movement Speed for 0.6 / 0.9 / 1.2 / 1.5 seconds."
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple3:name",
+   "en": "Static Discharge"
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple4:desc",
+   "en": "Overload your armor with electricity for 20 seconds, dealing 37.5 / 50 / 62.5 Physical Damage and -1 Armor every 0.8 / 0.7 / 0.6 seconds to the lowest health target around you. Always prioritizes an enemy affected by Corrupted Conduit.\n\nStaff of the Master increases rate of fire to every 0.7 / 0.6 / 0.5 seconds and allows bouncing to 2 additional targets."
+  },
+  {
+   "id": "ability:Ability_CorruptedDisciple4:name",
+   "en": "Overload"
+  },
+  {
+   "id": "hero:corrupted-disciple:lore",
+   "en": "Having traded Sol's sacred flame for the potent and unholy energy of the Hellbourne, the Corrupted Disciple is now little more than a battery of black magic. He unleashes this fell sorcery in many forms, some to his benefit but all to the agony of those around him."
+  },
+  {
+   "id": "hero:corrupted-disciple:name",
+   "en": "Corrupted Disciple"
+  },
+  {
+   "id": "ability:Ability_Jeraziah1:desc",
+   "en": "Unleash an Ally's inner light, healing them for 90 / 180 / 270 / 360 Health and damaging nearby enemies for 90 / 180 / 270 / 360 Magic Damage."
+  },
+  {
+   "id": "ability:Ability_Jeraziah1:name",
+   "en": "Inner Light"
+  },
+  {
+   "id": "ability:Ability_Jeraziah2:desc",
+   "en": "Emit an aura of 6 / 12 / 18 / 24% Movement Speed Slow to enemies around you.\n\nBless an Ally with a protective charm to remove Debuffs and grant Magic Immunity for 6 seconds and transfer the Movement Speed Slow aura to them for the duration."
+  },
+  {
+   "id": "ability:Ability_Jeraziah2:name",
+   "en": "Protective Charm"
+  },
+  {
+   "id": "ability:Ability_Jeraziah3:desc",
+   "en": "Empower your next attack with a 100 / 125 / 150 / 175% of your Strength as bonus True Damage (0.33x from illusions), and deals 30% of this damage as a 400 radius True Damage Cleave to enemies around the primary target.\n\nAlso applies a 15% Movement Speed Slow for 2 seconds to enemies affected."
+  },
+  {
+   "id": "ability:Ability_Jeraziah3:name",
+   "en": "Righteous Strike"
+  },
+  {
+   "id": "ability:Ability_Jeraziah4:desc",
+   "en": "Call upon the power of Sol to bless all allies within radius with a 40 / 50 / 60% reduced damage from Physical attacks, 6 / 10 / 14 Strength and 15 / 20 / 25 Health Regeneration for 5 / 6 / 7 seconds.\n\nStaff Effect: increases radius to 2000, and globally affects buildings. Also applies Protective Charm to ally units for 2.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Jeraziah4:name",
+   "en": "Sol's Blessing"
+  },
+  {
+   "id": "hero:jeraziah:lore",
+   "en": "King Jeraziah, the hope of humanity and one of the two leaders of the new Legion, is not just a mighty warrior but also the chosen of Sol himself. Charged with divine fervor and favor, he rallies his men and wreaks havoc among the daemons. The light that shines forth from him leads all toward victory, and represents the dawning of a new day, one without cloud or shadow."
+  },
+  {
+   "id": "hero:jeraziah:name",
+   "en": "Jeraziah"
+  },
+  {
+   "id": "ability:Ability_Defiler1:desc",
+   "en": "Send out a Wave of Death at target unit or location, dealing 100 / 175 / 250 / 325 Magic Damage to enemies in a cone."
+  },
+  {
+   "id": "ability:Ability_Defiler1:name",
+   "en": "Wave of Death"
+  },
+  {
+   "id": "ability:Ability_Defiler2:desc",
+   "en": "Silence enemy units in the target area for 1.75 / 2.5 / 3.25 / 4 seconds."
+  },
+  {
+   "id": "ability:Ability_Defiler2:name",
+   "en": "Grave Silence"
+  },
+  {
+   "id": "ability:Ability_Defiler3:desc",
+   "en": "Latch onto a fragment of an enemy's soul for up to 5 seconds, dealing 20 + 1 / 1.5 / 2 / 2.5% of the target's Max Health Magic Damage per second and healing you for 10 + 2 / 3 / 4 / 5% of the target's Max Health per second. The soul link also reduces the target's Movement Speed by 15 / 30 / 45 / 60 and increases your Movement Speed by 7 / 14 / 21 / 28%.\n\nThe soul link has a leash range of 800 units, and it will break if the target gains Invulnerability or Magic Immunity."
+  },
+  {
+   "id": "ability:Ability_Defiler3:name",
+   "en": "Siphon Soul"
+  },
+  {
+   "id": "ability:Ability_Defiler4:desc",
+   "en": "Spawn 8 / 15 / 22 invulnerable spirits with 50 attack damage for 30 seconds that will attack enemies around you, focusing mainly the enemies that you attack. The spirits will heal you when they expire.\n\nStaff of the Master: Spawns 2 / 3 / 4 Permanent Greater Spirits that attack nearby enemies dealing 75 damage and healing you immediately for 50% damage dealt."
+  },
+  {
+   "id": "ability:Ability_Defiler4:name",
+   "en": "Unholy Expulsion"
+  },
+  {
+   "id": "hero:defiler:lore",
+   "en": "Enshrouded with shadows and the echoes of damned souls, the Defiler is a lover of decay and madness and agony. She draws strength from death around her, and can expel living, suffering shadows from her flesh. Wielding both deadly attacks and an unholy awe that strikes silence into her foes, she truly deserves her vile epithet: \"Mistress of the Damned.\""
+  },
+  {
+   "id": "hero:defiler:name",
+   "en": "Defiler"
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher1:desc",
+   "en": "Fire a Volley of barbed arrows on target location, dealing 85 / 150 / 215 / 280 Magic Damage to enemies and immobilizing them for 1.5 / 1.75 / 2 / 2.25 seconds."
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher1:name",
+   "en": "Crippling Volley"
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher2:desc",
+   "en": "Toggleable.\n\nGrants 15 / 20 / 25 / 30 Attack Speed.\n\nWhile active, split your attack into 5 separate attacks with each dealing 15 / 30 / 45 / 60% damage. Main target takes full damage."
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher2:name",
+   "en": "Split Fire"
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher3:desc",
+   "en": "Grants a 20% chance to spawn a skeleton archer every time you or your units deal non-DoT damage. The archer will attack once dealing 20 / 30 / 40 / 50% of your Attack Damage as Magic Damage.\n\nThe effect is also triggered on attack whenever the ability is off cooldown.\n\nStaff of the Master reduces cooldown to 1 second. Your skeleton archers now deal Superior Magic Damage and apply a 2 second 25% attack and movement slow debuff."
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher3:name",
+   "en": "Call of the Damned"
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher4:desc",
+   "en": "Create an invulnerable image at target location that shoots 2 arrows a second for 4 seconds.\n\nEach arrow deals 75 / 125 / 175 Magic Damage."
+  },
+  {
+   "id": "ability:Ability_ForsakenArcher4:name",
+   "en": "Piercing Arrows"
+  },
+  {
+   "id": "hero:forsaken-archer:lore",
+   "en": "Once a woodland huntress who captured the hearts of countless men, the Forsaken Archer was taken against her will and slain by a spurned suitor. As she lay dying she forged a terrible pact with the daemons who discovered her broken body. Now, rather than hearts it is souls she captures, wielding them as weapons. Atop the skeletal remains of a beast she once hunted, the forsaken archer rains terror upon any who stand in her path."
+  },
+  {
+   "id": "hero:forsaken-archer:name",
+   "en": "Forsaken Archer"
+  },
+  {
+   "id": "ability:Ability_Ellonia1:desc",
+   "en": "Hit enemies in a straight line dealing 80 / 120 / 160 / 200 Magic Damage and applying 5 Frosted."
+  },
+  {
+   "id": "ability:Ability_Ellonia1:name",
+   "en": "Glacial Spike"
+  },
+  {
+   "id": "ability:Ability_Ellonia2:desc",
+   "en": "Cover an area in frost for 3 seconds, dealing 25 / 40 / 55 / 70 Magic Damage and applying 2 Frosted on cast and every second for 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Ellonia2:name",
+   "en": "Frigid Field"
+  },
+  {
+   "id": "ability:Ability_Ellonia3:desc",
+   "en": "Deal 55 / 80 / 105 / 130 Magic Damage and apply a 1 second Stun to target enemy. Consume all stacks of Frosted and deal an additional 4 / 6 / 8 / 10 Magic Damage and 0.05 second Stun per Frosted.\n\nMax Stun duration is 3 seconds. Max Magic Damage of 550."
+  },
+  {
+   "id": "ability:Ability_Ellonia3:name",
+   "en": "Flash Freeze"
+  },
+  {
+   "id": "ability:Ability_Ellonia4:desc",
+   "en": "Launch a pulsating orb in a straight path, dealing 50 / 100 / 150 Superior Magic Damage on impact. In addition, it deals up to 350 / 550 / 750 Superior Magic Damage and 10 / 15 / 20 Frosted per second.\n\nStaff of the Master makes the projectile return to you upon reaching its destination, applying Flash Freeze on its way back."
+  },
+  {
+   "id": "ability:Ability_Ellonia4:name",
+   "en": "Absolute Zero"
+  },
+  {
+   "id": "hero:ellonia:lore",
+   "en": "Those who hail from the great Frostfields of the north live by one rule: fight or die. But now, the Hellbourne forces are rapidly advancing towards their beloved homelands and demolishing everything in their path. The powerful ruler of those harsh lands knew her lands would be next and could not sit idly by while her kingdom fell. Thus, the only sorceress deserving of the name Frost Queen fights not to defend the Legion but to bring forth the full might of winter and banish the daemons back to the pit from which they crawled."
+  },
+  {
+   "id": "hero:ellonia:name",
+   "en": "Ellonia"
+  },
+  {
+   "id": "ability:Ability_Bubbles1:desc",
+   "en": "Throw your shell in target direction, dealing 70 / 140 / 210 / 280 Magic Damage to enemies it touches. Use this ability again to teleport to the shell. It gives vision while in flight & temporary vision after it disappears."
+  },
+  {
+   "id": "ability:Ability_Bubbles1:name",
+   "en": "Shell Surf"
+  },
+  {
+   "id": "ability:Ability_Bubbles2:desc",
+   "en": "Play a resounding note on your conch, dealing 100 / 160 / 220 / 280 Magic Damage and silencing for 1.5 / 2 / 2.5 / 3 seconds to enemy units around you."
+  },
+  {
+   "id": "ability:Ability_Bubbles2:name",
+   "en": "Song of the Sea"
+  },
+  {
+   "id": "ability:Ability_Bubbles3:desc",
+   "en": "Retreat into your enchanted shell, becoming invulnerable for 1 / 1.5 / 2 / 2.5 seconds. This ability is channeled: moving or attacking will cancel it.\n\nThis ability can be toggled to be autocast."
+  },
+  {
+   "id": "ability:Ability_Bubbles3:name",
+   "en": "Take Cover"
+  },
+  {
+   "id": "ability:Ability_Bubbles4:desc",
+   "en": "Seaweed vines sproud from the ground latching onto enemy heroes, dealing 100 / 150 / 200 Magic Damage and stunning for 0.5 seconds to enemies in the area.\n\nFor 5 seconds, enemies who move too far take 100 / 150 / 200 Magic Damage and are Stunned for 1.5 / 2.25 / 3 seconds.\n\nStaff of the Master: Reduces cooldown to 60 seconds. Damage and Stun from moving more than 600 units from the Kelp Field is now Superior Magic, and the damage when breaking is increased to 200 / 300 / 400."
+  },
+  {
+   "id": "ability:Ability_Bubbles4:name",
+   "en": "Kelp Field"
+  },
+  {
+   "id": "hero:bubbles:lore",
+   "en": "A powerful wizard once owned a pet turtle. Each day, the turtle watched and mimicked as the wizard practiced his spells. One day, the turtle fell into a magical pool and was transformed into more than a mere turtle. Now, centuries after his master died, Bubbles lives on, fighting the forces of evil."
+  },
+  {
+   "id": "hero:bubbles:name",
+   "en": "Bubbles"
+  },
+  {
+   "id": "ability:Ability_MoonQueen1:desc",
+   "en": "Call upon the power of the moon to strike an enemy, dealing 75 / 150 / 225 / 300 Magic Damage and stunning for 1 second."
+  },
+  {
+   "id": "ability:Ability_MoonQueen1:name",
+   "en": "Moon Beam"
+  },
+  {
+   "id": "ability:Ability_MoonQueen2:desc",
+   "en": "Your attacks bounce up to 1 / 2 / 3 / 5 times. Each bounce deals 25% less damage per bounce, or 50% less damage if it hits a building. They cannot bounce to a previously hit unit.\n\nToggle to affect only enemy heroes."
+  },
+  {
+   "id": "ability:Ability_MoonQueen2:name",
+   "en": "Multi-Strike"
+  },
+  {
+   "id": "ability:Ability_MoonQueen3:desc",
+   "en": "Increases your night vision by 800 and provides a 5 / 10 / 15 / 20% Base damage aura to nearby allied ranged units. At night, the Base Damage bonus is increased to 15 / 20 / 25 / 30%.\n\nToggle to affect only nearby allied ranged heroes."
+  },
+  {
+   "id": "ability:Ability_MoonQueen3:name",
+   "en": "Lunar Glow"
+  },
+  {
+   "id": "ability:Ability_MoonQueen4:desc",
+   "en": "Unleash the moon's wrath by enabling night time for 6 / 8 / 10 seconds and striking random enemies around you with 5 / 8 / 11 Moon Beams, up to a maximum of 4 beams per target.\n\nMoon beams deal 200 / 250 / 300 Magic Damage per hit but do not stun.\n\nStaff of the Master increases the Moon Beam count to 6 / 12 / 18, increases the max hits per target to 6 / 9 / 12, reduces the time between beams, adds a Mini-Stun, and reduces cooldown to 90 seconds."
+  },
+  {
+   "id": "ability:Ability_MoonQueen4:name",
+   "en": "Moon Finale"
+  },
+  {
+   "id": "hero:moon-queen:lore",
+   "en": "The insectoid Moon Warriors never entered into the great war between Man and Beast, but when the Hellbourne threatened Newerth, their very queen emerged to lead her people against the daemons. With powers drawn from the moon and from the shared will of her hive, this strange creature is a mighty boon for the Legion."
+  },
+  {
+   "id": "hero:moon-queen:name",
+   "en": "Moon Queen"
+  },
+  {
+   "id": "ability:Ability_Maliken1:desc",
+   "en": "Throw your Sword in a targeted direction, dealing 80 / 140 / 200 / 260 Magic Damage and applying a tapering -20 / -30 / -40 / -50% Movement Speed to enemies it passes through.\n\nSword Throw may be activated while sword is in flight to teleport to its location."
+  },
+  {
+   "id": "ability:Ability_Maliken1:name",
+   "en": "Sword Throw"
+  },
+  {
+   "id": "ability:Ability_Maliken2:desc",
+   "en": "Toggle between 2 modes.\n\nEnchanted Flames: 15 / 30 / 45 / 60 Bonus Attack Damage at the cost of 15 Magic Damage to yourself on attack.\n\nLife Essence: Heals you for 10 / 20 / 30 / 40 + 2 / 3 / 4 / 5% of your Attack Damage per attack."
+  },
+  {
+   "id": "ability:Ability_Maliken2:name",
+   "en": "Sword of the Damned"
+  },
+  {
+   "id": "ability:Ability_Maliken3:desc",
+   "en": "Grants 2 Magic Armor.\n\nAdds 0.5 / 1 / 1.5 / 2 Attack Speed and 0.025 / 0.05 / 0.075 / 0.1 Magic Armor for every 1% Health missing."
+  },
+  {
+   "id": "ability:Ability_Maliken3:name",
+   "en": "Hellbourne Zeal"
+  },
+  {
+   "id": "ability:Ability_Maliken4:desc",
+   "en": "Transform into a full daemon for 30 seconds by consuming 25% of your current Health, granting you 5 / 10 / 15 Armor for 6 seconds, a ranged splash attack and applying a 1.5 / 1.75 / 2 second Fear to nearby enemy heroes. Affected enemies are also Sighted and Revealed for the duration.\n\nStaff of the Master reduces the cooldown to 14 seconds."
+  },
+  {
+   "id": "ability:Ability_Maliken4:name",
+   "en": "Possession"
+  },
+  {
+   "id": "hero:maliken:lore",
+   "en": "Once the greatest defender of mankind and lord over the entire Legion, Maliken walked too close to the darkness and was claimed by it. Now he is nothing more than a slave among the damned -- but his incredible might has only grown in his downfall. Wielding a damned sword fed by his own damned soul, Maliken is the bane of the very heroes he once led into battle."
+  },
+  {
+   "id": "hero:maliken:name",
+   "en": "Maliken"
+  },
+  {
+   "id": "ability:Ability_Magmus1:desc",
+   "en": "Surge towards the target location, dealing 100 / 160 / 220 / 280 Magic Damage and stunning enemy units along the way for 2.15 seconds.\n\nStaff of the Master: Leaves a lava trail behind you that deals 125 Magic Damage per second to enemies inside for 3 seconds. Also increases Cast Range by 400."
+  },
+  {
+   "id": "ability:Ability_Magmus1:name",
+   "en": "Lava Surge"
+  },
+  {
+   "id": "ability:Ability_Magmus2:desc",
+   "en": "Channel to heat the area around you, releasing steam that deals 30 / 50 / 70 / 90 Magic Damage per second to nearby enemies and making you invisible for a maximum of 60 seconds. Invisibility lingers for 0.6 / 0.9 / 1.2 / 1.5 seconds after breaking channel."
+  },
+  {
+   "id": "ability:Ability_Magmus2:name",
+   "en": "Steam Bath"
+  },
+  {
+   "id": "ability:Ability_Magmus3:desc",
+   "en": "Toggleable.\n\nApply Volcanic Touch to enemies you attack for 2.5 seconds. If the target dies while affected, deal 90 / 130 / 170 / 210 Magic Damage to enemies in a 400 radius around the target."
+  },
+  {
+   "id": "ability:Ability_Magmus3:name",
+   "en": "Volcanic Touch"
+  },
+  {
+   "id": "ability:Ability_Magmus4:desc",
+   "en": "After a 2 seconds channel, release 6 / 8 / 10 pulses with each dealing 110 Magic Damage to nearby enemies over 1.85 / 2.55 / 3.25 seconds and applies -30% Movement Speed to nearby enemies."
+  },
+  {
+   "id": "ability:Ability_Magmus4:name",
+   "en": "Eruption"
+  }
+ ],
+ "count": 126,
+ "chars": 17897
+}

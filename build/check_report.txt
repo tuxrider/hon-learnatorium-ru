@@ -1,0 +1,238 @@
+СВОДКА: {"translated": 2106, "missing_keys": 0, "flagged": 31}
+segmentов всего: 2106  переведено (по всем файлам): 2106
+
+=== batch_01.json (сегментов в пакете: 114)
+  ключей: 114, проблемных строк: 0
+
+=== batch_02.json (сегментов в пакете: 80)
+  [ability:Ability_DrunkenMaster4:name] числа: en=[('3', 1)] ru=[]
+     EN: 3 Point Strike
+     RU: Удар по трём точкам
+  ключей: 80, проблемных строк: 1
+
+=== batch_03.json (сегментов в пакете: 88)
+  ключей: 88, проблемных строк: 0
+
+=== batch_04.json (сегментов в пакете: 98)
+  [ability:Ability_Klanx1:name] название не переведено
+     EN: B.A.N.G.
+     RU: B.A.N.G.
+  [ability:Ability_Klanx2:desc] похоже, не переведено: Staff of the Master
+     EN: Gain all terrain walking and +5 / 10 / 15 / 20% Movement Speed for 10 / 20 / 30 / 40 seconds.
+
+If you take 3 hits from enemy heroes while H.A.W.K. is active, you will be grounded.
+
+Right-click to auto
+     RU: Вы получаете возможность ходить по любой местности и +5 / 10 / 15 / 20% к скорости передвижения на 10 / 20 / 30 / 40 секунд.
+
+Если вы получите 3 удара от вражеских героев, пока H.A.W.K. активен, вы бу
+  [ability:Ability_Klanx2:name] название не переведено
+     EN: H.A.W.K.
+     RU: H.A.W.K.
+  [ability:Ability_Klanx3:desc] похоже, не переведено: Staff of the Master
+     EN: Whenever you attack, your Lackey fires a rocket at the same target dealing 30 / 40 / 50 / 60 Magic Damage and 0.33x the damage to other enemies around it.
+
+Staff of the Master: Changes damage type of 
+     RU: Каждый раз, когда вы атакуете, ваш прислужник выпускает ракету по той же цели, нанося 30 / 40 / 50 / 60 магического урона и 0.33x этого урона другим противникам вокруг неё.
+
+Посох мастера (Staff of th
+  [ability:Ability_EmeraldWarden4:desc] похоже, не переведено: Staff of the Master
+     EN: Summon your familiar Gawain. It is uncontrollable, grants 600 Clearvision and learns new abilities each time he is leveled.
+
+Level 1: Diving Strike: Gawain deals 100 / 200 / 300 Physical Damage to a n
+     RU: Призовите своего фамильяра Гавейна. Он неуправляем, даёт обзор 600 ед. и изучает новые способности каждый раз, когда его уровень повышается.
+
+Уровень 1: Ныряющий удар: Гавейн наносит 100 / 200 / 300 ф
+  [ability:Ability_Lodestone4:desc] похоже, не переведено: Staff of the Master
+     EN: Absorb all energy around you, gaining 20% damage reduction per second for 5 seconds.
+
+After 5 seconds, you explode in a 400 radius, dealing 250 / 375 / 500 Mixed Damage to enemy units and applying Sha
+     RU: Поглотите всю энергию вокруг себя, получая 20% снижения урона в секунду в течение 5 секунд.
+
+Через 5 секунд вы взрываетесь в радиусе 400, нанося 250 / 375 / 500 смешанного урона вражеским юнитам и нак
+  [ability:Ability_Gauntlet4:desc] похоже, не переведено: Staff of the Master
+     EN: Fire your fist at an enemy, dealing 300 / 450 / 600 Magic Damage and applying a 1.5 second Stun.
+
+While flying, the fist applies a 4 second Stasis to enemy units it passes through.
+
+Staff of the Maste
+     RU: Выстрелите кулаком во врага, нанося 300 / 450 / 600 магического урона и накладывая стан на 1.5 секунды.
+
+Во время полёта кулак накладывает стазис на 4 секунды на вражеских юнитов, сквозь которых он пр
+  [ability:Ability_Deadwood2:desc] похоже, не переведено: Staff of the Master
+     EN: Tear a tree of the ground, gaining 15 / 30 / 45 / 60 Damage for 4 attacks.
+
+While holding a tree, target an enemy unit to throw the tree at it, Physical Damage equal to your Attack Damage, a Mini-Stun
+     RU: Вырвите дерево из земли, получая 15 / 30 / 45 / 60 урона на 4 атаки.
+
+Пока вы держите дерево, выберите вражеского юнита целью, чтобы бросить в него дерево, нанося физический урон, равный вашему урону 
+  [ability:Ability_Midas4:desc] похоже, не переведено: Staff of the Master
+     EN: This skill can be upgraded at levels 4, 8 and 12.
+
+Decreases cooldown of Golden Salvo by 2 / 4 / 6 seconds, Lion's Pride by 1 / 2 / 3 seconds and Elemental Warp by 2 / 3 / 4.
+
+Imbues each of your thre
+     RU: Это умение можно улучшать на 4, 8 и 12 уровнях.
+
+Уменьшает перезарядку «Золотого залпа» на 2 / 4 / 6 секунд, «Гордости льва» на 1 / 2 / 3 секунды и «Элементального переноса» на 2 / 3 / 4.
+
+Наделяет ка
+  [ability:Ability_Gravekeeper1:desc] похоже, не переведено: Staff of the Master
+     EN: Throw a corpse at an enemy, dealing 50 / 80 / 110 / 140 Magic Damage and applying a 0.9 / 1 / 1.1 / 1.2 second Stun.
+
+May be cast 2 times in succession. Charges refresh every 10 seconds.
+
+Leaves a cor
+     RU: Бросьте труп во врага, нанося 50 / 80 / 110 / 140 магического урона и накладывая стан на 0.9 / 1 / 1.1 / 1.2 секунды.
+
+Можно применить 2 раза подряд. Заряды восстанавливаются каждые 10 секунд.
+
+Оставл
+  [ability:Ability_Gravekeeper4:desc] похоже, не переведено: Staff of the Master
+     EN: Summon a mix of 10 / 16 / 24 Unstable and Wretched Zombies at target location. Unstable Zombies explode, dealing 55 / 70 / 85 Magic Damage, while Wretched Zombies attack for 30 / 35 / 40 Physical Dama
+     RU: Призовите в указанной точке смесь из 10 / 16 / 24 нестабильных и жалких зомби. Нестабильные зомби взрываются, нанося 55 / 70 / 85 магического урона, а жалкие зомби атакуют, нанося 30 / 35 / 40 физичес
+  [ability:Ability_Fayde4:desc] похоже, не переведено: Staff of the Master
+     EN: Become one with the shadows, gaining Invisibility for 22 / 40 / 55 seconds. While invisible, you gain Treewalking, Unitwalking, 15% Movement Speed and 800 / 1000 / 1200 Clearvision.
+
+Your first attack
+     RU: Станьте едины с тенями, получая невидимость на 22 / 40 / 55 секунд. Пока вы невидимы, вы получаете проход сквозь деревья, проход сквозь юнитов, 15% к скорости передвижения и обзор 800 / 1000 / 1200 ед
+  [ability:Ability_MonkeyKing1:desc] похоже, не переведено: Staff of the Master
+     EN: Dash forward, dealing 15 / 30 / 45 / 60 + your Attack Damage to enemies on impact.
+
+If Illusive Dash hits an enemy, he may perform a second dash within the next 2 seconds.
+
+Staff of the Master grants 
+     RU: Совершите рывок вперёд, нанося 15 / 30 / 45 / 60 + ваш урон от атаки противникам при столкновении.
+
+Если Иллюзорный рывок поражает противника, он может совершить второй рывок в течение следующих 2 сек
+  [ability:Ability_MonkeyKing2:desc] похоже, не переведено: Staff of the Master
+     EN: Vault over a unit or a building, landing 300/600 distance behind while pushing it back if it is an enemy unit. You may vault a second time within 2.35 seconds.
+
+Enemies that are Vaulted or in the land
+     RU: Перепрыгните через юнита или здание, приземляясь на расстоянии 300/600 позади, отталкивая его назад, если это вражеский юнит. Вы можете совершить прыжок второй раз в течение 2.35 секунды.
+
+Противники,
+  ключей: 98, проблемных строк: 14
+
+=== batch_05.json (сегментов в пакете: 102)
+  ключей: 102, проблемных строк: 0
+
+=== batch_06.json (сегментов в пакете: 108)
+  [ability:Ability_Tundra3:desc] числа: en=[('1', 1), ('10', 2), ('1000', 1), ('1050', 1), ('1100', 1), ('1200', 2), ('15', 1), ('20', 2), ('25', 1), ('3', 1), ('30', 2), ('300', 1), ('325', 1), ('35', 1), ('350', 2), ('375', 1), ('40', 2), ('400', 1), ('45', 1), ('450', 1), ('500', 1), ('550', 1), ('750', 1), ('900', 2)] ru=[('10', 2), ('1000', 1), ('1050', 1), ('1100', 1), ('1200', 2), ('15', 1), ('20', 2), ('25', 1), ('3', 1), ('30', 2), ('300', 1), ('325', 1), ('35', 1), ('350', 2), ('375', 1), ('40', 2), ('400', 1), ('45', 1), ('450', 1), ('500', 1), ('550', 1), ('750', 1), ('900', 2)]
+     EN: Passively summons Shiver the flying scout to follow you around at 300 / 325 / 350 / 375 Speed and scout for you, providing 750 / 900 / 1050 / 1200 Clearvision. Shiver is also invisible to enemies unle
+     RU: Пассивно призывает летающего разведчика Шивер, который следует за вами со скоростью 300 / 325 / 350 / 375 и ведёт разведку, давая 750 / 900 / 1050 / 1200 ясного обзора. Шивер также невидим для врагов,
+  ключей: 108, проблемных строк: 1
+
+=== batch_07.json (сегментов в пакете: 112)
+  ключей: 112, проблемных строк: 0
+
+=== batch_08.json (сегментов в пакете: 118)
+  ключей: 118, проблемных строк: 0
+
+=== batch_09.json (сегментов в пакете: 126)
+  ключей: 126, проблемных строк: 0
+
+=== batch_10.json (сегментов в пакете: 132)
+  ключей: 132, проблемных строк: 0
+
+=== batch_11.json (сегментов в пакете: 131)
+  [ability:Ability_SoulReaper1:desc] похоже, не переведено: Staff of the Master
+     EN: Release a soul at every nearby unit. Souls deal 75 / 150 / 225 / 300 Magic Damage to enemies while allies are healed for 60 / 85 / 110 / 135.
+
+Staff of the Master: Increases damage dealt by 10% of tar
+     RU: Выпускает душу в каждую ближайшую единицу. Души наносят противникам 75 / 150 / 225 / 300 магического урона, а союзников исцеляют на 60 / 85 / 110 / 135.
+
+Посох мастера (Staff of the Master): увеличива
+  [ability:Ability_Legionnaire4:desc] похоже, не переведено: Staff of the Master
+     EN: Attempt to Decapitate an injured enemy unit, Instantly killing them if they have less than 300 / 450 / 600 Health.
+
+Otherwise, deal 150 / 250 / 350 Magic Damage to it.
+
+Staff of the Master Now instant
+     RU: Пытается обезглавить раненого вражеского юнита, мгновенно убивая его, если у него меньше 300 / 450 / 600 здоровья.
+
+В противном случае наносит ему 150 / 250 / 350 магического урона.
+
+Посох мастера (St
+  [ability:Ability_PollywogPriest1:desc] похоже, не переведено: Staff of the Master
+     EN: Jolt an enemy unit dealing 105 / 170 / 235 / 300 Magic Damage to it and all enemies behind it in a cone.
+
+Staff of the Master reduces cooldown to 4 seconds and increases Attack Speed of Voodoo Wards i
+     RU: Поражает вражеского юнита разрядом, нанося 105 / 170 / 235 / 300 магического урона ему и всем врагам позади него в конусе.
+
+Посох мастера (Staff of the Master) уменьшает перезарядку до 4 секунд и увел
+  [ability:Ability_Chronos4:desc] похоже, не переведено: Staff of the Master
+     EN: Create a Chronofield at target location for 3 / 4 / 5 seconds. All non-owned units within the Chronofield are Frozen. You gain Unitwalking and 1000 Movement Speed while inside the Chronofield.
+
+Staff 
+     RU: Создаёт Хронополе в указанной точке на 3 / 4 / 5 секунды. Все не принадлежащие вам юниты внутри Хронополя заморожены. Находясь внутри Хронополя, вы получаете проход сквозь юнитов и 1000 скорости перед
+  [ability:Ability_Madman4:desc] похоже, не переведено: Staff of the Master
+     EN: Gain 5 / 7 / 9% Movement Speed and 80 / 120 / 160 Attack Speed for 30 seconds.
+
+Staff of the Master Delays your death for 4 seconds while active and refreshes your other spell cooldowns upon triggerin
+     RU: Даёт 5 / 7 / 9% скорости передвижения и 80 / 120 / 160 скорости атаки на 30 секунд.
+
+Посох мастера (Staff of the Master): пока эффект активен, откладывает вашу смерть на 4 секунды и обновляет перезаря
+  [ability:Ability_Hammerstorm1:desc] похоже, не переведено: toolvalue toolvalue Staff of the Master
+     EN: Throw your mighty hammer at an enemy, dealing toolvalue1 Magic Damage and stunning for toolvalue2 seconds in an area around it.
+
+Staff of the Master increases range to 900, increases projectile speed,
+     RU: Бросает ваш могучий молот во врага, нанося toolvalue1 магического урона и оглушая на toolvalue2 секунды в области вокруг него.
+
+Посох мастера (Staff of the Master) увеличивает дальность до 900, повыша
+  [ability:Ability_Hammerstorm4:desc] похоже, не переведено: toolvalue Staff of the Master toolvalue
+     EN: Unleash the savage fury inside you, adding toolvalue1% Base Damage to your attacks for 30 seconds.
+
+Staff of the Master: After activation, now emits an aura that increases the Base Damage of other all
+     RU: Высвобождает дикую ярость внутри вас, добавляя toolvalue1% базового урона к вашим атакам на 30 секунд.
+
+Посох мастера (Staff of the Master): после активации теперь излучает ауру, которая увеличивает б
+  [ability:Ability_Pebbles4:desc] похоже, не переведено: Staff of the Master
+     EN: Grants you 40 / 80 / 120 Base Damage, 10 / 20 / 30 Movement Speed, and 50 / 100 / 150 Cast Range to Stalagmites, and increases Chuck thrown damage to 35 / 50 / 65% of the AoE Damage, but increases you
+     RU: Даёт вам 40 / 80 / 120 базового урона, 10 / 20 / 30 скорости передвижения и 50 / 100 / 150 дальности применения Сталагмитов, а также увеличивает урон брошенного юнита от Броска до 35 / 50 / 65% урона 
+  [ability:Ability_NightHound2:desc] похоже, не переведено: Staff of the Master
+     EN: Teleport behind a unit, attacking with bonus 25 / 50 / 75 / 100 Physical Damage if it's an enemy.
+
+Staff of the Master: grants 2 charges and allows Pounce to target an area as well, attacking all enem
+     RU: Телепортируется за спину юнита, атакуя с дополнительным физическим уроном 25 / 50 / 75 / 100, если это враг.
+
+Посох мастера (Staff of the Master): даёт 2 заряда и позволяет Наскоку также нацеливаться 
+  [ability:Ability_WretchedHag4:desc] похоже, не переведено: Staff of the Master
+     EN: Unleash a torrent of magical bats in a target direction, dealing 300 / 425 / 550 Magic Damage to enemies in a cone. Applies the current level of Haunt to anyone hit.
+
+Staff of the Master changes the d
+     RU: Выпускает поток магических летучих мышей в указанном направлении, нанося врагам в конусе 300 / 425 / 550 магического урона. Накладывает на всех поражённых текущий уровень Наваждения.
+
+Посох мастера (S
+  ключей: 131, проблемных строк: 10
+
+=== batch_12.json (сегментов в пакете: 153)
+  ключей: 153, проблемных строк: 0
+
+=== batch_13.json (сегментов в пакете: 197)
+  ключей: 197, проблемных строк: 0
+
+=== batch_14.json (сегментов в пакете: 221)
+  [item:Item_MarkOfTheNovice:flavor] числа: en=[('34', 2)] ru=[]
+     EN: For decades, wandering hedge-wizards and conjurers would leave a Mark of the Novice in the crib of a child whose star-signs portended a life spent in the study of &#34;magic&#34;--those natural forces
+     RU: Десятилетиями странствующие знахари и заклинатели оставляли Знак новичка в колыбели ребёнка, чьи звёздные знаки предвещали жизнь, посвящённую изучению «магии» — тех природных сил, непонятных простому 
+  [itemtip:Item_BarrierIdol:1211] числа: en=[('10', 1), ('2', 1), ('50', 1)] ru=[('10', 1), ('50', 1)]
+     EN: Applies Barrier to targets in radius for 10 seconds. Non-hero units receive a shield with 2x the duration and magnitude.
+
+Barrier cannot affect a unit more than once every 50 seconds.
+     RU: Накладывает Барьер на цели в радиусе на 10 сек. Юниты, не являющиеся героями, получают щит с удвоенной длительностью и силой.
+
+Барьер не может действовать на юнита чаще одного раза в 50 сек.
+  [item:Item_DuckBoots:flavor] числа: en=[('34', 2)] ru=[]
+     EN: Little humor has survived in these bleak times, but goofy, quacking Duck Boots provide laughter from time to time. First created by a Beast shaman indignant at a haughty human warrior's demand for &#3
+     RU: В эти мрачные времена уцелело мало юмора, но дурацкие, крякающие Утиные сапоги время от времени дарят смех. Впервые созданные шаманом Зверей, возмущённым требованием надменного воина-человека «ботинок
+  [item:Item_GuardianRing:flavor] числа: en=[('34', 2)] ru=[]
+     EN: A simple blessing upon a barely-adorned copper ring is all that is necessary to create a Guardian Ring, which offers weak protection against attacks. An old soldiers' joke runs, &#34;Barely good for a
+     RU: Простого благословения над едва украшенным медным кольцом достаточно, чтобы создать Кольцо стража, которое даёт слабую защиту от атак. Старая солдатская шутка гласит: «Едва годится на что-либо, но едв
+  ключей: 221, проблемных строк: 4
+
+=== batch_15.json (сегментов в пакете: 326)
+  [ability:Ability_Engineer2_Turret_1:name] числа: en=[('1', 1), ('2', 1)] ru=[('1', 1)]
+     EN: Ability_Engineer2_Turret_1
+     RU: Турель инженера 1
+  ключей: 326, проблемных строк: 1

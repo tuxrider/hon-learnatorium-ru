@@ -1,0 +1,535 @@
+{
+ "batch": 10,
+ "segments": [
+  {
+   "id": "hero:magmus:lore",
+   "en": "The primordial and elemental creature known as Magmus is no demon, though he fights alongside the Hellbourne. Rather, he was drawn forth from the earth, as evil calls to evil and separate flames join to form an inferno. A holdover from an ancient, cataclysmic age of fire, Magmus dreams of returning Newerth to ash, lava, and cinder, and he wields his considerable might and magic in that terrible cause."
+  },
+  {
+   "id": "hero:magmus:name",
+   "en": "Magmus"
+  },
+  {
+   "id": "ability:Ability_Behemoth1:desc",
+   "en": "Rip the earth apart, creating an impassable wall in target direction which deals 125 / 175 / 225 / 275 Magic Damage to enemy units and stuns them for 1.3 / 1.45 / 1.6 / 1.75 seconds.\n\nWall lasts for 6.5 / 7 / 7.5 / 8 seconds and could be collapsed early by activating the ability again."
+  },
+  {
+   "id": "ability:Ability_Behemoth1:name",
+   "en": "Fissure"
+  },
+  {
+   "id": "ability:Ability_Behemoth2:desc",
+   "en": "Empower your next attack within 14 seconds to deal an additional 125 / 200 / 275 / 350% Base Damage.\n\nStaff of the Master: Grants a subability (Enraged Leap) that can be cast to leap to target position at up to 800 Range from Behemoth to disjoint and cast Enrage when landing. Enrage also grants True Strike.\n\nUsing any of the two abilities puts the other on cooldown."
+  },
+  {
+   "id": "ability:Ability_Behemoth2:name",
+   "en": "Enrage"
+  },
+  {
+   "id": "ability:Ability_Behemoth3:desc",
+   "en": "On spell cast, deals 40 / 60 / 80 / 100 Magic Damage to nearby enemies and stuns them for 0.6 / 0.9 / 1.2 / 1.5 second."
+  },
+  {
+   "id": "ability:Ability_Behemoth3:name",
+   "en": "Heavyweight"
+  },
+  {
+   "id": "ability:Ability_Behemoth4:desc",
+   "en": "Slam the ground with all your might, dealing 200 / 275 / 350 Superior Magic Damage to nearby enemies. Affected enemies spawn an extra shockwave, dealing 30 / 45 / 60 Magic Damage for every enemy unit in range."
+  },
+  {
+   "id": "ability:Ability_Behemoth4:name",
+   "en": "Shockwave"
+  },
+  {
+   "id": "hero:behemoth:lore",
+   "en": "Earth-shakers and wall-breakers, Behemoths march across the battlefield wielding uprooted trees with deadly force. The sheer force of their attacks brings enemies to their knees, where powerful blows make short work of them. Of all the Beasts, none are so mighty as these noble creatures, nor any so willing to stand between the daemons and their friends."
+  },
+  {
+   "id": "hero:behemoth:name",
+   "en": "Behemoth"
+  },
+  {
+   "id": "ability:Ability_Zephyr1:desc",
+   "en": "Summon a Gust of Wind in a target direction, pushing enemies, dealing 70 / 140 / 210 / 280 Magic Damage and Mini-Stunning them."
+  },
+  {
+   "id": "ability:Ability_Zephyr1:name",
+   "en": "Gust"
+  },
+  {
+   "id": "ability:Ability_Zephyr2:desc",
+   "en": "Spawns a Cyclone every 20 seconds or when you kill a unit, up to a max of 3 / 5 / 7 / 9 Cyclones. Each Cyclone deals 9 Magic Damage per second around Zephyr and lasts 40 seconds.\n\nActivate to consume one Cyclone, restoring 20 Health. Heals for the same amount when a Cyclone expires.\n\nStaff of the Master increases max Cyclone count to 7 / 9 / 11 / 13 and reduces the Cyclone spawn interval to 4 seconds."
+  },
+  {
+   "id": "ability:Ability_Zephyr2:name",
+   "en": "Cyclones"
+  },
+  {
+   "id": "ability:Ability_Zephyr3:desc",
+   "en": "Grants 15 / 25 / 35 / 45% Evasion if the attacker is ranged and is outside of 250 radius."
+  },
+  {
+   "id": "ability:Ability_Zephyr3:name",
+   "en": "Wind Shield"
+  },
+  {
+   "id": "ability:Ability_Zephyr4:desc",
+   "en": "Create a mighty Typhoon at target location, dealing up to 60 / 80 / 100 Magic Damage per second to nearby enemies and slowing them by up to -99% Movement Speed, increasing the closer they are to the center.\n\nThe Typhoon lasts 6 / 8 / 10 seconds and spawns one Cyclone per second.\n\nStaff of the Master increases radius to 825 and increases duration to 8 / 10 / 12 seconds."
+  },
+  {
+   "id": "ability:Ability_Zephyr4:name",
+   "en": "Typhoon"
+  },
+  {
+   "id": "hero:zephyr:lore",
+   "en": "A riddler, a sage, and a lover of sweets, Zephyr sadly is known in these times simply as a warrior of the winds. Though he chose not to participate in the Beast Horde's war with the humans, he has joined battle against the Hellbourne, and the powerful winds and aerial attacks he calls down upon the daemons are a welcome addition to the new Legion."
+  },
+  {
+   "id": "hero:zephyr:name",
+   "en": "Zephyr"
+  },
+  {
+   "id": "ability:Ability_Pandamonium1:desc",
+   "en": "Unleash devastating attacks on all enemies in front of you, dealing your Attack Damage plus 15 / 25 / 35 / 45% Base Damage. You and your targets are Pushed Forward 100 Units. Destroys trees.\n\nA charge is refreshed every 3 seconds. Maximum of 1 / 2 / 3 / 4 charges.\n\nStaff of the Master: Max charges increased to 2 / 3 / 4 / 5, charge refresh time reduced to 2.3 seconds. Procs on enemy units from Flurry now count as a real autoattack."
+  },
+  {
+   "id": "ability:Ability_Pandamonium1:name",
+   "en": "Flurry"
+  },
+  {
+   "id": "ability:Ability_Pandamonium2:desc",
+   "en": "Leap to an enemy and flick him in the air behind you, dealing 20 Physical Damage and applying -2 / -4 / -6 / -8 Armor and a tapering -20 / 30 / 40 / 50% Movement Speed for 6 seconds."
+  },
+  {
+   "id": "ability:Ability_Pandamonium2:name",
+   "en": "Flick"
+  },
+  {
+   "id": "ability:Ability_Pandamonium3:desc",
+   "en": "Jump to target location, dealing 100 / 175 / 250 / 325 Physical Damage to nearby enemies and stunning them for 1.5 / 1.75 / 2 / 2.25 seconds."
+  },
+  {
+   "id": "ability:Ability_Pandamonium3:name",
+   "en": "Cannon Ball"
+  },
+  {
+   "id": "ability:Ability_Pandamonium4:desc",
+   "en": "Disable an enemy unit and beat them senselessly, Stunning them for 4.5 seconds and attacking them 5 times with 30 / 75 / 120% bonus Base Damage.\n\nYou take 50% less damage while unleashing the 5 hits."
+  },
+  {
+   "id": "ability:Ability_Pandamonium4:name",
+   "en": "Face Smash"
+  },
+  {
+   "id": "hero:pandamonium:lore",
+   "en": "The last of a race of warrior-monks sworn to a chaste existence in the misty Sang-La mountains, Pandamonium has left his bamboo groves for the battlefield. He moves with a grace that belies his great stature and strikes with fury surprising in one with such an apparently gentle nature. And though he is a creature of few words, the Beasts put great stock in his wisdom."
+  },
+  {
+   "id": "hero:pandamonium:name",
+   "en": "Pandamonium"
+  },
+  {
+   "id": "ability:Ability_SirBenzington1:desc",
+   "en": "Charge forward in a target direction passing through the first enemy hero hit and stopping, dealing 100 / 170 / 240 / 310 Magic Damage to all enemies hit and stunning them for 1.25 / 1.5 / 1.75 / 2 seconds ."
+  },
+  {
+   "id": "ability:Ability_SirBenzington1:name",
+   "en": "Joust"
+  },
+  {
+   "id": "ability:Ability_SirBenzington2:desc",
+   "en": "Activate to apply a buff to yourself for 4 seconds and resetting your attack cooldown. Your attack range is increased by 150 and adds 30 / 60 / 90 / 120 + 15 / 30 / 45 / 60 Magic Damage per charge to your next attack.\n\nEach successful attack adds 1 charge.\n\nCan be toggled to auto-cast when at 3 charges by right clicking.\n\nStaff of the Master passively increases Attack Range by 250, and reduces the cooldown to 5 seconds."
+  },
+  {
+   "id": "ability:Ability_SirBenzington2:name",
+   "en": "Lance-A-Long"
+  },
+  {
+   "id": "ability:Ability_SirBenzington3:desc",
+   "en": "Grants 100 / 150 / 200 / 250 Attack Range and 2 / 3 / 4 / 5 Magic Armor Pierce when dealing Magic Damage."
+  },
+  {
+   "id": "ability:Ability_SirBenzington3:name",
+   "en": "Heart Piercer"
+  },
+  {
+   "id": "ability:Ability_SirBenzington4:desc",
+   "en": "Leap into the air after a 2 second channel and land at target location after a second delay.\n\nWhen you land, deal 300 / 400 / 500 Magic Damage and apply a 50% tapering Movement Speed slow for 2 seconds in a 400 / 500 / 600 radius."
+  },
+  {
+   "id": "ability:Ability_SirBenzington4:name",
+   "en": "Knightfall"
+  },
+  {
+   "id": "hero:sir-benzington:lore",
+   "en": "The beavrels are a proud species, fiercely protective of their territory. Dangerous enough with tooth and tail, they have adapted to the daemon threat by forming the Lancer Brotherhood, led by the fearless Sir Benzington upon his loyal fearet Balric. His righteous lance was crafted for one purpose: piercing the very heart of the Hellbourne."
+  },
+  {
+   "id": "hero:sir-benzington:name",
+   "en": "Sir Benzington"
+  },
+  {
+   "id": "ability:Ability_WitchSlayer1:desc",
+   "en": "Stun enemy units in a targeted line, dealing 100 / 150 / 200 / 250 Magic Damage and stunning for 1.3 / 1.7 / 2.1 / 2.5 seconds."
+  },
+  {
+   "id": "ability:Ability_WitchSlayer1:name",
+   "en": "Graveyard"
+  },
+  {
+   "id": "ability:Ability_WitchSlayer2:desc",
+   "en": "Turn an enemy unit into a miniature version of itself for 1.25 / 2 / 2.75 / 3.5 seconds, causing it to move slower and be unable to attack, cast spells, or use items. Instantly kills enemy illusions and dispels stealth."
+  },
+  {
+   "id": "ability:Ability_WitchSlayer2:name",
+   "en": "Miniaturization"
+  },
+  {
+   "id": "ability:Ability_WitchSlayer3:desc",
+   "en": "Mana drain an enemy unit for 4 seconds at a rate of 25 / 50 / 75 / 100 Mana per second.\n\nInstantly kills enemy illusions."
+  },
+  {
+   "id": "ability:Ability_WitchSlayer3:name",
+   "en": "Power Drain"
+  },
+  {
+   "id": "ability:Ability_WitchSlayer4:desc",
+   "en": "Shoot an enemy unit with a Silver Bullet, dealing 550 / 750 / 950 Magic Damage.\n\nIf used on an Enemy Hero that gets killed within 5 seconds, gain a charge that increases damage dealt by 25.\n\nStaff of the Master Changes damage type to Superior Magic, increases damage done to 750 / 950 / 1150 and the bullet pierces the main target dealing -15% less damage per target in a line."
+  },
+  {
+   "id": "ability:Ability_WitchSlayer4:name",
+   "en": "Silver Bullet"
+  },
+  {
+   "id": "hero:witch-slayer:lore",
+   "en": "No city is more pious in its worship of Sol than Arasunia, and no man is more fervent among its zealous citizens than the Witch Slayer. Although he is viewed with uncertainty by the Beast shamans and human sorcerers in the Legion, his combat prowess and holy powers make him a mighty ally. Wielding a musket and a bladed icon of Sol, he not only can hold his own in battle, but also can sap his enemy's strength and turn any ground into sacred territory."
+  },
+  {
+   "id": "hero:witch-slayer:name",
+   "en": "Witch Slayer"
+  },
+  {
+   "id": "ability:Ability_Glacius1:desc",
+   "en": "Blast your enemies with an explosion of ice at target location, dealing 110 / 160 / 210 / 260 Magic Damage in the area and applying a Tapering 25 / 30 / 35 / 40% Movement Speed Slow and -20 Attack Speed for 3 / 3.5 / 4 / 4.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Glacius1:name",
+   "en": "Tundra Blast"
+  },
+  {
+   "id": "ability:Ability_Glacius2:desc",
+   "en": "Encase an enemy in ice, dealing 85 Magic Damage per second, Mini-Stunning, Immobilizing and Disarming it for 1.5 / 2 / 2.5 / 3 seconds (10 seconds for non-hero units)."
+  },
+  {
+   "id": "ability:Ability_Glacius2:name",
+   "en": "Ice Imprisonment"
+  },
+  {
+   "id": "ability:Ability_Glacius3:desc",
+   "en": "Grants you 1 Mana Regeneration. Provides allies 0.5 / 1 / 1.5 / 2 Mana Regeneration and 25 / 50 / 75 / 100 Max Mana."
+  },
+  {
+   "id": "ability:Ability_Glacius3:name",
+   "en": "Chilling Presence"
+  },
+  {
+   "id": "ability:Ability_Glacius4:desc",
+   "en": "Channel for up to 6 seconds to shower the area around you with shard of ice. Each shard of ice deals 75 / 100 / 125 Magic Damage. All enemies in the area have -25% Movement Speed and -25 Attack Speed applied to them.\n\nStaff of the Master applies 50% damage reduction during the channel and applies Ice Imprisonment to enemies hit by 3 shards of ice from this ability."
+  },
+  {
+   "id": "ability:Ability_Glacius4:name",
+   "en": "Glacial Downpour"
+  },
+  {
+   "id": "hero:glacius:lore",
+   "en": "The legends of Frostfield speak of a mighty warrior in a frozen prison who would break free when Newerth needed him most. On the eve of the Hellbourne invasion, a man made more of cold than flesh emerged from the tundra. Wrapped in mist and armored in ice, the stranger claimed the name Glacius, but when he aligned himself with the Hellbourne daemons, he shattered what hope his people had left."
+  },
+  {
+   "id": "hero:glacius:name",
+   "en": "Glacius"
+  },
+  {
+   "id": "ability:Ability_Flux1:desc",
+   "en": "Release a charged wave that deals 75 / 150 / 225 / 300 Magic Damage to nearby enemies and inflicts a 45% Movement Speed Slow for 4 seconds.\n\nPull Polarity: Enemies also take 10% more damage.\n\nPush Polarity: Enemies also deal 10% less damage."
+  },
+  {
+   "id": "ability:Ability_Flux1:name",
+   "en": "Release"
+  },
+  {
+   "id": "ability:Ability_Flux2:desc",
+   "en": "Pull or push a unit for 200 / 250 / 300 / 350 units and deal your Attack Damage plus 30 / 60 / 90 / 120% of your strength in Physical Damage if it's an enemy.\n\nRight click to auto-cast."
+  },
+  {
+   "id": "ability:Ability_Flux2:name",
+   "en": "Magnetic Surge"
+  },
+  {
+   "id": "ability:Ability_Flux3:desc",
+   "en": "Change your polarity to swap between pulling and pushing on all of your abilities.\n\nAdds 0 / 50 / 100 / 150 / 200 Attack Range and 0 / 50 / 100 / 150 / 200 Cast Range to Magnetic Surge.\n\nPulling mode - press to switch to Pushing mode."
+  },
+  {
+   "id": "ability:Ability_Flux3:name",
+   "en": "Polarity Swap"
+  },
+  {
+   "id": "ability:Ability_Flux4:desc",
+   "en": "Release a huge magnetic discharge, pulling or pushing enemy heroes for 400 / 600 / 800 units and revealing an area around them.\n\nStaff of the Master increases radius to Global, and pull/push distance is increased to 500 / 700 / 900."
+  },
+  {
+   "id": "ability:Ability_Flux4:name",
+   "en": "Discharge"
+  },
+  {
+   "id": "hero:flux:lore",
+   "en": "The legionnaire spent years entrapped within the earth, tortured by his captors. Thrashed about by gravity itself, he became infused with its strength. Slowly he built himself a suit of the hardest metals known to man, tempering away for years as he honed its infernal machinery in secret. As he soldered the final plate onto himself, he emerged neither man nor machine, but a force of nature itself."
+  },
+  {
+   "id": "hero:flux:name",
+   "en": "Flux"
+  },
+  {
+   "id": "ability:Ability_Soulstealer1:desc",
+   "en": "Deal 100 / 175 / 250 / 325 Magic Damage to each target in a 250 radius at 3 different ranges."
+  },
+  {
+   "id": "ability:Ability_Soulstealer1:name",
+   "en": "Demon Hand"
+  },
+  {
+   "id": "ability:Ability_Soulstealer2:desc",
+   "en": "Grants a Soul when you kill a unit, up to a maximum of 10 / 20 / 30 / 40 Souls. Each Soul adds 2 Attack Damage. Hero kills grant 4 / 6 / 8 / 10 Souls.\n\nDying will cause you to lose 40% of your Souls.\n\nStaff Effect: Max number of Souls increased to 20 / 30 / 40 / 50. Also grants +50 Cast Speed."
+  },
+  {
+   "id": "ability:Ability_Soulstealer2:name",
+   "en": "Soulsteal"
+  },
+  {
+   "id": "ability:Ability_Soulstealer3:desc",
+   "en": "Toggleable.\n\nGrants 0.5 / 1 / 1.5 / 2 Magic Armor Penetration.\n\nApplies -3 / 4 / 5 / 6 Armor to enemies near you."
+  },
+  {
+   "id": "ability:Ability_Soulstealer3:name",
+   "en": "Dread"
+  },
+  {
+   "id": "ability:Ability_Soulstealer4:desc",
+   "en": "Release torrents of negative energy fueled by the captured souls after channeling for 1.4 seconds, dealing up to 150 / 225 / 300 + 15 / 22.5 / 30 Magic Damage per Soul you possess to enemies within 100 range. Damage decreases the farther away enemies are.\n\nApplies -25% Movement Speed and Base Damage to all enemies hit for 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Soulstealer4:name",
+   "en": "Soul Burst"
+  },
+  {
+   "id": "hero:soulstealer:lore",
+   "en": "The priests tell young men bound for the battlefield that if they fall, Elysian fields and peace awaits them. But this is not strictly true, not as long as the Soulstealer walks the battlefield. Gathering the spirits of those he kills in a bloody, shadowy sack, he augments his own power with their suffering. Those who see him quake in terror to know that death, for them, will be no release, but only a fiery captivity and oblivion."
+  },
+  {
+   "id": "hero:soulstealer:name",
+   "en": "Soulstealer"
+  },
+  {
+   "id": "ability:Ability_Slither1:desc",
+   "en": "Spray your toxins in a line, dealing 75 / 90 / 105 / 120 Magic Damage and applying a Tapering 50% Movement Speed Slow for 6 Seconds.\n\nEnemies hit take an additional 15 / 30 / 45 / 60 Magic Damage every 2 seconds for 10 seconds."
+  },
+  {
+   "id": "ability:Ability_Slither1:name",
+   "en": "Poison Spray"
+  },
+  {
+   "id": "ability:Ability_Slither2:desc",
+   "en": "Summon a Toxin Ward at target location for 40 seconds.\n\nToxin Wards have 60 / 110 / 160 / 210 Health and deal 10 / 20 / 30 / 40 Physical Damage. Toxin ward's attack increases the duration of all of Slither's DoT debuffs on the target by 1 second.\n\nYou can have a maximum of 1 / 1 / 2 / 3 charges, gaining 1 every 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Slither2:name",
+   "en": "Toxin Ward"
+  },
+  {
+   "id": "ability:Ability_Slither3:desc",
+   "en": "Enhances your attacks to deal an additional 48 / 96 / 144 / 192 Magic Damage over 8 seconds. Enemies' Health Regeneration is lowered by 20 / 40 / 60 / 80% for the duration. Slows Movement Speed by 6 / 9 / 12 / 15%."
+  },
+  {
+   "id": "ability:Ability_Slither3:name",
+   "en": "Toxicity"
+  },
+  {
+   "id": "ability:Ability_Slither4:desc",
+   "en": "Spread your poison to enemies in a large area around you, dealing 420 / 660 / 900 non-lethal Magic Damage over 12 seconds. Grants vision around you when cast.\n\nStaff of the Master increases damage to 720 / 1080 / 1440 and makes it lethal. Reduces cooldown to 60 seconds."
+  },
+  {
+   "id": "ability:Ability_Slither4:name",
+   "en": "Poison Burst"
+  },
+  {
+   "id": "hero:slither:lore",
+   "en": "The Serpent of the Seventh Pit, feeder on the sick and the weak, was summoned forth in the last days of the war between Man and Beast. A cunning conniver and whisperer of false promises, Slither delights in suffering and despair."
+  },
+  {
+   "id": "hero:slither:name",
+   "en": "Slither"
+  },
+  {
+   "id": "ability:Ability_Succubus1:desc",
+   "en": "Smitten enemy units in a 400 radius with your beauty, reducing all of their damage output by 20 / 25 / 30 / 35% for 6.25 / 6.5 / 6.75 / 7 seconds."
+  },
+  {
+   "id": "ability:Ability_Succubus1:name",
+   "en": "Smitten"
+  },
+  {
+   "id": "ability:Ability_Succubus2:desc",
+   "en": "Break the heart of an enemy unit, dealing 90 / 160 / 230 / 300 True Damage and healing yourself for the same amount."
+  },
+  {
+   "id": "ability:Ability_Succubus2:name",
+   "en": "Heartache"
+  },
+  {
+   "id": "ability:Ability_Succubus3:desc",
+   "en": "Mesmerize a unit, applying a 3 / 4 / 5 / 6 second Sleep, removing 30 Health per second if it's an enemy. Direct damage will remove the Sleep and if attacked, the Sleep is transferred to the attacker for 3 seconds.\n\nThe target is invulnerable for the first second of the Sleep state. You can dispel Mesmerize on yourself at any time."
+  },
+  {
+   "id": "ability:Ability_Succubus3:name",
+   "en": "Mesmerize"
+  },
+  {
+   "id": "ability:Ability_Succubus4:desc",
+   "en": "Drain the essence of an enemy unit by channeling on them for up to 5 seconds, applying a Stun and dealing 100 / 160 / 220 Magic Damage per second. Drains up to 25% of the target's mana and gives it to you over the duration.\n\nStaff of the Master: Makes the ability non-channeling, increases duration by 1 second, and reduces cooldown by 15 seconds. Has a leash range of 1200 units."
+  },
+  {
+   "id": "ability:Ability_Succubus4:name",
+   "en": "Cursed Embrace"
+  },
+  {
+   "id": "hero:succubus:lore",
+   "en": "Many a soldier of the Legion has disappeared on solitary watches when the Succubus is at large, lured in by her seductive calls. Swollen with stolen life, this daemon offers no true pleasure to those who succumb to her advances, but all the same her name carries a certain terrible allure."
+  },
+  {
+   "id": "hero:succubus:name",
+   "en": "Succubus"
+  },
+  {
+   "id": "ability:Ability_Predator1:desc",
+   "en": "Target an enemy unit to leap to it, dealing 100 / 150 / 200 / 250 Magic Damage, Restraining for 1.6 / 1.9 / 2.2 / 2.5 seconds, and inflicting a 40% Movement Speed Slow for 2.5 / 3 / 3.5 / 4 seconds.\n\nAlso applies 1 Terror stack."
+  },
+  {
+   "id": "ability:Ability_Predator1:name",
+   "en": "Venomous Leap"
+  },
+  {
+   "id": "ability:Ability_Predator2:desc",
+   "en": "Grants 1 / 2 / 3 / 4 Armor.\n\nActivate to dispel debuffs and grant yourself Magic Immunity and 2 / 4 / 6 / 8 Armor for 3.75 / 4.5 / 5.25 / 6 seconds."
+  },
+  {
+   "id": "ability:Ability_Predator2:name",
+   "en": "Stone Hide"
+  },
+  {
+   "id": "ability:Ability_Predator3:desc",
+   "en": "Passively causes you to deal additional Physical Damage equal to 2 / 4 / 6 / 8% of your target's current HP. You heal for the same amount."
+  },
+  {
+   "id": "ability:Ability_Predator3:name",
+   "en": "Carnivorous"
+  },
+  {
+   "id": "ability:Ability_Predator4:desc",
+   "en": "Attacking or Venomous Leaping the same target 4 times inflicts -2 / -4 / -6 Armor for 8 seconds on them.\n\nWhen affected enemies are attacked, the attacker receives 25 / 50 / 75 Attack Speed and 20% Movement Speed for 4.25 seconds.\n\nStaff of the Master reduces Terror stacks, increases Attack Speed, and refreshes Venomous Leap on kill."
+  },
+  {
+   "id": "ability:Ability_Predator4:name",
+   "en": "Terror"
+  },
+  {
+   "id": "hero:predator:lore",
+   "en": "With huge, lance-like claws of solid bone emerging from their forearms, and spikes fit to impale the strongest foe spread across their hard shell, Predators seem more like daemons than Beasts. The men who fight beside them look at them with recollected fear from the days the Predators hunted humans, not daemons. But the hunger, speed, and rage they bring to bear against the Hellbourne are a welcome boon."
+  },
+  {
+   "id": "hero:predator:name",
+   "en": "Predator"
+  },
+  {
+   "id": "ability:Ability_Torturer1:desc",
+   "en": "Summon powerful chains that impede nearby enemies, dealing 65 / 130 / 195 / 260 Magic Damage and stunning for 1.25 / 1.5 / 1.75 / 2 seconds."
+  },
+  {
+   "id": "ability:Ability_Torturer1:name",
+   "en": "Chain Reaction"
+  },
+  {
+   "id": "ability:Ability_Torturer2:desc",
+   "en": "Summon a torment of blades around you for 8 seconds that hit one random target every 0.25 seconds for 9.375 / 18.75 / 28.125 / 37.5 Physical Damage.\n\nThe blades deal a total of 300 / 600 / 900 / 1200 Physical Damage, can hit Buildings for 50% damage, and do not stop when you are killed."
+  },
+  {
+   "id": "ability:Ability_Torturer2:name",
+   "en": "Impalement"
+  },
+  {
+   "id": "ability:Ability_Torturer3:desc",
+   "en": "Wrap an enemy unit with constricting chains, dealing 80 / 140 / 200 / 260 Magic Damage to it and the nearest 3 / 4 / 5 / 6 enemies.\n\nAll units hit are pulled towards the main target."
+  },
+  {
+   "id": "ability:Ability_Torturer3:name",
+   "en": "Agonizing Bonds"
+  },
+  {
+   "id": "ability:Ability_Torturer4:desc",
+   "en": "Toggle on to deal 65 / 120 / 175 Magic Damage per second to all enemies around you. Drains 20 / 35 / 50 Mana per second.\n\nUsing a non-ultimate ability grants Torturer 4 / 7 / 10 Health Regeneration per second for 4 seconds.\n\nStaff of the Master increases the damage to 90 / 165 / 240. Silences no longer auto-toggle off this skill."
+  },
+  {
+   "id": "ability:Ability_Torturer4:name",
+   "en": "Torment"
+  },
+  {
+   "id": "hero:torturer:lore",
+   "en": "Many years ago, the Torturer was just a dying man who made a pact to serve the Hellbourne in exchange for eternal life. However, to ensure his loyalty without the distraction of physical temptations, the Hellbourne stripped the man of his physical body leaving the pure energy of destruction, agony, and hate."
+  },
+  {
+   "id": "hero:torturer:name",
+   "en": "Torturer"
+  },
+  {
+   "id": "ability:Ability_Pyromancer1:desc",
+   "en": "Send forth a phoenix in a cone, dealing 110 / 180 / 250 / 320 Magic Damage to enemies it passes through."
+  },
+  {
+   "id": "ability:Ability_Pyromancer1:name",
+   "en": "Phoenix Wave"
+  },
+  {
+   "id": "ability:Ability_Pyromancer2:desc",
+   "en": "Conjure the fire of a mighty elemental dragon at target location, dealing 80 / 130 / 180 / 230 Magic Damage and stunning for 1.6 / 1.9 / 2.2 / 2.5 seconds to enemies in the radius."
+  },
+  {
+   "id": "ability:Ability_Pyromancer2:name",
+   "en": "Dragonfire"
+  },
+  {
+   "id": "ability:Ability_Pyromancer3:desc",
+   "en": "Grants 30 / 45 / 60 / 75 Cast Speed.\n\nYour attacks and abilities apply a charge of Burning! to enemy units and buildings for 3 seconds, dealing 1 / 2 / 3 / 4 Magic Damage per second per charge. Illusions apply a charge every 3 attacks.\n\nOn spell cast, grants a stacking 2 / 3 / 4 / 5% Movement Speed and 15 / 30 / 45 / 60 Attack Speed buff for 6 seconds. Max of 3 stacks.\n\nOn activation, grants you instantly up to 3 Fervor charges."
+  },
+  {
+   "id": "ability:Ability_Pyromancer3:name",
+   "en": "Fervor"
+  },
+  {
+   "id": "ability:Ability_Pyromancer4:desc",
+   "en": "Hurl a blazing fireball at an enemy unit, dealing 450 / 725 / 1000 Magic Damage to it.\n\nStaff of the Master increases the damage dealt to 750 / 1000 / 1250 and deals 50% of the damage to enemies within 600 range."
+  },
+  {
+   "id": "ability:Ability_Pyromancer4:name",
+   "en": "Blazing Strike"
+  },
+  {
+   "id": "hero:pyromancer:lore",
+   "en": "For centuries, the Sacred Order has recognized the \"Flame-Touched,\" those men and women filled with a burning, if more than slightly mad, devotion to Sol. Those Flame-Touched who serve in the Legion are more commonly called Pyromancers for their mastery over fire, and creatures strongly attuned to that element."
+  },
+  {
+   "id": "hero:pyromancer:name",
+   "en": "Pyromancer"
+  }
+ ],
+ "count": 132,
+ "chars": 17773
+}

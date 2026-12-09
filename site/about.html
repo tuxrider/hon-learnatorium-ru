@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>О данных — Heroes of Newerth на русском</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="">
+<header class="top">
+  <a class="brand" href="index.html">HoN · Справочник<span>герои и предметы на русском</span></a>
+  <input id="q" type="search" placeholder="Поиск по названию (рус. или англ.)" autocomplete="off">
+  <label class="toggle"><input type="checkbox" id="showorig"> показать оригиналы</label>
+  <nav class="topnav"><a href="index.html">Каталог</a><a href="heroes.html">Герои</a><a href="items.html">Предметы</a><a href="about.html">О данных</a></nav>
+</header>
+<main>
+<p class="back"><a href="index.html">Каталог</a> · О данных</p>
+<h1>Откуда эти тексты</h1>
+<ul>
+<li>Источник — официальный раздел обучения heroesofnewerth.com/ru/learnatorium: страницы героев и предметов,
+а также файл игровых данных <code>gamedata-*.json</code> (числа, иконки, id).</li>
+<li>Все 2106 текстовых сегментов (названия и описания героев, способностей, предметов, эффекты
+списков покупки) переведены на русский по фиксированному словарю терминологии —
+<code>build/GLOSSARY.md</code>. Перевод сделан для этого справочника; официальная локализация игры
+может отличаться.</li>
+<li>Оригинал каждой строки сохранён в сворачиваемом блоке «Оригинал (EN)»; включите «показать оригиналы» в шапке.</li>
+<li>Числа соответствуют игре на дату выгрузки и меняются с патчами баланса.</li>
+<li>Гайды-сборки игроков намеренно не включены: это мнения игроков, а не описание игры.</li>
+</ul>
+<h2>Где ещё лежат те же данные</h2>
+<div class="grid2">
+<p><b>Markdown</b><br><code>docs/README.md</code>, <code>docs/heroes/*.md</code>, <code>docs/items/*.md</code>,
+<code>docs/abilities.md</code> — для чтения в редакторе и на GitHub.</p>
+<p><b>JSON для агентов</b><br><code>docs/ai/README.md</code>, <code>docs/ai/heroes.json</code>,
+<code>docs/ai/items.json</code>, <code>docs/ai/abilities_all.json</code>, <code>docs/ai/corpus.jsonl</code> —
+структурированные записи и параллельный EN/RU корпус.</p>
+<p><b>Картинки</b><br>Каталог <code>images/</code>: heroes, abilities, items, ui —
+898 файлов WEBP/PNG, все подписаны прямо в страницах.</p>
+<p><b>Повторить выгрузку</b><br><code>python scripts/fetch_master.py</code>, <code>fetch_pages.py</code>,
+<code>fetch_images.py</code>, <code>merge.py</code>, затем <code>gen_docs.py</code>, <code>gen_ai.py</code>, <code>gen_site.py</code>.</p>
+</div>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

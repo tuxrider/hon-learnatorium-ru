@@ -1,0 +1,439 @@
+{
+ "batch": 6,
+ "segments": [
+  {
+   "id": "ability:Ability_Gemini4:desc",
+   "en": "Split into your two essences, Fire and Ice. Each unit inherits your Movement Speed, 6 / 9 / 12 Magic Armor, and have Attributes equal to 100% of yours. Their Health and Mana percentages will equal yours. If either dies, you will perish. Fire and Ice may recombine into Gemini.\n\nStaff of the Master effect: Reduces cooldown to 20 seconds. Also spawns a third elemental entity, Light. Light has its own variants of the first and second abilities of the other elemental entities, can return to Fire & Ice after a channel, and has a scouting-based passive. Light deals 67% less damage if near both Fire and Ice."
+  },
+  {
+   "id": "ability:Ability_Gemini4:name",
+   "en": "Fire and Ice"
+  },
+  {
+   "id": "hero:gemini:lore",
+   "en": "While fire and ice are typically conflicting elements which negate each other, they are harnessed as one in Gemini. A powerful elemental creature bathed in frost and ember, Gemini confuses foes as contradiction incarnate. Few know - and yet fewer understand - Gemini's origins, but it has been rumored that he is actually a fusion of two separate entities."
+  },
+  {
+   "id": "hero:gemini:name",
+   "en": "Gemini"
+  },
+  {
+   "id": "ability:Ability_Gladiator1:desc",
+   "en": "Summon a Pitfall at target location. After a 1.5 second delay, tosses enemy units in the air for 1.5 seconds and applies a 30% Movement Speed Slow for 1 / 2 / 3 / 4 seconds while also dealing 75 / 150 / 225 / 300 Magic Damage.\n\nGrants temporary vision around the Pitfall after triggering."
+  },
+  {
+   "id": "ability:Ability_Gladiator1:name",
+   "en": "Pitfall"
+  },
+  {
+   "id": "ability:Ability_Gladiator2:desc",
+   "en": "Mark a unit for Showdown, returning it to its marked location after 4 seconds if it's an enemy, or 7 seconds if it's an ally. It can be activated again to return the unit earlier. Grants temporary vision around the Showdown mark."
+  },
+  {
+   "id": "ability:Ability_Gladiator2:name",
+   "en": "Showdown"
+  },
+  {
+   "id": "ability:Ability_Gladiator3:desc",
+   "en": "Empower your next attack with 20 / 40 / 60 / 80 Bonus Damage and 100% True Damage Cleave in a 380 / 420 / 460 / 500 AoE.\n\nOnly adds 0.5x Bonus Damage when attacking ally units."
+  },
+  {
+   "id": "ability:Ability_Gladiator3:name",
+   "en": "Flagellation"
+  },
+  {
+   "id": "ability:Ability_Gladiator4:desc",
+   "en": "Summon a Chariot that travels towards target location buffing allies in its path with 10% Movement Speed and -50% incoming damage for 6 seconds. The reduced damage is dealt as HP removal at the end of the buff.\n\nEnemies at the Chariot's final location receive 300 / 450 / 600 Magic Damage and are stunned for 1 second. The Chariot grants vision while in motion & temporary vision after impact.\n\nStaff of the Master: allows ally heroes to hop into the Chariot, increasing the damage by 10% and radius by 75 per ally hero, while no longer taking the delayed damage at the end of the buff."
+  },
+  {
+   "id": "ability:Ability_Gladiator4:name",
+   "en": "Call to Arms"
+  },
+  {
+   "id": "hero:the-gladiator:lore",
+   "en": "Although trial by combat was long ago outlawed in the Legion of Man, on the fringes of civilization there are several who still practice it. When the war between the Legion and the Hellbourne broke out The Gladiator ventured forth in search of worthy opponents, each crack of his mighty whip sounding the death knell for another daemon."
+  },
+  {
+   "id": "hero:the-gladiator:name",
+   "en": "The Gladiator"
+  },
+  {
+   "id": "ability:Ability_Moraxus1:desc",
+   "en": "Shake the ground beneath you, dealing 100 / 150 / 200 / 250 Magic Damage to nearby enemy units and stunning them for 1.75 / 2 / 2.25 / 2.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Moraxus1:name",
+   "en": "Quake"
+  },
+  {
+   "id": "ability:Ability_Moraxus2:desc",
+   "en": "Grants 0 / 2 / 4 / 6 / 8 Armor.\n\nAbsorb an ability or ability-based projectile targeted against you in the next 2.5 seconds. If something is successfully absorbed, gain a 0 / 15 / 20 / 25 / 30% Bonus to All Damage dealt, 0 / 200 Movement Speed and 0 / 40 / 60 / 80 / 100% Slow Resistance for 7 seconds."
+  },
+  {
+   "id": "ability:Ability_Moraxus2:name",
+   "en": "Arcane Shield"
+  },
+  {
+   "id": "ability:Ability_Moraxus3:desc",
+   "en": "Hurl an axe in a targeted direction, dealing 0 / 30 / 40 / 50 / 60 + 0 / 3 / 4 / 5 / 6% of target's Max Health in Magic Damage and applying a stacking -15% Movement Speed to the first enemy it hits. If a target is hit with four axes, it is immobilized for 1.5 seconds.\n\nMaximum of 0 / 2 / 3 / 4 / 5 axes that refresh every 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Moraxus3:name",
+   "en": "More Axes"
+  },
+  {
+   "id": "ability:Ability_Moraxus4:desc",
+   "en": "Create a defensive matrix that grows stronger in the presence of enemies. It starts with 200 / 300 / 400 health and grows by 20 / 25 / 30 health per second for each nearby enemy hero up to 400 / 600 / 800 health and absorbs incoming damage.\n\nThe shield detonates for Magic Damage equal to its health after 10 seconds or when this ability is activated again for a minimum of 200 / 300 / 400 damage.\n\nStaff of the Master: Shoots More Axes every 0.25 seconds around you while Matraxe is active."
+  },
+  {
+   "id": "ability:Ability_Moraxus4:name",
+   "en": "Matraxe"
+  },
+  {
+   "id": "hero:moraxus:lore",
+   "en": "Leaving a trail of headless and maimed corpses in his wake, the blade-throwing Moraxus is among the most feared of the Hellbourne daemons. Some speculate he was once a Beast, transformed by sheer agony in the pits of hell. Others claim he is an elemental creature of warfare itself. Whatever his origin, Moraxus is an unstoppable, implacable foe."
+  },
+  {
+   "id": "hero:moraxus:name",
+   "en": "Moraxus"
+  },
+  {
+   "id": "ability:Ability_Ophelia1:desc",
+   "en": "Unleash Nature's Wrath on an enemy unit, applying a tapering 16 / 19 / 22 / 25% Movement Speed Slow and 16 / 19 / 22 / 25% Damage Amplification to them for 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Ophelia1:name",
+   "en": "Nature's Wrath"
+  },
+  {
+   "id": "ability:Ability_Ophelia2:desc",
+   "en": "Judge a target unit. If the target is an ally, teleport them back to your team's base after 5.5 / 5 / 4.5 / 4 seconds, instantly teleport units you control. If the target is an enemy, deal 90 / 160 / 230 / 300 Magic Damage.\n\nIf cast on herself, teleports all her minions next to her after 3 seconds.\n\nCannot be used on lane creeps, but can teleport friendly siege units to safety."
+  },
+  {
+   "id": "ability:Ability_Ophelia2:name",
+   "en": "Ophelia's Judgment"
+  },
+  {
+   "id": "ability:Ability_Ophelia3:desc",
+   "en": "Take Command of a neutral unit permanently. You can control 1 / 1 / 2 / 3 units simultaneously.\n\nThe units you control this way have a minimum Base Max Health of 600 / 700 / 800 / 900, and a bonus of 0 / 60 / 90 / 120 Max Health, 15 / 20 / 25 / 30 Movement Speed, 25 / 50 / 75 / 100 Max Mana, and 0.5 / 1 / 1.5 / 2 Mana Regeneration per second.\n\nYou can have a maximum of 1 / 1 / 2 / 3 charges, gaining 1 every 24 / 21 / 18 / 15 seconds.\n\nStaff of the Master allows you to control Ancients, and they receive the full Movement Speed bonus from Command."
+  },
+  {
+   "id": "ability:Ability_Ophelia3:name",
+   "en": "Command"
+  },
+  {
+   "id": "ability:Ability_Ophelia4:desc",
+   "en": "Conjure powerful soothing magic, healing all allied heroes for 250 / 350 / 450 Health and 600 / 900 / 1200 to units you control."
+  },
+  {
+   "id": "ability:Ability_Ophelia4:name",
+   "en": "Ophelia's Touch"
+  },
+  {
+   "id": "hero:ophelia:lore",
+   "en": "Few are those who do not know of Ophelia, Queen of the Beast Horde and sister to Jeraziah. Though numerous are her talents, she is most revered for her innate ability to commune with all things natural. Both a warrior and a leader, Ophelia wields these powers over nature to serve the Legion by healing allies and recruiting the wild denizens of Newerth to their cause."
+  },
+  {
+   "id": "hero:ophelia:name",
+   "en": "Ophelia"
+  },
+  {
+   "id": "ability:Ability_Tundra1:desc",
+   "en": "Throw two curving waves of deadly Piercing Shards at target location, with each wave dealing 70 / 105 / 140 / 175 Magic Damage. Destroys trees.\n\nStaff of the Master reduces this ability's cooldown to 4 seconds."
+  },
+  {
+   "id": "ability:Ability_Tundra1:name",
+   "en": "Piercing Shards"
+  },
+  {
+   "id": "ability:Ability_Tundra2:desc",
+   "en": "Charge an enemy through any terrain, Attacking it on impact and applying a 40% Movement Speed Slow for 2 seconds. For the next 8 seconds, any ally that attacks the target will be granted 0 / 20 / 40 / 60 / 80 Attack Speed for 2 seconds."
+  },
+  {
+   "id": "ability:Ability_Tundra2:name",
+   "en": "Cold Shoulder"
+  },
+  {
+   "id": "ability:Ability_Tundra3:desc",
+   "en": "Passively summons Shiver the flying scout to follow you around at 300 / 325 / 350 / 375 Speed and scout for you, providing 750 / 900 / 1050 / 1200 Clearvision. Shiver is also invisible to enemies unless they come close and dies in 1 hit.\n\nSummon Coeurl with 350 / 400 / 450 / 500 Health and 15 / 25 / 35 / 45 Attack Damage with 550 Attack Range. Coeurl's autoattacks inflict a 10 / 20 / 30 / 40 Attack Speed Slow and a 10 / 20 / 30 / 40% Movement Speed Slow for 3 seconds.\n\nStaff of the Master: Now spawns an extra Coeurl. Coeurl's Max Health increased to 900 / 1000 / 1100 / 1200."
+  },
+  {
+   "id": "ability:Ability_Tundra3:name",
+   "en": "Call of Winter"
+  },
+  {
+   "id": "ability:Ability_Tundra4:desc",
+   "en": "Smash an enemy with a piece of glacier, dealing 200 / 275 / 350 Magic Damage and stunning for 3 / 3.5 / 4 seconds. Enemy units caught in between take 200 / 275 / 350 Magic Damage, -50% Movement Speed and Attack Speed for 2 / 3 / 4 seconds, and are pushed to the side."
+  },
+  {
+   "id": "ability:Ability_Tundra4:name",
+   "en": "Avalanche"
+  },
+  {
+   "id": "hero:tundra:lore",
+   "en": "From the ice-caverns of the Frostfield hails Tundra, a white ape shaman of enormous size and power. His thundering voice commands the obedience of wild creatures and his magical powers conjure up the terrible cold of his northern home. Even fiery Hellbourne daemons feel a chill as he enters the fray."
+  },
+  {
+   "id": "hero:tundra:name",
+   "en": "Tundra"
+  },
+  {
+   "id": "ability:Ability_MasterOfArms1:desc",
+   "en": "Fire out a lightning that splits on target enemy into 2 bolts upon reaching its target, which inflicts 90 / 160 / 230 / 300 Magic Damage and a 1.4 / 1.6 / 1.8 / 2 second Stun to the main target, and 100 Magic Damage and a 40% Tapering Slow over 1.5 seconds to targets hit by the split projectiles."
+  },
+  {
+   "id": "ability:Ability_MasterOfArms1:name",
+   "en": "Overcharged Shot"
+  },
+  {
+   "id": "ability:Ability_MasterOfArms2:desc",
+   "en": "Lobs an Acid Bomb at the target location that rolls, spraying acid which lasts for 6 seconds that lowers Armor by 1 / 2 / 3 / 4, applies a 11 / 14 / 17 / 20% Movement Speed Slow, and deals 20 / 35 / 50 / 65 Physical Damage per second to enemies which stand in it."
+  },
+  {
+   "id": "ability:Ability_MasterOfArms2:name",
+   "en": "Acid Bomb"
+  },
+  {
+   "id": "ability:Ability_MasterOfArms3:desc",
+   "en": "Bulldozer\nBulldozer adds 0 / 105 / 120 / 135 / 150 Attack Range and 0 / 8 / 16 / 24 / 32 Attack Damage.\n\nCheetah\nCheetah reduces your Attack Damage by 10% against heroes and increases Attack Speed by 0 / 45 / 70 / 95 / 120.\n\nStaff of the Master simultaneously grants the effects of both Bulldozer and Cheetah."
+  },
+  {
+   "id": "ability:Ability_MasterOfArms3:name",
+   "en": "Weapon Enhancement"
+  },
+  {
+   "id": "ability:Ability_MasterOfArms4:desc",
+   "en": "Target an ally hero or self to grant them a shield that absorbs 200 / 400 / 600 post-mitigation Damage. Lasts up to 8 seconds.\n\nIndependent of the shield, you gain 100 / 150 / 200 Attack Speed on Cheetah and an extra 40 / 50 / 60 Attack Damage on Bulldozer for 14 seconds. You also gain a tapering 60 / 90 / 120 Movement Speed bonus for the first 6 seconds.\n\nStaff of the Master causes imperfections. The Attack Speed and Attack Damage bonuses from Master's Call drops to 70% effectiveness."
+  },
+  {
+   "id": "ability:Ability_MasterOfArms4:name",
+   "en": "Master's Call"
+  },
+  {
+   "id": "hero:master-of-arms:lore",
+   "en": "Efficient and deadly, the Master of Arms dispatches his foes with blazing speed and pinpoint accuracy. With an arsenal rivaled by none he spreads chaos among his enemies while rallying his allies with his lust for battle."
+  },
+  {
+   "id": "hero:master-of-arms:name",
+   "en": "Master Of Arms"
+  },
+  {
+   "id": "ability:Ability_Aluna1:desc",
+   "en": "Fire lightning at an enemy, bouncing once to the closest enemy and stunning them for 1.25 / 1.5 / 1.75 / 2 seconds and stealing 30 / 40 / 50 / 60 Attack Speed from each for 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Aluna1:name",
+   "en": "Emerald Lightning"
+  },
+  {
+   "id": "ability:Ability_Aluna2:desc",
+   "en": "Throw your weapon with deadly speed and accuracy in a line, dealing 150 / 220 / 290 / 360 Magic Damage to every enemy hit."
+  },
+  {
+   "id": "ability:Ability_Aluna2:name",
+   "en": "Power Throw"
+  },
+  {
+   "id": "ability:Ability_Aluna3:desc",
+   "en": "Can be activated 3 times.\n\nFirst: Gain unitwalking and 30 / 35 / 40 / 45% Movement Speed for 3 / 4 / 5 / 6 seconds.\nSecond: Send a Shadow along the path you took from activation, slowing enemies hit by -25 / -30 / -35 / -40% Movement Speed for 3 / 3.5 / 4 / 4.5 seconds.\nThird: Teleport to the Shadow's location."
+  },
+  {
+   "id": "ability:Ability_Aluna3:name",
+   "en": "Deja Vu"
+  },
+  {
+   "id": "ability:Ability_Aluna4:desc",
+   "en": "Powers up your abilities and increases your Casting Speed by 50 for the next 10 seconds.\n\nEmerald Lightning: Increases the Attack Speed buff and penalty durations to 10 seconds, and changes the Attack Speed buff/penalty value to 75.\n\nPower Throw: Gives global cast range and gains 0 / 1 / 2 charges that are free to cast while Emerald Red is active.\n\nDeja Vu: Increases the Movement Speed bonus to 45 / 50 / 55 / 60% and grants you 100% Evasion. Enemies that touch you also receive the Movement Speed Slow.\n\nStaff of the Master causes the cooldowns of your basic abilities to refresh 250% faster for the duration."
+  },
+  {
+   "id": "ability:Ability_Aluna4:name",
+   "en": "Emerald Red"
+  },
+  {
+   "id": "hero:aluna:lore",
+   "en": "Beautiful and spirited, Aluna carries within her the essence of Earth itself - the old Earth, long since lost to the decay of ages. Endowed with its might, and carrying the power of the moon in a mystical emerald, Aluna strikes at her daemonic foes with deadly speed. Thanks to her skill in battle, she has already become a celebrity among the heroes of Newerth."
+  },
+  {
+   "id": "hero:aluna:name",
+   "en": "Aluna"
+  },
+  {
+   "id": "ability:Ability_PlagueRider1:desc",
+   "en": "Infect an enemy unit with contagion, dealing 120 / 190 / 260 / 330 Magic Damage to the target and 75 / 100 / 125 / 150 Magic Damage to enemy units in a 200 radius around the target. Killing the targeted unit will double the area damage against nearby creeps.\n\nEnemies hit receive a 30% Movement Speed Slow for 2.5 / 3 / 3.5 / 4 seconds."
+  },
+  {
+   "id": "ability:Ability_PlagueRider1:name",
+   "en": "Contagion"
+  },
+  {
+   "id": "ability:Ability_PlagueRider2:desc",
+   "en": "Blight the earth underneath your enemies at target location, dealing 40 / 60 / 80 / 100 Magic Damage and reducing their magic armor by -1 / -2 / -3 / -4, Restraining them and slowly pulling them back to their starting location for 2.5 / 3 / 3.5 / 4 seconds.\n\nIf the target moves more than 350 units away from there, they will be forced back to the original position only once."
+  },
+  {
+   "id": "ability:Ability_PlagueRider2:name",
+   "en": "Earthblight"
+  },
+  {
+   "id": "ability:Ability_PlagueRider3:desc",
+   "en": "Sacrifice an ally NPC creep to grant you 20 / 40 / 60 / 80% of its current Health in Mana.\n\nLevel 4 of this ability can be cast on enemy and neutral NPC creeps."
+  },
+  {
+   "id": "ability:Ability_PlagueRider3:name",
+   "en": "Extinguish"
+  },
+  {
+   "id": "ability:Ability_PlagueRider4:desc",
+   "en": "Let loose a Plague carrier at target enemy unit, dealing 280 / 370 / 460 Magic Damage, applying a Mini-Stun and a 30% Movement Speed Slow for 3 seconds. It bounces 10 times between nearby enemies.\n\nPlague carrier will instantly kill non-Elite Pet creeps, but receive 60 / 80 / 100% Experience and Gold from Ancients.\n\nStaff of the Master causes Plague carrier to bounce infinitely."
+  },
+  {
+   "id": "ability:Ability_PlagueRider4:name",
+   "en": "Plague Carrier"
+  },
+  {
+   "id": "hero:plague-rider:lore",
+   "en": "The pestilential stench of the Plague Rider can be smelled for miles, a foul warning of the diseases following in its wake. Mounted atop his undead steed, carried aloft on a stinking cloud of flies, the Plague Rider sows sickness among friends and enemies alike, all with the end of spreading disease across the lands of Newerth."
+  },
+  {
+   "id": "hero:plague-rider:name",
+   "en": "Plague Rider"
+  },
+  {
+   "id": "ability:Ability_LordSalforis1:desc",
+   "en": "Blast target area for 130 / 210 / 290 / 370 Magic Damage.\n\nOver the next 5 seconds, afflicted targets regain 40% of the damage done as health regen but receive -50% reduced healing."
+  },
+  {
+   "id": "ability:Ability_LordSalforis1:name",
+   "en": "Mors Certissima"
+  },
+  {
+   "id": "ability:Ability_LordSalforis2:desc",
+   "en": "Inflict a tapering 40% Movement Speed Slow around you for 2 seconds and reset your attack cooldown.\n\nMeanwhile, for 5 seconds or until you successfully attack, you gain 50 Movement Speed and your next attack is charged with nether energies, adding 40 / 60 / 80 / 100 Damage, converting it to Superior Magic Damage, and granting it 55 / 70 / 85 / 100% Life Leech.\n\nStaff of the Master: Reduces cooldown to 3 seconds."
+  },
+  {
+   "id": "ability:Ability_LordSalforis2:name",
+   "en": "Life Tap"
+  },
+  {
+   "id": "ability:Ability_LordSalforis3:desc",
+   "en": "Steal 30 / 45 / 60 / 75% of nearby enemy's Health Regeneration giving it to yourself.\n\nNearby enemies passively are dealt up to 15 / 25 / 35 / 45 True Damage per second. This damage is split between all nearby enemies. Minimum of 15 damage per second."
+  },
+  {
+   "id": "ability:Ability_LordSalforis3:name",
+   "en": "Dark Lord's Presence"
+  },
+  {
+   "id": "ability:Ability_LordSalforis4:desc",
+   "en": "Rip the soul of an enemy, inflicting it with The Undying for 12 seconds.\n\nFor the duration, the target takes 20 / 35 / 50 Superior Magic Damage per second and it cannot regenerate nor heal health.\n\nStaff of the Master: Now pauses the duration while you are close and increases the damage by 5 for every hero that died with The Undying on, up to a max of 50 bonus damage."
+  },
+  {
+   "id": "ability:Ability_LordSalforis4:name",
+   "en": "The Undying"
+  },
+  {
+   "id": "hero:lord-salforis:lore",
+   "en": "Lord Salforis, Baron of Blackwal, commands necromantic powers that distinguish him from typical Hellbourne fodder. A potent sorcerer and general alike, his mere presence on the battlefield is enough to induce visions of fear in his foes, rotting them from the inside and draining their souls. Rumor has it that falling to his lance will doom one's soul."
+  },
+  {
+   "id": "hero:lord-salforis:name",
+   "en": "Lord Salforis"
+  },
+  {
+   "id": "ability:Ability_Bombardier1:desc",
+   "en": "Throw a Sticky Bomb at target location, attaching to any unit it lands on. The bomb can then be manually detonated to deal 100 / 180 / 260 / 340 Magic Damage and Stun up to 3 seconds in an area.\n\nThe longer you wait to detonate the bomb, the higher the stun duration increases. Minimum of a 0.2 second Stun."
+  },
+  {
+   "id": "ability:Ability_Bombardier1:name",
+   "en": "Sticky Bomb"
+  },
+  {
+   "id": "ability:Ability_Bombardier2:desc",
+   "en": "Rain down cannonballs over 2 seconds at target location, dealing up to 100 / 160 / 220 / 280 Magic Damage and applying a tapering -40 / 50 / 60 / 70% Movement Speed to enemy units in the area.\n\nCan damage buildings for 0.5x damage."
+  },
+  {
+   "id": "ability:Ability_Bombardier2:name",
+   "en": "Bombardment"
+  },
+  {
+   "id": "ability:Ability_Bombardier3:desc",
+   "en": "Toss excess bombs onto enemies when damaging them, dealing 20 / 30 / 40 / 50 Magic Damage in a 250 radius.\n\nCan only occur 6 times on a single target every 15 seconds."
+  },
+  {
+   "id": "ability:Ability_Bombardier3:name",
+   "en": "Boom Dust"
+  },
+  {
+   "id": "ability:Ability_Bombardier4:desc",
+   "en": "Call in an Air Strike! at target location, dropping 6 bombs that each deal 240 / 300 / 360 Magic Damage to enemy units in an area.\n\nStaff Effect: Causes each bomb to leave burning napalm behind that deals 60 / 90 / 120 Magic Damage per second. Bomb damage type changed to Superior Magic Damage, ability range increased to Global. Each bomb gives vision around itself."
+  },
+  {
+   "id": "ability:Ability_Bombardier4:name",
+   "en": "Air Strike!"
+  },
+  {
+   "id": "hero:bombardier:lore",
+   "en": "Brother of the famed evil scientist that became Dr. Repulsor, the Bombardier uses his wild mind to aid the Legion. Just a few years ago, the two brothers made amazing technical wonders together. But the Hellbourne arose and corrupted Repulsor, leaving the Bombardier with a fierce sense of vengeance. Bombardier, along with faithful assistant Twitch, uses his various inventions and dangerous toys to beat the Hellbourne back into hell so far that they will finally release their evil grip on his brother."
+  },
+  {
+   "id": "hero:bombardier:name",
+   "en": "Bombardier"
+  },
+  {
+   "id": "ability:Ability_Scout1:desc",
+   "en": "Enter Stealth until you run out of mana, attack, cast Marksman shot or deactivate.\n\nStealth grants you Invisiblity with a 0.5 second fade time and 10 / 15 / 20 / 25% Movement Speed, but drains 4 Mana per second.\n\nWhen Stealth Mode ends, you gain 90 / 170 / 250 / 320 Attack Speed for 4 attacks."
+  },
+  {
+   "id": "ability:Ability_Scout1:name",
+   "en": "Vanish"
+  },
+  {
+   "id": "ability:Ability_Scout2:desc",
+   "en": "Place an Electric Eye at target location, granting vision and revealing invisible units but will be Revealed by nearby enemies.\n\nActivate the sub-ability to detonate the nearest Eye, applying a 3 / 4 / 5 / 6 second Silence in the area.\n\nMay be placed while in stealth and up to 2 / 3 / 4 / 5 Eyes may be placed."
+  },
+  {
+   "id": "ability:Ability_Scout2:name",
+   "en": "Electric Eye"
+  },
+  {
+   "id": "ability:Ability_Scout3:desc",
+   "en": "Grants your next attack a 1.4 / 1.6 / 1.8 / 2.0x critical and a 2 second Disarm. Attacks reduce the cooldown by 1 second."
+  },
+  {
+   "id": "ability:Ability_Scout3:name",
+   "en": "Disarm"
+  },
+  {
+   "id": "ability:Ability_Scout4:desc",
+   "en": "After a 1.5 seconds channel, release a devastating ranged attack on an enemy, dealing 250 plus 16 / 24 / 32% of target's maximum Health in Magic Damage and applying -20 / -30 / -40% Movement Speed for 4 seconds and a mini-stun.\n\nStaff of the Master allows the ability to be used without breaking stealth, increases its range to 3500 units, and allows you to quickly leap towards your target for up to 3 seconds after the shot hits."
+  },
+  {
+   "id": "ability:Ability_Scout4:name",
+   "en": "Marksman Shot"
+  },
+  {
+   "id": "hero:scout:lore",
+   "en": "Trained since youth to be swift, silent, and deadly, Scouts spend much of their lives deep in the wild, apart from their brethren. After the alliance with the Beast Horde, they learned yet more ways of the wild, and turned all their craft to defeating the Hellbourne. Though many view them as aloof, none doubt the importance of Scouts in the war against the daemons, as the countless enemy corpses, dead by a single blow, attest."
+  },
+  {
+   "id": "hero:scout:name",
+   "en": "Scout"
+  },
+  {
+   "id": "ability:Ability_PuppetMaster1:desc",
+   "en": "Tie up an enemy unit with your puppet strings, applying a 2.6 / 3.3 / 3.9 / 4.5 second Bind with a 80 / 100 / 120 / 140 Pull Force. If the target moves away from the center they will be pulled back."
+  },
+  {
+   "id": "ability:Ability_PuppetMaster1:name",
+   "en": "Puppeteer's Hold"
+  },
+  {
+   "id": "ability:Ability_PuppetMaster2:desc",
+   "en": "Force an enemy unit to attack any nearby unit for 2 / 2.5 / 3 / 3.5 seconds.\n\nWill prioritize enemy heroes and units first as targets of the attack. Puppet Show remains active even after the initial force-attacked target dies."
+  },
+  {
+   "id": "ability:Ability_PuppetMaster2:name",
+   "en": "Puppet Show"
+  }
+ ],
+ "count": 108,
+ "chars": 17892
+}

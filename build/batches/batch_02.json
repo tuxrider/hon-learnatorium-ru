@@ -1,0 +1,327 @@
+{
+ "batch": 2,
+ "segments": [
+  {
+   "id": "hero:geomancer:lore",
+   "en": "As the murder, atrocity, and sin intensified during Man's Fall from Light, the primordial Geomancers began to stir deep beneath the surface of the Hivelands. They tunneled toward the suffering with scores of daemons crowding behind, anxious to harvest and feed. \"Across the world, great ruptures arose, like sores upon the land. Those left to quiver in the darkness called them gates to Hell. And Hell, from them, emerged.\" Rithe the Geomancer burst through a sacrificial shrine and was the first to taste the flesh of Moon Queen's brood, and he was the last to return to the depths of the underworld when food and souls became scarce and the agony had quelled. For many years he feasted on the blood and pain of those who had been taken during the First Corruption. When Maliken Grimm, King of Newerth, fled into the wilderness and began his descent into madness, Rithe and the Geomancers stirred once again."
+  },
+  {
+   "id": "hero:geomancer:name",
+   "en": "Geomancer"
+  },
+  {
+   "id": "ability:Ability_Pearl1:desc",
+   "en": "Launch a bubble at a unit. If the target is an ally, it removes all Debuffs from it. If the target is an enemy, it removes Buffs, deals 40 Magic Damage and applies an 80% Movement Speed slow for 0.6 seconds.\n\nAfter 1.5 seconds, it explodes and removes all Buffs again, dealing 80 / 120 / 160 / 200 Magic Damage and applying an 80% Movement Speed slow to all enemy units within 400 radius for 0.6 / 0.9 / 1.2 / 1.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Pearl1:name",
+   "en": "Asphyxiate"
+  },
+  {
+   "id": "ability:Ability_Pearl2:desc",
+   "en": "Throw a bubble in target direction, dragging all enemy heroes with it. The bubble explodes at the end dealing 90 / 150 / 210 / 270 Magic Damage in a 275 radius."
+  },
+  {
+   "id": "ability:Ability_Pearl2:name",
+   "en": "Whirlbubble"
+  },
+  {
+   "id": "ability:Ability_Pearl3:desc",
+   "en": "Provides 1.2 / 1.6 / 2.0 / 2.4 Health Regeneration to nearby allied heroes for each nearby allied hero.\n\nActivate to immediately heal all nearby allies for 100 / 150 / 200 / 250 Health, but lose the passive effect for the duration of the cooldown."
+  },
+  {
+   "id": "ability:Ability_Pearl3:name",
+   "en": "Soothing Presence"
+  },
+  {
+   "id": "ability:Ability_Pearl4:desc",
+   "en": "Push nearby enemies away, stunning them over 1 second. Create an area for your allies that reduces all incoming damage from enemies on the other side by 45 / 60 / 75%. The damage reduction also applies if your ally is outside and enemy hero is inside the bubble.\n\nHeals allies for 150 / 250 / 350 Health upon cast. Lasts for 7 / 8.5 / 10 seconds.\n\nStaff of the Master: allows Pearl to reposition the bubble once after the initial cast, applying all of its effects (with a lesser healing amount of 50%)."
+  },
+  {
+   "id": "ability:Ability_Pearl4:name",
+   "en": "Preservation"
+  },
+  {
+   "id": "hero:pearl:lore",
+   "en": "For eons, the Bubble Magi were the greatest defense the Legion had against the Beasts and Demons. Their protective magic circled the Legion cities in domes that kept the enemy assaults at bay. When Maliken betrayed the Legion, his agents simultaneously assassinated every Bubble Mage known to the Legion and burned their monasteries to the ground. All of them... save for one lone apprentice who was mistaken for a mere servant and one pet turtle who had watched his master from afar. Searching among the ruins of her home, she discovered her master's staff still clutched in his charred hands. As she took up his weapon, she finally allowed her tears to flow and her determination became clear. She has spent years honing her craft and now Pearl, the last known Bubble Mage, has taken to the battlefields to bring vengeance down upon Maliken and his demon horde."
+  },
+  {
+   "id": "hero:pearl:name",
+   "en": "Pearl"
+  },
+  {
+   "id": "ability:Ability_Kane1:desc",
+   "en": "Throw your sword out at target location, dealing 110 / 185 / 260 / 335 Physical Damage, applying a 20% Movement Speed Slow for 4 seconds and pulling enemies hit to you."
+  },
+  {
+   "id": "ability:Ability_Kane1:name",
+   "en": "Waylay"
+  },
+  {
+   "id": "ability:Ability_Kane2:desc",
+   "en": "Toggle between auras with a 2 second delay:\n\nOffensive Force: grants Kane and nearby allies a 15 / 20 / 25 / 30% chance to critically strike for 1.5x damage, 6 / 8 / 10 / 12 Attack Damage, 1% missing Mana per second during combat, increased to 1 / 1.5 / 2 / 2.5% of missing mana per second while out of combat (8s).\n\nDefensive Might: grants Kane and nearby allies 1 / 2 / 3 / 4 Armor, 0.5 / 1 / 1.5 / 2 Magic Armor and 0.6 / 0.65 / 0.7 / 0.75% missing health per second during combat, increased to 1 / 1.5 / 2 / 2.5% missing health per second while out of combat (8s).\n\nStaff of the Master effect: awakens Kane's fighting spirit granting at the same time both Offensive Force and Defensive Might."
+  },
+  {
+   "id": "ability:Ability_Kane2:name",
+   "en": "Balance of Power"
+  },
+  {
+   "id": "ability:Ability_Kane3:desc",
+   "en": "Applies a charge of Kane's Anguish for 4 seconds to enemies or towers you attack or that you hit with Waylay.\n\nKane's Anguish causes targets to deal 10% less Attack Damage per charge, and also receive damage equal to 7.5% of their Attack Damage per charge when you attack them. Max of 1 / 2 / 3 / 4 charges.\n\nApplies 1 charge of Kane's Anguish to the target when you use Face Off on them."
+  },
+  {
+   "id": "ability:Ability_Kane3:name",
+   "en": "Steel Resolve"
+  },
+  {
+   "id": "ability:Ability_Kane4:desc",
+   "en": "Target an enemy hero or tower to force both you and the target to attack each other for 3.5 / 4.25 / 5 seconds.\n\nUnits Facing Off are Sighted, Revealed and receive Maximum Movement Speed, you also gain 25 / 50 / 75 Attack Speed.\n\nUsing this skill on a Tower puts the skill on a 20 second cooldown instead. If your target is an enemy hero (excluding illusions) and dies while Face Off is active, Face Off gains a permanent 5 / 7 / 9 charges, each granting 1 Attack Damage.\n\nStaff of the Master effect: during a Face Off, Kane gains 50% Damage Reduction against damage sources other than his target."
+  },
+  {
+   "id": "ability:Ability_Kane4:name",
+   "en": "Face Off"
+  },
+  {
+   "id": "hero:kane:lore",
+   "en": "Kane the Usurper is an orphaned, mixed-breed warrior raised by Maliken to despise all forms of royalty and authority. His utopia is a Newerth bereft of crowns, with only the strongest and most savage allowed to hold dominion over others. He is incredibly cocky, but he can back it up, so maybe he's just confident..."
+  },
+  {
+   "id": "hero:kane:name",
+   "en": "Kane"
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster1:desc",
+   "en": "Lunge at an enemy and hit it with an enhanced attack, dealing 50% of your Attack Damage + 30 / 50 / 70 / 90 Physical Damage and then spinning around it for up to 1.5 seconds.\n\nAt the end of the spin, or upon using the ability again, you will deal another enhanced attack, push the target 300 units away from you and apply a 15 / 20 / 25 / 30% Movement Speed Slow for 2 seconds.\n\nConsumes 6 Drunk Charges to add 30% Movement Speed Slow."
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster1:name",
+   "en": "Lunge"
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster2:desc",
+   "en": "Jump to target location, dealing 45 / 70 / 95 / 120 Physical Damage (1.75x to non-hero units) upon landing and disjointing projectiles.\n\nAdds 35 / 50 / 65 / 80 Attack Damage and 15 / 20 / 25 / 30 Movement Speed for 4 seconds.\n\nConsumes 4 Drunk Charges to add 50 Movement Speed.\n\nUsing Lunge resets the cooldown of Stagger."
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster2:name",
+   "en": "Stagger"
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster3:desc",
+   "en": "Drink for up to 2 seconds to prepare yourself for battle, immediately gaining 3 / 6 / 9 / 12 Drunk Charges. In addition, gain 8 / 12 / 16 / 20 Drunk Charges and reduce the cooldown of Lunge and Stagger by 2 seconds per second of channeling. Max of 18 / 27 / 36 / 45 Drunk Charges.\n\nDrunk Charges grant 1% Evasion, 1% Debuff Duration Reduction, and a 1% chance to Critically Strike for 1.3 / 1.4 / 1.5 / 1.6x Damage. They naturally expire every 2 seconds, healing you for 7 Health.\n\nGain 10 Drunk Charges upon obtaining a Kill/Assist on an enemy hero."
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster3:name",
+   "en": "Drink"
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster4:desc",
+   "en": "Causes 3 strike points to appear on nearby enemy heroes.\n\nWhen all 3 strike points have been attacked, perform a punch that deals 250 / 375 / 500 Physical Damage and knocks them into the air, stunning them for 1 / 1.5 / 2 seconds.\n\n12 second cooldown for the affected target upon activating all strike points.\n\nStaff of the Master refreshes cooldowns of basic abilities upon activating all strike points."
+  },
+  {
+   "id": "ability:Ability_DrunkenMaster4:name",
+   "en": "3 Point Strike"
+  },
+  {
+   "id": "hero:drunken-master:lore",
+   "en": "For the Drunken Master, there exists only a single cardinal rule: that booze shall flow, freely and indefinitely. At first apathetic to the Hellbourne threat, the Drunken Master leapt to action when a wise sage explained to him that should the Hellbourne overrrun Newerth, there would be no more booze. Armed with expert combat techniques and fueled by questionable substances, the Drunken Master embodies that which is unpredictable and unyielding."
+  },
+  {
+   "id": "hero:drunken-master:name",
+   "en": "Drunken Master"
+  },
+  {
+   "id": "ability:Ability_KingKlout1:desc",
+   "en": "Get up to 7 minions that follow you around, gaining 1 every 6 seconds.\n\nToss a goblin at target enemy, doing one of three things:\n- BLUE: Deals 70 / 90 / 110 / 130 Magic Damage, chaining to nearby enemies.\n- RED: Deals 80 / 100 / 120 / 140 Magic Damage, plus a stacking 15 / 20 / 25 / 30 Magic Damage (max 5 stacks) and a 10 / 15 / 20 / 25% Tapering Movespeed Slow over 3 seconds in the AOE.\n- GREEN: Same as RED, but bounces to 2 additional nearby enemies.\n\nStaff of the Master Effect: Reduce spawn rate to 3 seconds. Now only spawns Red and Green Goblins, with a 50% spawn chance for each."
+  },
+  {
+   "id": "ability:Ability_KingKlout1:name",
+   "en": "Goblin Toss"
+  },
+  {
+   "id": "ability:Ability_KingKlout2:desc",
+   "en": "On use and every 2 seconds for the next 6 seconds, deal 15 / 30 / 45 / 60 Magic Damage and apply a 0.3 / 0.6 / 0.9 / 1.2 second Silence and Disarm to all enemies around you.\n\nEvery 4 times this ability affects enemy heroes, one of your Minions gets upgraded."
+  },
+  {
+   "id": "ability:Ability_KingKlout2:name",
+   "en": "Bluster"
+  },
+  {
+   "id": "ability:Ability_KingKlout3:desc",
+   "en": "Dealing non-DOT damage applies stacks of Conscription for 4 seconds, each stack lowering Magic Armor by 0.4 / 0.6 / 0.8 / 1.\n\nWhen an enemy hero accumulates 5 stacks, they get Transformed, take 20 / 40 / 60 / 80 Magic Damage and are Slowed for 1 / 1.5 / 2 / 2.5 seconds. If this ability is not on cooldown, one of your Minions is upgraded.\n\nThe cooldown only applies for the Minion upgrading mechanic."
+  },
+  {
+   "id": "ability:Ability_KingKlout3:name",
+   "en": "Conscription"
+  },
+  {
+   "id": "ability:Ability_KingKlout4:desc",
+   "en": "Unleash a wave of fear that sweeps across the map. Any enemy hit takes up to 200 / 300 / 400 Magic Damage and player-controlled units are Feared for up to 1.5 / 2 / 2.5 seconds.\n\nActivate the ability again to teleport to its location, sending another Parade of Power back to where you teleported from.\n\nUpgrades a Minion for each enemy hero hit on the first wave.\n\nStaff of the Master Effect: cooldown reduced to 100 / 80 / 60 seconds."
+  },
+  {
+   "id": "ability:Ability_KingKlout4:name",
+   "en": "Parade of Power"
+  },
+  {
+   "id": "hero:king-klout:lore",
+   "en": "The Benevolent and Merciful King Klout began his epic journey as the leader of a troublesome rabble of goblin pickpockets, but he always knew he was destined for something greater. When he obtained the Allowin Crown and Scepter through sheer cunning, courage, and at great risk to life and limb (not necessarily his), he finally ascended to his rightful status as the greatest and most glorious leader throughout all of Newerth, past, present, and future. Huzzah!"
+  },
+  {
+   "id": "hero:king-klout:name",
+   "en": "King Klout"
+  },
+  {
+   "id": "ability:Ability_Solstice1:desc",
+   "en": "Day Time\nCharge an enemy with bonus 350 Movement Speed, 2 / 4 / 6 / 8 Armor and 1 / 2 / 3 / 4 Magic Armor. Upon reaching the target, deal 90 / 150 / 210 / 270 Magic Damage and stun for 1.5 seconds.\nNight time\nCharge an enemy with bonus 350 Movement Speed, invisibility and 150 / 200 / 250 / 300 Attack Speed. Upon reaching the target, deal 50 / 100 / 150 / 200 Magic Damage and apply a 35% Movement Speed Slow for 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Solstice1:name",
+   "en": "Blinding Dash"
+  },
+  {
+   "id": "ability:Ability_Solstice2:desc",
+   "en": "Day Time\nCall down solar rays that grant you 700 Clearvision and burn nearby enemies for 8 seconds, dealing 15 / 30 / 45 / 60 Magic Damage per second.\nNight Time\nCall down lunar light to reveal an area and grant you 15 / 30 / 45 / 60 Attack Damage and Movement Speed for 8 seconds."
+  },
+  {
+   "id": "ability:Ability_Solstice2:name",
+   "en": "Shining Rays"
+  },
+  {
+   "id": "ability:Ability_Solstice3:desc",
+   "en": "Activate to switch between Day and Night.\n\nDay Time\nPassively adds to your 3rd attack 65 / 85 / 110 / 135 Physical Damage Cleave and 10 / 15 / 20 / 25% Lifesteal. Bonus damage deals 120% more to creeps.\nNight Time\nPassively adds to your 3rd attack 90 / 125 / 160 / 195 Physical Damage and 10 / 15 / 20 / 25% Lifesteal.\n\nStaff of the Master removes cooldown, increases Day Time Damage Bonus by 20 and Lifesteal by 15% and increases Night Time Damage Bonus by 5% of target's Max Health."
+  },
+  {
+   "id": "ability:Ability_Solstice3:name",
+   "en": "Graceful Strikes"
+  },
+  {
+   "id": "ability:Ability_Solstice4:desc",
+   "en": "Channel for up to 3 seconds to deal up to 400 / 600 / 800 Magic Damage in a cone up to 1300 units away.\nDay Time\nApplies a 50% tapering slow for 6 seconds.\nNight Time\nApplies a 1.5 second Fear."
+  },
+  {
+   "id": "ability:Ability_Solstice4:name",
+   "en": "Pure Light"
+  },
+  {
+   "id": "hero:solstice:lore",
+   "en": "Among the tribes of the moon, there lives an elite caste of warriors. Like Krixi, the Moon Queen, these women draw their power from the rays of Lunari. As children of the Moon Goddess, the rays of Sol burn their flesh, forcing them to construct a vessel to channel Lunari's might during the day. The magicks used were so potent that only a chosen warrior, born in perfect balance between light and darkness, could harness its vast power by being forever bonded to her armor. In the night, the chosen can retake her true form and strike from the shadows, free from her confining shell. Be it through strength by day or stealth by night, Solstice, the Lady of Lunari, stands ready to show her enemies what power truly is."
+  },
+  {
+   "id": "hero:solstice:name",
+   "en": "Solstice"
+  },
+  {
+   "id": "ability:Ability_Berzerker1:desc",
+   "en": "Throw a chain at target enemy, dealing 40 / 80 / 120 / 160 Physical Damage and applying a Tapering 40% Movement Speed Slow and Restrain for 5 seconds.\n\nActivate again to deal another 40 / 80 / 120 / 160 Physical Damage and immobilize the target for 1 / 1.5 / 2 / 2.5 Seconds.\n\nChain breaks at 850 distance or automatically activates for a second time after 5 seconds.\n\nStaff of the Master increases chain duration to 10 seconds, changes the slow to a static 50%, and causes the second activation to execute the target if it is below 20% of max health."
+  },
+  {
+   "id": "ability:Ability_Berzerker1:name",
+   "en": "Chain Spike"
+  },
+  {
+   "id": "ability:Ability_Berzerker2:desc",
+   "en": "Apply Marked for Death to target enemy hero for 10 seconds, granting you vision of the target for the duration.\n\nWhen facing or moving towards the target you gain bonus 15 / 20 / 25 / 30% Movement Speed and 30 / 40 / 50 / 60 Attack Speed as well as Unitwalking with a 1.5 second linger time.\n\nResets the cooldown of this ability and Chain Spike if the target dies while Mark for Death is active on them."
+  },
+  {
+   "id": "ability:Ability_Berzerker2:name",
+   "en": "Mark for Death"
+  },
+  {
+   "id": "ability:Ability_Berzerker3:desc",
+   "en": "Activate to steal one strength and heal 10 health every 0.5 Seconds for 1.6 / 2.6 / 3.6 / 4.6 Seconds from all enemy heroes in a 600 unit radius.\n\nBuff lasts 6 seconds after sapping is finished.\n\nInstantly deals 100 / 150 / 200 / 250 Magic Damage to creeps within range upon activation."
+  },
+  {
+   "id": "ability:Ability_Berzerker3:name",
+   "en": "Strength Sap"
+  },
+  {
+   "id": "ability:Ability_Berzerker4:desc",
+   "en": "Activate to gain unstackable 40 / 55 / 70% Stun and Debuff Reduction, 100% Slow Resistance, and bonus damage equal to 5 / 7 / 9% of your Max Health for 12 seconds.\n\nCan be used while Silenced or Stunned to break the Crowd Control effect.\n\nYou take 15% more damage while under this effect. Killing enemy heroes while Carnage is active will extend Carnage's duration by 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Berzerker4:name",
+   "en": "Carnage"
+  },
+  {
+   "id": "hero:berzerker:lore",
+   "en": "When news of the war in Newerth reached the Berzerker, he hastily left his frozen homeland in the North. Though he holds no allegiance to the Legion, the chance to face hell's demons is one the Berzerker could not pass up. An incredible warrior with an indomitable will, the Berzerker's reckless disregard for his own life gives him strength and power seemingly beyond measure, albeit at a risk. Once he has steeled himself, only death will stop him from killing his foes."
+  },
+  {
+   "id": "hero:berzerker:name",
+   "en": "Berzerker"
+  },
+  {
+   "id": "ability:Ability_Ravenor1:desc",
+   "en": "Unleash a Ball Lightning in target direction. The first enemy hero hit by the ball is dealt 50 / 80 / 110 / 140 Magic Damage and Stunned for 0.5 seconds.\n\nYou may activate this ability again and teleport to the target stunning nearby enemies for 1.5 seconds dealing 50 / 80 / 110 / 140 Magic Damage.\n\nDebuff lasts for 4 seconds or until the enemy moves more than 3,000 units away."
+  },
+  {
+   "id": "ability:Ability_Ravenor1:name",
+   "en": "Ball Lightning"
+  },
+  {
+   "id": "ability:Ability_Ravenor2:desc",
+   "en": "Charge your next 2 attacks with lightning for up to 6 seconds, granting you 60 / 90 / 120 / 150 Attack Speed and adding a bonus 50 / 75 / 100 / 125 Magic Damage bouncing between the closest 3 / 4 / 5 / 6 targets.\n\nCasting this ability resets your attack cooldown."
+  },
+  {
+   "id": "ability:Ability_Ravenor2:name",
+   "en": "Storm Blades"
+  },
+  {
+   "id": "ability:Ability_Ravenor3:desc",
+   "en": "Shocks the target every 2 autoattacks, dealing 20 Magic Damage.\n\nShocks bounce to 0 / 1 / 2 / 3 additional nearby targets.\n\nPrioritizes heroes and deals 300% damage against non-hero units.\n\nShocks heal you for 30% of Magic Damage dealt.\n\nStaff of the Master allows you to activate this ability to create an electric field for 7.5 seconds which slows enemies' Movement Speed by 80% for 1 second every 2.5 seconds. Also grants you 8 charges of Power Overwhelming for each enemy hero hit."
+  },
+  {
+   "id": "ability:Ability_Ravenor3:name",
+   "en": "Static Shock"
+  },
+  {
+   "id": "ability:Ability_Ravenor4:desc",
+   "en": "Converts your Attack Damage to Superior Magic and grants 8 charges when dealing ability damage or autoattack damage to an enemy hero.\n\nGrants a bonus 0.33 / 0.66 / 1 Movement Speed per charge.\nGrants an additional 0.5 / 1 / 1.5 Superior Magic Damage to your autoattacks.\n\nMaximum of 160 charges, does not work on bosses."
+  },
+  {
+   "id": "ability:Ability_Ravenor4:name",
+   "en": "Power Overwhelming"
+  },
+  {
+   "id": "hero:ravenor:lore",
+   "en": "The souls of the damned suffer eternal torments in the hells ruled over by the Daemon Lords. The administration of such torments are left in the hands of the cruelest and most sadistic of all the condemned. These irredeemable souls take such delight in the torture of others that they are imbued with the purest essences of anger, cruelty, and hate. These beings earn a title that strikes fear into both the living, and the dead; they are the reapers of souls, the crushers of dreams, the bastions of terror, and the delivers of the damned. They are Ravenors, and their Lord is known by that title alone."
+  },
+  {
+   "id": "hero:ravenor:name",
+   "en": "Ravenor"
+  },
+  {
+   "id": "ability:Ability_Electrician1:desc",
+   "en": "Create a link with an enemy to Static Grip them for up to 2 / 2.4 / 2.8 / 3.2 seconds, dealing 40 / 50 / 60 / 70 Magic Damage per second and stunning and rooting them.\n\nThe link is broken if the target is dispelled or if the distance between Electrician and the target exceeds 750 units."
+  },
+  {
+   "id": "ability:Ability_Electrician1:name",
+   "en": "Static Grip"
+  },
+  {
+   "id": "ability:Ability_Electrician2:desc",
+   "en": "Create a shield for 12 seconds using up to 20% of Max Mana (minimum of 10 Mana required) that absorbs 50% of incoming damage up to 0.75 / 0.9 / 1.05 / 1.2x the Mana used on cast that deals 15 / 30 / 45 / 60 Magic Damage per second to nearby enemy units. Can be activated while channeling.\n\nStaff of the Master changes Electric Shield to a Toggle. If Electrician's Mana reaches 0, the damage aura effect from Electric Shield stays active."
+  },
+  {
+   "id": "ability:Ability_Electrician2:name",
+   "en": "Electric Shield"
+  },
+  {
+   "id": "ability:Ability_Electrician3:desc",
+   "en": "Discharge energy around you, dealing 85 / 150 / 215 / 280 Magic Damage to nearby enemies and removing 8 / 10 / 12 / 14% of their Max Mana, while gaining 15 / 20 / 25 / 30 Mana per enemy hit (x3 for heroes) and 25 Movement Speed for 7 seconds if you hit something, plus 5 Movement Speed per target hit ( max 40 bonus Movement Speed )."
+  },
+  {
+   "id": "ability:Ability_Electrician3:name",
+   "en": "Energy Absorption"
+  },
+  {
+   "id": "ability:Ability_Electrician4:desc",
+   "en": "Send a powerful shock towards a unit, removing buffs and applying a tapering 40 / 60 / 80% Movement Speed slow if it's an Enemy, removing debuffs and increasing their Movement Speed by 30 / 40 / 50% if it's an Ally.\n\nInstantly kills enemy illusions and deals 700 / 850 / 1000 True Damage to summoned enemy units. Shock chains to 0 / 1 / 2 additional nearby targets.\n\nStaff of the Master: The effect radius is increased to 700. Now also spawns an ally area instance of Cleansing Shock when targeting an enemy (and an enemy instance of Cleansing Shock when targeting an ally)."
+  },
+  {
+   "id": "ability:Ability_Electrician4:name",
+   "en": "Cleansing Shock"
+  }
+ ],
+ "count": 80,
+ "chars": 17894
+}

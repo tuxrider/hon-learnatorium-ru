@@ -1,0 +1,479 @@
+{
+ "batch": 8,
+ "segments": [
+  {
+   "id": "ability:Ability_Accursed3:desc",
+   "en": "Your attacks and abilities apply Sear to enemies that slows their Movement Speed by -5 / -10 / -15 / -20% for 2 seconds. Allies who attack a target afflicted with Sear gain 10 / 20 / 30 / 40 Attack Speed and 10% Movement Speed.\n\nActivate to create a Searing Flame on the ground for 4 seconds, dealing 10 / 20 / 30 / 40 Magic Damage per second to enemies and Healing yourself for 8 / 12 / 16 / 20 + 0.4 / 0.6 / 0.8 / 1% of your Max Health per second."
+  },
+  {
+   "id": "ability:Ability_Accursed3:name",
+   "en": "Sear"
+  },
+  {
+   "id": "ability:Ability_Accursed4:desc",
+   "en": "Surround yourself with a powerful fire tornado, removing Debuffs and converting 100% of damage taken to Health gained for 3 / 4 / 5 seconds.\n\nStaff of the Master increases the duration to 5 / 6 / 7 seconds and allows Flame Consumption to be cast while Silenced or Stunned."
+  },
+  {
+   "id": "ability:Ability_Accursed4:name",
+   "en": "Flame Consumption"
+  },
+  {
+   "id": "hero:accursed:lore",
+   "en": "Many have speculated as to what great, damned warrior now lives in torment within the burning armor that marches alongside the Hellbourne army. The Accursed, as he is known, screams in agony as he brings fiery devastation to his foes, but his actions seem driven more by a desire to find oblivion than by malice."
+  },
+  {
+   "id": "hero:accursed:name",
+   "en": "Accursed"
+  },
+  {
+   "id": "ability:Ability_Tempest1:desc",
+   "en": "Blast an enemy unit with glacial ice 3 times, dealing 30 / 50 / 70 / 90 Magic Damage and stunning for 0.25 / 0.5 / 0.75 / 1 seconds with each instance. Instances occur in 2 second intervals.\n\nStaff of the Master effect: Damage Type is changed to True."
+  },
+  {
+   "id": "ability:Ability_Tempest1:name",
+   "en": "Glacial Blasts"
+  },
+  {
+   "id": "ability:Ability_Tempest2:desc",
+   "en": "Sacrifice a creep to spawn 3 Elementals that last for 35 seconds. After an Elemental attacks 6 times, it will split into two elementals. Elementals have a ranged attack of 20 / 26 / 32 / 38 Physical Damage and 240 / 270 / 300 / 330 Health.\n\nLevel 1 of this ability cannot target allied units.\n\nStaff of the Master effect: Damage Type is changed to True."
+  },
+  {
+   "id": "ability:Ability_Tempest2:name",
+   "en": "Elemental"
+  },
+  {
+   "id": "ability:Ability_Tempest3:desc",
+   "en": "Travel to target location and spawn a Meteor on landing.\n\nThe Meteor's flames last 8 seconds and deals 2 / 3 / 4 / 5% of the enemy's Max Health as True Damage per second.\n\nGoes on a 3 second cooldown when taking damage from enemy players."
+  },
+  {
+   "id": "ability:Ability_Tempest3:name",
+   "en": "Meteor"
+  },
+  {
+   "id": "ability:Ability_Tempest4:desc",
+   "en": "Channel an Elemental Void in target location for up to 4 seconds. Enemies who are in the Void are Stunned, pulled towards the center, and take up to 200 / 400 / 600 Magic Damage.\n\nStaff Effect: Damage Type is changed to True, and decreases cooldown to 120 seconds."
+  },
+  {
+   "id": "ability:Ability_Tempest4:name",
+   "en": "Elemental Void"
+  },
+  {
+   "id": "hero:tempest:lore",
+   "en": "Spirits born of the elements, Tempests howl across the land raining fire and ice alike, indeed even calling great meteors from the heavens. Summoned of old by the Beast Horde, these ethereal beings now are summoners themselves, bringing elementals and even shadows of themselves onto the battlefield. Even their allies view these strange beings with awe bordering on fear."
+  },
+  {
+   "id": "hero:tempest:name",
+   "en": "Tempest"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor1:desc",
+   "en": "Create a Contraption at your location that has a 1 second activation delay and lasts for 16 seconds. When an enemy gets into a 235 radius of the Contraption, it will explode dealing 105 / 160 / 215 / 270 Magic Damage in a 260 radius. Gives 400 Clearvision around it."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor1:name",
+   "en": "Magnetic Contraption"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor2:desc",
+   "en": "Magnetize an enemy unit, pulling them towards you and stunning them for 1.2 / 1.5 / 1.8 / 2.1 seconds."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor2:name",
+   "en": "Opposite Charges"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor3:desc",
+   "en": "Charges you with energy after casting a spell, adding 40 / 60 / 80 / 100 Magic Damage to your next attack in a 300 radius and apply -80% Movement Speed and -50 Attack Speed for 0.6 seconds.\n\nStaff of the Master increases damage dealt by 3% of your max Mana."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor3:name",
+   "en": "Electric Frenzy"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor4:desc",
+   "en": "Mana cost: 11% of Max Mana.\n\nGrants 2 / 3 / 4 + 0 / 40 / 80% Mana Regeneration per second.\n\nTravel to target location at 1500 / 2000 / 2500 Movement Speed, draining 10 + 0.9% of his Max Mana per 100 units travelled. You become Perplexed for 0.8 seconds upon stopping.\n\nDeals 10 / 15 / 20 Magic Damage for every 100 units traveled.\n\nStaff of the Master causes this ability to no longer Perplex Doctor Repulsor."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor4:name",
+   "en": "Ludicrous Speed"
+  },
+  {
+   "id": "hero:doctor-repulsor:lore",
+   "en": "The storied professor of archaeology had never been content. The earth was full of artifacts; artifacts that held secrets to the prior lives of men. Science, psychology, sociology... the forgotten vices of man and the primal tenets of the Hellbourne, poured into the professor as he absorbed the forbidden knowledge and was consumed. Devoid of free will, he is now a slave to the power he once coveted."
+  },
+  {
+   "id": "hero:doctor-repulsor:name",
+   "en": "Doctor Repulsor"
+  },
+  {
+   "id": "ability:Ability_Pharaoh1:desc",
+   "en": "Conjure plumes of fire that hit a random target around you every 0.75 seconds for 10 seconds.\n\nEach impact deals 25 / 50 / 75 / 100 Magic Damage and stuns for 0.1 second Stun."
+  },
+  {
+   "id": "ability:Ability_Pharaoh1:name",
+   "en": "Hellfire"
+  },
+  {
+   "id": "ability:Ability_Pharaoh2:desc",
+   "en": "Spawn 10 mummies in a ring around you for 3 / 4 / 5 / 6 seconds.\n\nEnemies that touch a mummy get pushed back by 250 units and take 80 / 120 / 160 / 200 Magic Damage, lose 40 / 60 / 80 / 100 Mana and get Mini-Stunned. Mummies die in 3 hits from other heroes and 1 hit from you.\n\nMummies can be killed early by activating again."
+  },
+  {
+   "id": "ability:Ability_Pharaoh2:name",
+   "en": "Wall of Mummies"
+  },
+  {
+   "id": "ability:Ability_Pharaoh3:desc",
+   "en": "Unleash a tormented soul towards a target location globally, granting vision during its flight. Deals 80 / 120 / 160 / 200 Magic Damage and applies a tapering 60% Movement Speed Slow for 1.5 seconds on impact."
+  },
+  {
+   "id": "ability:Ability_Pharaoh3:name",
+   "en": "Tormented Soul"
+  },
+  {
+   "id": "ability:Ability_Pharaoh4:desc",
+   "en": "Shoot a projectile in target direction. If it hits a non-neutral enemy, launch yourself at them, stunning them for 0.5 seconds.\n\nWhile traveling, deal 150 / 225 / 300 Magic Damage to enemies and stun them for 1 / 1.5 / 2 seconds.\n\nStaff of the Master reduces the Cooldown to 25 seconds and grants a subability that only hits allied heroes. It has a separate cooldown."
+  },
+  {
+   "id": "ability:Ability_Pharaoh4:name",
+   "en": "Wrath of the Pharaoh"
+  },
+  {
+   "id": "hero:pharaoh:lore",
+   "en": "The Hellbourne unearthed this creature from the shifting sands of the Great Waste. He could originally speak but a single word, which has become his name -- Pharaoh. It seems he must once have been a mighty king, wrapped as he is in golden finery, but now he is simply a monster, summoning forth his dead servants from the grave and conjuring fire and fear across the land."
+  },
+  {
+   "id": "hero:pharaoh:name",
+   "en": "Pharaoh"
+  },
+  {
+   "id": "ability:Ability_SandWraith1:desc",
+   "en": "Call upon the endless Desert's curse at an enemy or a location, shooting a line of Sand that deals 70 / 120 / 170 / 220 Magic Damage to anyone hit.\n\nEnemies that are hit or walk through the Sand receive a 12 / 16 / 20 / 24% Movement Speed Slow.\n\nWhile on Sand or for 3 seconds after leaving Sand, you may walk across any terrain. Causes nearby owned illusions to gain Haste & attack the enemy targeted by this ability."
+  },
+  {
+   "id": "ability:Ability_SandWraith1:name",
+   "en": "Desert's Curse"
+  },
+  {
+   "id": "ability:Ability_SandWraith2:desc",
+   "en": "Dissolve into sand for 0.2 seconds, disjointing projectiles and becoming invulnerable. Upon returning, spawn 2 Sand Stalkers next to you for 20 seconds that deal 25 / 30 / 35 / 40% of your damage and take an increased 400 / 350 / 300 / 250% damage."
+  },
+  {
+   "id": "ability:Ability_SandWraith2:name",
+   "en": "Sand Stalkers"
+  },
+  {
+   "id": "ability:Ability_SandWraith3:desc",
+   "en": "Grants 15 / 30 / 45 / 60 Attack Speed to you and all illusions under your control."
+  },
+  {
+   "id": "ability:Ability_SandWraith3:name",
+   "en": "Enkindle"
+  },
+  {
+   "id": "ability:Ability_SandWraith4:desc",
+   "en": "Trick the minds of all enemy heroes on the map, spawning an illusion of yourself next to them. Illusions last for 4 / 5 / 6 seconds.\n\nYou may activate again by targeting an enemy hero to teleport to the nearest illusion and taking its place.\n\nStaff of the Master: Upon teleporting, fears enemies in a large area for 2 seconds, then applies a 15% Movement Speed Slow to them for 4 seconds. Also Sights and Reveals enemies while the illusion is alive."
+  },
+  {
+   "id": "ability:Ability_SandWraith4:name",
+   "en": "Mirage"
+  },
+  {
+   "id": "hero:sand-wraith:lore",
+   "en": "Legends long said that when the sirocco howls off the Great Waste, it is screaming of a Sand Wraith. In the past years, the legend has been borne out, as this ancient evil has glided through Newerth, leaving curses, confusion, and despair in his dusty wake."
+  },
+  {
+   "id": "hero:sand-wraith:name",
+   "en": "Sand Wraith"
+  },
+  {
+   "id": "ability:Ability_Prisoner1:desc",
+   "en": "Throw your Ball and Chain at target area.\n\nOn impact, it travels back to you and drags all enemies it hits along the way.\n\nDeals 100 / 180 / 260 / 340 Physical Damage and a 1 second tapering slow to all enemies hit."
+  },
+  {
+   "id": "ability:Ability_Prisoner1:name",
+   "en": "The ol' Ball and Chain"
+  },
+  {
+   "id": "ability:Ability_Prisoner2:desc",
+   "en": "Shackle an enemy hero with your favorite Ball n' Chain, applying a 3 / 4 / 5 / 6 second 20 / 25 / 30 / 35% Movement Speed Slow and Restrain. Deals 90 / 160 / 250 / 360 Physical Damage over the duration.\n\nTarget cannot use movement abilities while Restrained.\n\nActivate the hotkey for One Man Riot to cast Shackled on the closest enemy hero."
+  },
+  {
+   "id": "ability:Ability_Prisoner2:name",
+   "en": "Shackled"
+  },
+  {
+   "id": "ability:Ability_Prisoner3:desc",
+   "en": "Grants +0 / 15 / 20 / 25 / 30% Base Damage, and an additional 0 / 15 / 20 / 25 / 30% for every visible enemy hero within radius."
+  },
+  {
+   "id": "ability:Ability_Prisoner3:name",
+   "en": "One Man Riot"
+  },
+  {
+   "id": "ability:Ability_Prisoner4:desc",
+   "en": "Instantly tether all nearby enemy heroes, dealing 100 / 150 / 200 Physical Damage. After a 2.5 second delay, enemies still tethered are pulled 400 units towards you, dealt 200 / 300 / 400 Physical Damage, and receive a 1.5 / 2 / 2.5 second Stun.\n\nEnemies that move more than 600 units away immediately break the tether.\n\nStaff of the Master: Makes the ability SuperiorPhysical, ranged, and applies Shackled to the target. Reduces effect delay by 50% if cast on self. Increases radius by 100."
+  },
+  {
+   "id": "ability:Ability_Prisoner4:name",
+   "en": "Prison Break"
+  },
+  {
+   "id": "hero:prisoner-945:lore",
+   "en": "Prisoner 945 led the ground forces of the Titan Rebellion and was imprisoned by Jeraziah in the dungeons of The Capital. He is released in this desperate hour to battle the Hellbourne, but only his actions on the battlefield will finally free him from his chains."
+  },
+  {
+   "id": "hero:prisoner-945:name",
+   "en": "Prisoner 945"
+  },
+  {
+   "id": "ability:Ability_Andromeda1:desc",
+   "en": "Hurl a comet from your dimension at an enemy, dealing 100 / 175 / 250 / 325 Magic Damage and stunning for 1.5 / 1.6 / 1.7 / 1.8 seconds."
+  },
+  {
+   "id": "ability:Ability_Andromeda1:name",
+   "en": "Comet"
+  },
+  {
+   "id": "ability:Ability_Andromeda2:desc",
+   "en": "Shake the magnetic field of Newerth causing an Aurora to erupt in a line, dealing 45 / 70 / 95 / 120 Magic Damage and applying a -3 / -4 / -5 / -6 Armor for 8 seconds to enemies hit.\n\nGrants vision along the line for 5 seconds."
+  },
+  {
+   "id": "ability:Ability_Andromeda2:name",
+   "en": "Aurora"
+  },
+  {
+   "id": "ability:Ability_Andromeda3:desc",
+   "en": "Provides a 10 / 14 / 18 / 22% Base damage aura to nearby allied units.\n\nToggle to affect only nearby allied heroes.\n\nStaff of the Master: Grants +1000 Attack Range for 4 seconds when an ability you use hits an enemy hero."
+  },
+  {
+   "id": "ability:Ability_Andromeda3:name",
+   "en": "Dimensional Link"
+  },
+  {
+   "id": "ability:Ability_Andromeda4:desc",
+   "en": "Pause time and space to instantly switch places with another hero and spawn an illusion of yourself at your original position, applying a 10 / 20 / 30% Movement Speed Slow for 3 seconds to the target and Mini-Stunning if it is an enemy. The illusion lasts 20 seconds, deals 25% Damage and takes 200% Damage.\n\nIncreases your Movement Speed by 10 / 20 / 30% and matches Comet's Cast Range to Void Rip's Cast Range for 3 seconds.\n\nStaff of the Master reduces cooldown time to 20 seconds. Also grants you Magic Immunity for 2 seconds."
+  },
+  {
+   "id": "ability:Ability_Andromeda4:name",
+   "en": "Void Rip"
+  },
+  {
+   "id": "hero:andromeda:lore",
+   "en": "The star-born celestial known as Andromeda is a stranger to Newerth. With no memory of her home or her people, she is driven merely by an innate sense that the Hellbourne are vile and the mortal inhabitants of Newerth innocent. Her powerful dimensional magic allows her to bring destruction to the daemons or strength to her new-found allies."
+  },
+  {
+   "id": "hero:andromeda:name",
+   "en": "Andromeda"
+  },
+  {
+   "id": "ability:Ability_WarBeast1:desc",
+   "en": "Summon forth 2 Hellhounds from the underworld that have 400 / 425 / 450 / 475 Health, deal 30 / 38 / 46 / 54 Damage, 3 Armor, 2 Magic Armor, deals 10 bonus Attack Damage to neutrals, and have a 30% chance to critical strike for 1.5 / 1.6 / 1.7 / 1.8x damage.\n\nLevel 4 Hellhounds are invisible while not attacking.\n\nStaff of the Master increases Hellhounds' Max Health to 800 / 850 / 900 / 950, and causes their attacks to increase Base Attack Damage of allies within 600 range by 4% for 6 seconds, stacking up to 20 times."
+  },
+  {
+   "id": "ability:Ability_WarBeast1:name",
+   "en": "Summon Hellhounds"
+  },
+  {
+   "id": "ability:Ability_WarBeast2:desc",
+   "en": "Let out a mighty Battle Cry, granting all allied heroes 15 / 20 / 25 / 30 Attack Damage and 5 / 10 / 15 / 20 Attack Speed, while granting all allied player-controlled units receive 6 / 8 / 10 / 12 Attack Damage and 5 / 10 / 15 / 20 Attack Speed for 20 seconds."
+  },
+  {
+   "id": "ability:Ability_WarBeast2:name",
+   "en": "Battle Cry"
+  },
+  {
+   "id": "ability:Ability_WarBeast3:desc",
+   "en": "Grants you and units under your control 10 / 15 / 20 / 25% Base Damage Bonus and 2 / 4 / 6 / 8 Health Regeneration."
+  },
+  {
+   "id": "ability:Ability_WarBeast3:name",
+   "en": "Primal Rage"
+  },
+  {
+   "id": "ability:Ability_WarBeast4:desc",
+   "en": "Transform into a Hellhound Lieutenant for 20 seconds, granting you reduced base attack time from 1.7 to 1.4, a 30% 1.6 / 1.8 / 2x critical strike, 100 / 200 / 300 bonus Health, 600 / 800 / 1000 night vision, unitwalking, and a maximum Movement Speed of 550 / 575 / 600 to you and all units you control."
+  },
+  {
+   "id": "ability:Ability_WarBeast4:name",
+   "en": "Metamorphosis"
+  },
+  {
+   "id": "hero:war-beast:lore",
+   "en": "Once a hound keeper in the underworld, War Beast heeded the call to arms in order to feed the victims of Newerth to his pets. War Beast's allegiance was never questioned. His hunger for carnage remains unending, feeding the animal within."
+  },
+  {
+   "id": "hero:war-beast:name",
+   "en": "War Beast"
+  },
+  {
+   "id": "ability:Ability_DarkLady1:desc",
+   "en": "Empower your Dark Blades with malicious energy for 3 / 4 / 5 / 6 seconds, granting your attacks a bonus of 35 / 50 / 65 / 80% Base Damage and a 2.5 seconds Silence on hit."
+  },
+  {
+   "id": "ability:Ability_DarkLady1:name",
+   "en": "Dark Blades"
+  },
+  {
+   "id": "ability:Ability_DarkLady2:desc",
+   "en": "Taint an enemy's soul, dealing 75 / 100 / 125 / 150 Magic Damage and applying a tapering 60% Movement Speed Slow for 2 / 3 / 4 / 5 seconds."
+  },
+  {
+   "id": "ability:Ability_DarkLady2:name",
+   "en": "Taint Soul"
+  },
+  {
+   "id": "ability:Ability_DarkLady3:desc",
+   "en": "Charge towards target location, pathing around obstacles and instantly attacking any enemy, dealing 15% less damage to each subsequent enemy hit.\n\nAfter the charge, you gain 30 / 45 / 60 / 75 Attack Speed for 6 seconds.\n\nStaff of the Master: Increases cast range to 750/850/950/1050 and no longer deals reduced damage. Kills refresh the cooldown of this ability, while indirect kills and assists reduce it by 50%."
+  },
+  {
+   "id": "ability:Ability_DarkLady3:name",
+   "en": "Charging Strikes"
+  },
+  {
+   "id": "ability:Ability_DarkLady4:desc",
+   "en": "Poison the minds of enemy heroes in an area, applying 20 / 25 / 30% Movement Speed Slow and Unlinked Vision for 4 / 5 / 6 seconds, reducing their Vision Range to 500 / 450 / 400 units and removing any sight they gain from sources other than themselves."
+  },
+  {
+   "id": "ability:Ability_DarkLady4:name",
+   "en": "Cover of Darkness"
+  },
+  {
+   "id": "hero:the-dark-lady:lore",
+   "en": "Wielding twin, scythe-like blades, the she-reaper known as the Dark Lady has moved through the Legion's ranks like a shadow of death. For soldiers seeking to buck up their courage, she is a punch-line: \"Careful you don't find the Dark Lady,\" they joke to their carousing friend. But even these jokes are accompanied by a shudder. Swift and cold and lethal as the frozen winds off the steps, black as the cloud-choked night, she is no laughing matter."
+  },
+  {
+   "id": "hero:the-dark-lady:name",
+   "en": "The Dark Lady"
+  },
+  {
+   "id": "ability:Ability_Monarch1:desc",
+   "en": "Assail an enemy's eyes with Crippling Pollen, Mini-stunning it. Enemy is also Immobilized, Silenced for 1.5 / 2 / 2.5 / 3 seconds and takes up to 110 / 150 / 190 / 230 Magic Damage over its duration."
+  },
+  {
+   "id": "ability:Ability_Monarch1:name",
+   "en": "Crippling Pollen"
+  },
+  {
+   "id": "ability:Ability_Monarch2:desc",
+   "en": "Encase an allied hero in a chrysalis for 3 seconds, healing them for 90 Health plus 15 / 30 / 45 / 60 Health per second with a 35 / 45 / 55 / 65% Damage Reduction.\n\nThe target is immobilized and disarmed while inside the Chrysalis.\n\nAbility can be activated again to end the effect early."
+  },
+  {
+   "id": "ability:Ability_Monarch2:name",
+   "en": "Chrysalis"
+  },
+  {
+   "id": "ability:Ability_Monarch3:desc",
+   "en": "Spawn an expanding Noxious Cloud at target location for 6 seconds with a starting 250 radius going up to 550, dealing 15 / 22 / 28 / 35 Magic Damage per second and applying a 20 / 25 / 30 / 35% Movement Speed Slow to enemy units.\n\nNoxious Nightcrawler is a subability that enables the skill to spawn up to 1 / 2 / 2 / 3 Ward(s) instead.\n\nUsing this skill places Noxious Nightcrawler on the same cooldown as this skill."
+  },
+  {
+   "id": "ability:Ability_Monarch3:name",
+   "en": "Noxious Cloud"
+  },
+  {
+   "id": "ability:Ability_Monarch4:desc",
+   "en": "Send a gust in a path that travels 1000 / 1150 / 1300 units. The gust removes all Debuffs and Stuns from allies and grants them 50 / 75 / 100 bonus Movement Speed for 6 seconds.\n\nStaff of the Master Increases the radius to 900 and applies a buff that gives your allies 100% stun and debuff reduction for 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Monarch4:name",
+   "en": "Cleansing Wind"
+  },
+  {
+   "id": "hero:monarch:lore",
+   "en": "Whereas the Moon Queen ruled over the night, the Monarch held dominion over day. And when her kin brought themselves into the fight against the Hellbourne, the Monarch herself pledged her hand to the cause."
+  },
+  {
+   "id": "hero:monarch:name",
+   "en": "Monarch"
+  },
+  {
+   "id": "ability:Ability_Arachna1:desc",
+   "en": "Imbue your attacks with webbing, inflicting Webbed Shot for 2 seconds.\n\nWebbed Shot applies -15 / 25 / 35 / 45% Movement Speed, -15 / 25 / 35 / 45 Attack Speed, and deals 10 / 20 / 30 / 40 Magic Damage per second.\n\nRight click to auto-cast."
+  },
+  {
+   "id": "ability:Ability_Arachna1:name",
+   "en": "Webbed Shot"
+  },
+  {
+   "id": "ability:Ability_Arachna2:desc",
+   "en": "Harden your carapace for a short duration, Dispelling debuffs on yourself and gaining 10 / 20 / 30 / 40 Magic Armor for 5 seconds. Can be activated while Stunned or Silenced when this ability is at level 4."
+  },
+  {
+   "id": "ability:Ability_Arachna2:name",
+   "en": "Harden Carapace"
+  },
+  {
+   "id": "ability:Ability_Arachna3:desc",
+   "en": "Increases your Attack Damage by up to 20 / 40 / 60 / 80% when damaging a unit based on their missing health. Minimum of 5% bonus Attack Damage dealt, maximum damage achieved at 20% of the target's max Health.\n\nDeals 50% of the bonus damage against non-hero units."
+  },
+  {
+   "id": "ability:Ability_Arachna3:name",
+   "en": "Precision"
+  },
+  {
+   "id": "ability:Ability_Arachna4:desc",
+   "en": "Hurl a Spiderling at an enemy. The Spiderling slows their movement speed by -40 / 60 / 80% and attack speed by -40 / 60 / 80 and deals up to 375 / 750 / 1125 Physical Damage over 5 attacks. The spiderling can be killed with 5 / 6 / 7 hits.\n\nStaff of the Master applies Restrain to the target, reduces cooldown to 30 / 25 / 20 seconds, increases Cast Range to 900, and spawns additional Spiderlings on kill."
+  },
+  {
+   "id": "ability:Ability_Arachna4:name",
+   "en": "Spider Sting"
+  },
+  {
+   "id": "hero:arachna:lore",
+   "en": "It is said that for every fear and phobia that afflicts Man and Beast alike, there is a daemon waiting to be born. Arachna -- chittering, skulking, crooked and wicked -- spawns from the fear of spiders. Protected by a chitinous exoskeleton as strong as cold iron, she stalks, and traps, and slaughters her enemies."
+  },
+  {
+   "id": "hero:arachna:name",
+   "en": "Arachna"
+  },
+  {
+   "id": "ability:Ability_Valkyrie1:desc",
+   "en": "Call forth several Battle Maidens to deal 75 / 150 / 225 / 300 Magic Damage to visible nearby enemies.\n\nDeal an additional 50 / 100 / 150 / 200 Magic Damage to a close visible enemy near you, prioritizing heroes."
+  },
+  {
+   "id": "ability:Ability_Valkyrie1:name",
+   "en": "Call of the Valkyrie"
+  },
+  {
+   "id": "ability:Ability_Valkyrie2:desc",
+   "en": "Hurl a Javelin of light in target direction.\n\nThe first enemy hit by the Javelin is dealt 90 / 180 / 270 / 360 Magic Damage and Stunned for 0.5 seconds. Based on the Javelin's travel distance, the target is Stunned for up to 5 seconds and dealt bonus Magic Damage of up to 100 / 200 / 300 / 400.\n\nStaff of the Master applies Call of the Valkyrie around the affected target."
+  },
+  {
+   "id": "ability:Ability_Valkyrie2:name",
+   "en": "Javelin of Light"
+  },
+  {
+   "id": "ability:Ability_Valkyrie3:desc",
+   "en": "Charge to battle by leaping forward 600 / 700 / 800 / 900 units.\n\nUpon landing, provide 5 / 10 / 15 / 20% Movement Speed and 10 / 20 / 30 / 40 Attack Speed to nearby allies."
+  },
+  {
+   "id": "ability:Ability_Valkyrie3:name",
+   "en": "Courageous Leap"
+  },
+  {
+   "id": "ability:Ability_Valkyrie4:desc",
+   "en": "Bend light itself, granting all allied heroes Stealth and a 10 / 12 / 14% Movement Speed for 14 / 16 / 18 seconds. Stealth has a 2 / 1.75 / 1.5 second fade time. Grants you assists when an affected Ally kills an enemy hero within 1700 range from you."
+  },
+  {
+   "id": "ability:Ability_Valkyrie4:name",
+   "en": "Valkyrie's Prism"
+  },
+  {
+   "id": "hero:valkyrie:lore",
+   "en": "The ancient sagas of the heathen north have long told to the tale of the battle-women known as Valkyries. For centuries, their ranks have thinned as the old ways have died out and civilization stretched its smothering hand over the frozen wilds. But some Valkyries still remain, cold and swift as the north wind, wielding their lances with expertise to rival the most veteran Legion warriors."
+  },
+  {
+   "id": "hero:valkyrie:name",
+   "en": "Valkyrie"
+  },
+  {
+   "id": "ability:Ability_Nymphora1:desc",
+   "en": "Spawn a Volatile Pod at target location that grows in power for 3 seconds, exploding at the end or by activating it again, damaging enemies and healing allies.\n\nDeals 40 + 30 / 50 / 70 / 90 Magic Damage per second of growth, while also healing allies for the same amount."
+  },
+  {
+   "id": "ability:Ability_Nymphora1:name",
+   "en": "Volatile Pod"
+  }
+ ],
+ "count": 118,
+ "chars": 17844
+}

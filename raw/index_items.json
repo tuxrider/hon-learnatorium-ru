@@ -1,0 +1,1178 @@
+[
+ {
+  "kind": "items",
+  "slug": "ward-of-sight",
+  "name": "Ward of Sight",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2337/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "mana-potion",
+  "name": "Mana Potion",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2274/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "minor-totem",
+  "name": "Minor Totem",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2279/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ophelias-pact",
+  "name": "Ophelia's Pact",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2289/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ward-of-revelation",
+  "name": "Ward of Revelation",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2333/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "blight-stones",
+  "name": "Blight Stones",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2224/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "golden-apple",
+  "name": "Golden Apple",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2248/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "lunar-tear",
+  "name": "Lunar Tear",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2269/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "veiled-rot",
+  "name": "Veiled Rot",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2327/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "dust-of-revelation",
+  "name": "Dust of Revelation",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2241/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "health-potion",
+  "name": "Health Potion",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2251/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "crushing-claws",
+  "name": "Crushing Claws",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2235/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "duck-boots",
+  "name": "Duck Boots",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2237/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "guardian-ring",
+  "name": "Guardian Ring",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2249/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "loggers-hatchet",
+  "name": "Logger's Hatchet",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2266/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "mark-of-the-novice",
+  "name": "Mark of the Novice",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2277/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "shadow-mist",
+  "name": "Shadow Mist",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2307/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "pretenders-crown",
+  "name": "Pretender's Crown",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2301/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ioyn-stone",
+  "name": "Ioyn Stone",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2256/icon_empty.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "mana-battery",
+  "name": "Mana Battery",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2273/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "nihil-crystal",
+  "name": "Nihil Crystal",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2286/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "tome-of-elements",
+  "name": "Tome of Elements",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2322/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "wind-whistle",
+  "name": "Wind Whistle",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2342/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "iron-buckler",
+  "name": "Iron Buckler",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2264/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "toxin-claws",
+  "name": "Toxin Claws",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2323/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "scarab",
+  "name": "Scarab",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2305/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "trinket-of-restoration",
+  "name": "Trinket of Restoration",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2325/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "apprentices-robe",
+  "name": "Apprentice's Robe",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2220/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "bolstering-armband",
+  "name": "Bolstering Armband",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2227/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ether-jewel",
+  "name": "Ether Jewel",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2244/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "fleetfeet",
+  "name": "Fleetfeet",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2245/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ringmail",
+  "name": "Ringmail",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2304/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ring-of-the-teacher",
+  "name": "Ring of the Teacher",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2546/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "amulet-of-exile",
+  "name": "Amulet of Exile",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2367/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "soulscream-ring",
+  "name": "Soulscream Ring",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2572/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "fortified-bracer",
+  "name": "Fortified Bracer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2417/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "gloves-of-the-swift",
+  "name": "Gloves of the Swift",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2246/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "marchers",
+  "name": "Marchers",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2276/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "punchdagger",
+  "name": "Punchdagger",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2302/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "iron-shield",
+  "name": "Iron Shield",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2475/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "major-totem",
+  "name": "Major Totem",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2270/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "power-supply",
+  "name": "Power Supply",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2528/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "blood-ruby",
+  "name": "Blood Ruby",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2226/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "refreshing-ornament",
+  "name": "Refreshing Ornament",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2541/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "mystic-vestments",
+  "name": "Mystic Vestments",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2284/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "protective-talisman",
+  "name": "Protective Talisman",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2530/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "blood-chalice",
+  "name": "Blood Chalice",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2384/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "bottle-3-3",
+  "name": "Bottle (3/3)",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2228/icon_3.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "bound-eye",
+  "name": "Bound Eye",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2230/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "striders",
+  "name": "Striders",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2596/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "voltstone",
+  "name": "Voltstone",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2331/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "shield-of-the-five",
+  "name": "Shield of the Five",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2561/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "soultrap",
+  "name": "Soultrap",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2573/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "steamstaff",
+  "name": "Steamstaff",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2311/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "lifetube",
+  "name": "Lifetube",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2265/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "manatube",
+  "name": "Manatube",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2271/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "helm-of-the-victim",
+  "name": "Helm of the Victim",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2253/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "hungry-spirit",
+  "name": "Hungry Spirit",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2254/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "pickled-brain",
+  "name": "Pickled Brain",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2298/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "halberd",
+  "name": "Halberd",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2250/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "mighty-blade",
+  "name": "Mighty Blade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2278/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "neophytes-book",
+  "name": "Neophyte's Book",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2285/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "quickblade",
+  "name": "Quickblade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2303/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "snake-bracelet",
+  "name": "Snake Bracelet",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2310/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "lex-talionis",
+  "name": "Lex Talionis",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2480/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "beastheart",
+  "name": "Beastheart",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2222/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "storm-lance",
+  "name": "Storm Lance",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3627/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "temporal-beads",
+  "name": "Temporal Beads",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3628/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "alacrity-band",
+  "name": "Alacrity Band",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2219/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "belt-of-vitality",
+  "name": "Belt Of Vitality",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3606/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "broadsword",
+  "name": "Broadsword",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2233/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "devourers-gauntlet",
+  "name": "Devourer's Gauntlet",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3616/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "flayer",
+  "name": "Flayer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2416/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "glowstone",
+  "name": "Glowstone",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2247/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "madfreds-brass-knuckles",
+  "name": "Madfred's Brass Knuckles",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2487/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "perpetual-cogwheel",
+  "name": "Perpetual Cogwheel",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2293/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "energizer",
+  "name": "Energizer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2411/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "platemail",
+  "name": "Platemail",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2299/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ring-of-sorcery",
+  "name": "Ring of Sorcery",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2545/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "plated-greaves",
+  "name": "Plated Greaves",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2512/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "steamboots",
+  "name": "Steamboots",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2590/icon_int.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ghost-marchers",
+  "name": "Ghost Marchers",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2445/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "luminous-prism",
+  "name": "Luminous Prism",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2268/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "sacrificial-stone",
+  "name": "Sacrificial Stone",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2549/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "sols-bulwark",
+  "name": "Sol's Bulwark",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2566/icon_2.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "arcana",
+  "name": "Arcana",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2368/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "void-talisman",
+  "name": "Void Talisman",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2617/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "warhammer",
+  "name": "Warhammer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2340/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "sustainer",
+  "name": "Sustainer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2599/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "astrolabe",
+  "name": "Astrolabe",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2374/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "tablet-of-command",
+  "name": "Tablet of Command",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2605/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "warpcleft",
+  "name": "Warpcleft",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2341/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "whispering-helm",
+  "name": "Whispering Helm",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2619/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "abyssal-skull",
+  "name": "Abyssal Skull",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2361/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "faux-bow",
+  "name": "Faux Bow",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2414/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "jade-spire",
+  "name": "Jade Spire",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2476/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "sorcery-boots",
+  "name": "Sorcery Boots",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2569/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "alchemists-bones",
+  "name": "Alchemist's Bones",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2365/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "inquisitors-flail",
+  "name": "Inquisitor's Flail",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3621/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "nomes-wisdom",
+  "name": "Nome's Wisdom",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2492/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "post-haste",
+  "name": "Post Haste",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2520/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "adeves-cloak",
+  "name": "Adeve's Cloak",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2363/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "blessed-orb",
+  "name": "Blessed Orb",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2223/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "shamans-headdress",
+  "name": "Shaman's Headdress",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2557/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "helm-of-the-black-legion",
+  "name": "Helm of the Black Legion",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2460/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "elder-parasite",
+  "name": "Elder Parasite",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2409/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "firebrand",
+  "name": "Firebrand",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2415/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "icebrand",
+  "name": "Icebrand",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2466/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "lightbrand",
+  "name": "Lightbrand",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2485/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "slayer",
+  "name": "Slayer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2309/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "portal-key",
+  "name": "Portal Key",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2300/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "barbed-armor",
+  "name": "Barbed Armor",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2377/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "sand-scepter",
+  "name": "Sand Scepter",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2550/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "spellshards",
+  "name": "Spellshards",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2577/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "puzzlebox",
+  "name": "Puzzlebox",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2531/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "codex",
+  "name": "Codex",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2392/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "acolytes-staff",
+  "name": "Acolyte's Staff",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2218/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "shieldbreaker",
+  "name": "Shieldbreaker",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2558/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "stormspirit",
+  "name": "Stormspirit",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2592/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "spell-sunder",
+  "name": "Spell Sunder",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2578/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "dreamcatcher",
+  "name": "Dreamcatcher",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2405/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "insanitarius",
+  "name": "Insanitarius",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2472/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "thunderclaw",
+  "name": "Thunderclaw",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2609/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "brutalizer",
+  "name": "Brutalizer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2388/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "dancing-blade",
+  "name": "Dancing Blade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2236/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "twin-blades",
+  "name": "Twin Blades",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2610/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "abyssal-flower",
+  "name": "Abyssal Flower",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3789/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "assassins-shroud",
+  "name": "Assassin's Shroud",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2372/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "axe-of-the-malphai",
+  "name": "Axe of the Malphai",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2221/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "icon-of-the-goddess",
+  "name": "Icon of the Goddess",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2469/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "riftshards",
+  "name": "Riftshards",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2544/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "nullfire-blade",
+  "name": "Nullfire Blade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2495/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "armor-of-the-mad-mage",
+  "name": "Armor of the Mad Mage",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2369/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "sword-of-the-high",
+  "name": "Sword of the High",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2312/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "spiked-bola",
+  "name": "Spiked Bola",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2582/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "ultors-heavy-helm",
+  "name": "Ultor's Heavy Helm",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2614/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "barrier-idol",
+  "name": "Barrier Idol",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2379/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "psionic-hood",
+  "name": "Psionic Hood",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3626/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "runed-cleaver",
+  "name": "Runed Cleaver",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3085/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "shrunken-head",
+  "name": "Shrunken Head",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2564/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "corrupted-sword",
+  "name": "Corrupted Sword",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2393/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "pegasus-boots",
+  "name": "Pegasus Boots",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2510/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "starscribe-boots",
+  "name": "Starscribe Boots",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2587/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "sinners-inscription",
+  "name": "Sinner's Inscription",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3395/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "staff-of-the-master",
+  "name": "Staff of the Master",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2586/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "frostburn",
+  "name": "Frostburn",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2418/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "frozen-light",
+  "name": "Frozen Light",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2436/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "phantasmal-treads",
+  "name": "Phantasmal Treads",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3624/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "searing-light",
+  "name": "Searing Light",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2555/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "null-stone",
+  "name": "Null Stone",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2497/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "frostfield-plate",
+  "name": "Frostfield Plate",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2424/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "harkons-blade",
+  "name": "Harkon's Blade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2454/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "behemoths-heart",
+  "name": "Behemoth's Heart",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2383/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "mock-of-brilliance",
+  "name": "Mock of Brilliance",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2490/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "savage-mace",
+  "name": "Savage Mace",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2554/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "hellflower",
+  "name": "Hellflower",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2458/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "flame-belcher",
+  "name": "Flame Belcher",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3618/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "geometers-bane",
+  "name": "Geometer's Bane",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2443/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "crown-greaves",
+  "name": "Crown Greaves",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3607/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "desert-scream",
+  "name": "Desert Scream",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3612/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "frostwolfs-skull",
+  "name": "Frostwolf's Skull",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2427/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "restoration-stone",
+  "name": "Restoration Stone",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2543/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "daemonic-breastplate",
+  "name": "Daemonic Breastplate",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2395/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "warsteam-boots",
+  "name": "Warsteam Boots",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3629/icon_int.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "immortal-pride",
+  "name": "Immortal Pride",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3619/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "grimoire-of-power",
+  "name": "Grimoire of Power",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2450/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "obsidian-bell",
+  "name": "Obsidian Bell",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3623/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "kuldras-sheepstick",
+  "name": "Kuldra's Sheepstick",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2477/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "doom-bringer",
+  "name": "Doom Bringer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2403/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "hypercrown",
+  "name": "Hypercrown",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2464/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "wingbow",
+  "name": "Wingbow",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2623/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "symbol-of-rage",
+  "name": "Symbol of Rage",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2600/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "oblivion-hammer",
+  "name": "Oblivion Hammer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2499/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "genjuro",
+  "name": "Genjuro",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2440/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "masters-legacy",
+  "name": "Master's Legacy",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2488/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "dawnbringer",
+  "name": "Dawnbringer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2400/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "fluffys-fleeting-feather-tier-i",
+  "name": "Fluffy's Fleeting Feather",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3465/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "golden-reach-tier-i",
+  "name": "Golden Reach",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3469/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "heart-of-fire-tier-i",
+  "name": "Heart of Fire",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3470/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "phoenixs-veil-tier-i",
+  "name": "Phoenix's Veil",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3491/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "shield-of-honor-tier-i",
+  "name": "Shield of Honor",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3492/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "brimstone-plate-tier-ii",
+  "name": "Brimstone Plate",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3451/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "emberstone-bracers-tier-ii",
+  "name": "Emberstone Bracers",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3461/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "flamekeepers-oath-tier-ii",
+  "name": "Flamekeeper's Oath",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3464/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "last-wail-tier-ii",
+  "name": "Last Wail",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3479/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "obsidian-spear-tier-ii",
+  "name": "Obsidian Spear",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3486/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "crimson-guard-tier-iii",
+  "name": "Crimson Guard",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3459/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "fluffys-fletching-arrows-tier-iii",
+  "name": "Fluffy's Fletching Arrows",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3467/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "holy-hand-grenade-tier-iii",
+  "name": "Holy Hand Grenade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3474/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "laguna-orb-tier-iii",
+  "name": "Laguna Orb",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3477/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "magma-gauntlet-tier-iii",
+  "name": "Magma Gauntlet",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3483/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "burning-temper-tier-iv",
+  "name": "Burning Temper",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3453/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "chaosbrand-tier-iv",
+  "name": "Chaosbrand",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3454/starting.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "helm-of-the-firelands-tier-iv",
+  "name": "Helm of the Firelands",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3472/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "phoenixs-talon-tier-iv",
+  "name": "Phoenix's Talon",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3488/icon.webp"
+ },
+ {
+  "kind": "items",
+  "slug": "twin-tiki-mask-tier-iv",
+  "name": "Twin Tiki Mask",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/3494/icon.webp"
+ }
+]

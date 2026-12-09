@@ -1,0 +1,58 @@
+ABILITY DIFF Ability_Revenant4: html='You may now cast all of your abilities while affected by Essence Shroud and upgrades your abilities as you level up Mani' str='You may now cast all of your abilities while affected by Essence Shroud and upgrades your abilities as you level up Mani'
+ITEM DIFF Item_AcolytesStaff: html='+25 Intelligence' str='' flavor="As a student of the hidden forces of Newerth ascends in rank, he is awarded an Acolyte's Staff. By augmenting the acolyte's alread"
+ITEM DIFF Item_AlacrityBand: html='+30 Attack Speed' str='' flavor='Alacrity Bands were conjured by The Divine Coterie as a means to quicken their tumbling, juggling, and stage combat in order to fu'
+ITEM DIFF Item_ApprenticesRobe: html='+6 Intelligence' str='' flavor="Apprentice's Robes are ornamented with mystic runes that help remind the wearer of certain important rituals and thus lend him the"
+ITEM DIFF Item_Arcana: html='+12 Attack Damage \n +10 Attack Speed \n +6 Intelligence \n +-50% Mana Regeneration' str='' flavor='Glistening with its own magical power, a Great Arcana staff is a favored weapon for many sorcerers, for it enhances their intellec'
+ITEM DIFF Item_AxeOfTheMalphai: html='+25 Strength' str='' flavor='Favored weapons of one particularly hulking clan of daemons, Axes of the Malphai bestow fantastic strength to those who wield them'
+ITEM DIFF Item_Beastheart: html='+230 Max Health' str='' flavor='Ripped from some mighty Beast warrior, Beasthearts are daemonic items that grant greater life to one who bloodies his hands with t'
+ITEM DIFF Item_BlessedOrb: html='+10 Strength \n +10 Agility \n +10 Intelligence' str='' flavor='A living, seething bundle of energy created by the interaction of four attuned glowstones, a Blessed Orb is one of the most powerf'
+ITEM DIFF Item_BloodRuby: html='+150 Max Health' str='' flavor='A shimmery ruby with a glow resembling that of ancient blood.'
+ITEM DIFF Item_BolsteringArmband: html='+6 Strength' str='' flavor='Bestowed by King Maliken--before he was corrupted--to his most trusted captains, Bolstering Armbands bestow strength to any who we'
+ITEM DIFF Item_Broadsword: html='+18 Attack Damage' str='' flavor='Particularly popular among the savage barbarians strong enough to wield two at once, Broadswords are common but deadly blades foun'
+ITEM DIFF Item_CrushingClaws: html='+3 Strength' str='' flavor='Crushing Claws are filled with clockwork gears, sprockets, and springs that give a boost of strength to whomever wears them. Despi'
+ITEM DIFF Item_DancingBlade: html='+25 Agility' str='' flavor='Favored by elegant killers, Dancing Blades are both deadly and fast, bestowing more agility, more attacking speed, and even a grea'
+ITEM DIFF Item_DuckBoots: html='+3 Agility' str='' flavor='Little humor has survived in these bleak times, but goofy, quacking Duck Boots provide laughter from time to time. First created b'
+ITEM DIFF Item_EtherJewel: html='+100 Max Mana' str='' flavor='An aquamarine jewel with dormant ether energy within it.'
+ITEM DIFF Item_Fleetfeet: html='+6 Agility' str='' flavor=''
+ITEM DIFF Item_FortifiedBracer: html='+6 Strength \n +3 Agility \n +3 Intelligence \n +1 Magic Armor' str='' flavor='The Builders of the Legion of Man spent years perfecting Fortified Bracelets for the laboring folk of Newerth. These wristbands gi'
+ITEM DIFF Item_GlovesOfTheSwift: html='+15 Attack Speed' str='' flavor='The most popular component in the apparel of the Gentlemen of the Night--the band of thieves that plagues Adkarna--are Gloves of t'
+ITEM DIFF Item_Glowstone: html='+200 Max Health \n +120 Max Mana' str='' flavor='The product of a failed attempt to control and stabilize its energies, a Glowstone gives greater Health and magical power to anyon'
+ITEM DIFF Item_GuardianRing: html='+2 Armor' str='' flavor='A simple blessing upon a barely-adorned copper ring is all that is necessary to create a Guardian Ring, which offers weak protecti'
+ITEM DIFF Item_Halberd: html='+10 Attack Damage' str='' flavor='Halberds are mighty polearms, and while every blow from one is quite dangerous, on occasion they will deliver truly fearful attack'
+ITEM DIFF Item_HelmOfTheVictim: html='+5 Armor \n +3 Health/s' str='' flavor='Legend tells of a circle of Hell where heroes are subjected to the cruelest of tortures. These victims are fitted with helmets tha'
+ITEM DIFF Item_IronBuckler: html='+20 Deflection \n +50% Deflection Chance' str='' flavor='A simple shield forged by human blacksmiths for rank-and-file soldiers, Iron Bucklers are too small to protect a warrior from all '
+ITEM DIFF Item_IronShield: html='+8 Agility' str='' flavor=''
+ITEM DIFF Item_Lifetube: html='+4.5 Health/s' str='' flavor="A specialized device for restoring the Health of its host, the Lifetube accelerates its wearer's metabolic processes, drastically "
+ITEM DIFF Item_LuminousPrism: html='+15 Intelligence' str='' flavor=''
+ITEM DIFF Item_MajorTotem: html='+4 Strength \n +4 Agility \n +4 Intelligence' str='' flavor=''
+ITEM DIFF Item_Manatube: html='+0% Mana Regeneration' str='' flavor="A specialized device for enhancing the magical energy of its host, the Manatube infuses its wearer with power drawn from Newerth's"
+ITEM DIFF Item_Marchers: html='+45 Movement Speed' str='' flavor='The reclusive inventor who devised Marchers meant to alleviate the exhaustion of campaigning armies by allowing soldiers to move s'
+ITEM DIFF Item_MarkOfTheNovice: html='+3 Intelligence' str='' flavor='For decades, wandering hedge-wizards and conjurers would leave a Mark of the Novice in the crib of a child whose star-signs porten'
+ITEM DIFF Item_MightyBlade: html='+10 Strength' str='' flavor='Mighty Blades are technologically enhanced polearms that are useful primarily for granting improved strength to whomever holds the'
+ITEM DIFF Item_MinorTotem: html='+1 Strength \n +1 Agility \n +1 Intelligence' str='' flavor='A simple homage to one of the lesser woodland spirits worshipped by the beasts, Minor Totems provide a sort of general confidence '
+ITEM DIFF Item_MysticVestments: html='+5 Magic Armor' str='' flavor='Spun with infinite patience by the deft fingers of Beast weavers, Mystic Vestments are as much a symbol of faith as they are a pra'
+ITEM DIFF Item_NeophytesBook: html='+10 Intelligence' str='' flavor="Familiar recipes, helpful rituals, and a great variety of abstruse but seemingly prophetic sayings fill every Neophyte's Book, pro"
+ITEM DIFF Item_PegasusBoots: html='+125 Movement Speed' str='' flavor=''
+ITEM DIFF Item_PerpetualCogwheel: html='+50% Mana Regeneration' str='' flavor=''
+ITEM DIFF Item_PickledBrain: html='+200 Max Mana' str='' flavor=''
+ITEM DIFF Item_Platemail: html='+10 Armor' str='' flavor='A beautiful work of craftsmanship and a boon to any warrior fortunate enough to afford it, Platemail is the pinnacle of mundane ar'
+ITEM DIFF Item_PostHaste: html='+90 Movement Speed' str='' flavor=''
+ITEM DIFF Item_PretendersCrown: html='+2 Strength \n +2 Agility \n +2 Intelligence' str='' flavor='During the Time of Strife, when dozens of petty warlords aspired to dominion over humanity, many falsely proclaimed themselves kin'
+ITEM DIFF Item_Punchdagger: html='+9 Attack Damage' str='' flavor='An old mercenary saying warns that one can bring a Punchdagger to a bar, but not to a battlefield. Though they inflict more damage'
+ITEM DIFF Item_Quickblade: html='+10 Agility' str='' flavor='A short dagger suited to rapid stabbing, Quickblades so accustom their wielders to speedy attack that a soldier carrying one finds'
+ITEM DIFF Item_Ringmail: html='+4 Armor' str='' flavor='Ringmail was for years the standard armor issued to soldiers in the Legion of Man. So much of it abounds in Newerth that it can be'
+ITEM DIFF Item_Scarab: html='+-50% Mana Regeneration' str='' flavor='Thousands of Scarabs have been uncovered in the Great Waste, left by some civilization lost beneath the shifting sands. These simp'
+ITEM DIFF Item_ShamansHeaddress: html='+5 Health/s \n +10 Magic Armor \n +200 Max Health' str='' flavor="Adorned with the feathers of the six holy birds of the Beast Horde, a Shaman's Headdress bestows mystic protection while simultane"
+ITEM DIFF Item_Slayer: html='+40 Attack Damage' str='' flavor='These double-bladed Axes favored by Hellbourne warriors have been given the common name Charred, an ugly old word for an ugly old '
+ITEM DIFF Item_SoulscreamRing: html='+5 Attack Speed \n +3 Strength \n +6 Agility \n +3 Intelligence' str='' flavor='Forged from spirits torn untimely from their bodies, Soulscream Rings are both a blessing and curse. Anyone depraved enough to wea'
+ITEM DIFF Item_Steamstaff: html='+10 Attack Damage \n +10 Attack Speed' str='' flavor='Hissing and spraying steam in all directions, Steamstaves are loud and ungainly things that nevertheless pack an impressive wallop'
+ITEM DIFF Item_Sustainer: html='+5 Attack Damage \n +5 Health/s \n +25% Mana Regeneration' str='' flavor='Modeled after Ancient devices described in books of lore, Sustainers feed life and energy directly into whomever wears them. Moreo'
+ITEM DIFF Item_SwordOfTheHigh: html='+64 Attack Damage' str='' flavor='The High Knights who served Maliken Grimm during his crusades--and are said to have joined him among the daemonic host--were each '
+ITEM DIFF Item_TrinketOfRestoration: html='+2 Health/s' str='' flavor=''
+ITEM DIFF Item_Warhammer: html='+24 Attack Damage' str='' flavor='Blunt, brute damage is the goal of Warhammers, and though they are hardly fine in their craftsmanship, they have done well in the '
+ITEM DIFF Item_Warpcleft: html='+45 Attack Speed' str='' flavor='A fissure in reality itself, the Warpcleft distorts time around whoever holds one, allowing him to attack at incredible speeds.'
+
+heroes 112 | items 230 | abilities(hero) 450 | other abilities 128
+ability html/strings: ok=449 diff=1
+item html/strings:    ok=124 diff=72
+segments: 2106, {'names': 11125, 'lore': 44596, 'desc': 203982, 'total': 259817}

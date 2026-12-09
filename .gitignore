@@ -1,0 +1,5 @@
+# служебное
+.probe/
+__pycache__/
+*.py[cod]
+site.zip

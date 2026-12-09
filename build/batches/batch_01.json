@@ -1,0 +1,463 @@
+{
+ "batch": 1,
+ "segments": [
+  {
+   "id": "itemtip:None:1258",
+   "en": "A relic scorched into existence by the death of the eternal Firebird."
+  },
+  {
+   "id": "itemtip:None:1259",
+   "en": "When Attacked, fire a projectile at the attacker, dealing Magic Damage equal to 30 + 2% of your Max HP and have their Healing Received reduced by 25% for 2 seconds."
+  },
+  {
+   "id": "itemtip:None:1260",
+   "en": "+10 Armor"
+  },
+  {
+   "id": "itemtip:None:1261",
+   "en": "+14 Health/s"
+  },
+  {
+   "id": "itemtip:None:1270",
+   "en": "Your attacks deal additional Physical Damage equal to 2% of your Max Health."
+  },
+  {
+   "id": "itemtip:None:1271",
+   "en": "+70 Attack Speed"
+  },
+  {
+   "id": "itemtip:None:1272",
+   "en": "+625 Max Health"
+  },
+  {
+   "id": "itemtip:None:1274",
+   "en": "Randomly cycles between four elemental modes. Every second and every time you attack, thereâs a 5% chance to change element, each granting different bonuses:\n\nEmberfrost: Attacks slow Movement Speed by 40% for 2 seconds.\nStarborn: Non-DOT damage deals 75 bonus Magic Damage over 2 seconds.\nDuskwrath: 27% of non-DOT damage is also dealt to the enemy's Mana (dealt to Health instead if no Mana remains).\nIronroot: Attacks slow Attack Speed by 25% for 2 seconds.\n\nActivate to temporarily gain all effects at once for 10 seconds."
+  },
+  {
+   "id": "itemtip:None:1275",
+   "en": "+40 Strength"
+  },
+  {
+   "id": "itemtip:None:1276",
+   "en": "+40 Agility"
+  },
+  {
+   "id": "itemtip:None:1277",
+   "en": "+40 Intelligence"
+  },
+  {
+   "id": "itemtip:None:1291",
+   "en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items."
+  },
+  {
+   "id": "itemtip:None:1292",
+   "en": "If you get damaged and your health goes or is below 30% of your Max Health, you gain a protective shield that absorbs 1000 Damage for 5 seconds."
+  },
+  {
+   "id": "itemtip:None:1293",
+   "en": "+55 Attack Damage"
+  },
+  {
+   "id": "itemtip:None:1294",
+   "en": "+15 Health/s"
+  },
+  {
+   "id": "itemtip:None:1359",
+   "en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Ability Cooldown Reduction Modifier bonus which does not stack with other Ability Cooldown Reduction Modifier items."
+  },
+  {
+   "id": "itemtip:None:1360",
+   "en": "Whenever you deal non-DOT damage, apply a debuff that reduces Movement Speed by 40% tapering over 0,5 seconds. Can proc once per 2 seconds on a given target."
+  },
+  {
+   "id": "itemtip:None:1386",
+   "en": "Target an ally thatâs within 600 range, healing them for 300. All units within 400 range of the target are pushed to a point 400 units away."
+  },
+  {
+   "id": "itemtip:None:1387",
+   "en": "+17 Intelligence"
+  },
+  {
+   "id": "itemtip:None:1388",
+   "en": "+9 Health/s"
+  },
+  {
+   "id": "itemtip:None:1389",
+   "en": "+125% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:None:1390",
+   "en": "+-90% Healing Amplification"
+  },
+  {
+   "id": "itemtip:None:1399",
+   "en": "Teleport to target ally, granting them and yourself 10% Movement Speed for 2 seconds."
+  },
+  {
+   "id": "itemtip:None:1400",
+   "en": "+30 Movement Speed"
+  },
+  {
+   "id": "itemtip:None:1402",
+   "en": "+100 Attack Range\n\nActivate to gain +500/250 Attack Range for 4 seconds while losing 50% Movement Speed for that duration."
+  },
+  {
+   "id": "itemtip:None:1403",
+   "en": "+40 Attack Damage"
+  },
+  {
+   "id": "itemtip:None:1404",
+   "en": "+100 Attack Range"
+  },
+  {
+   "id": "itemtip:None:1459",
+   "en": "Taking damage from any source removes the Movement Speed bonus for 5 seconds.\n\nGain an extra 5 gold when killing an enemy unit."
+  },
+  {
+   "id": "itemtip:None:1460",
+   "en": "+20 Attack Damage"
+  },
+  {
+   "id": "itemtip:None:1481",
+   "en": "+6 Health/s"
+  },
+  {
+   "id": "itemtip:None:1482",
+   "en": "+50% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:None:1494",
+   "en": "Every 5th attack spawns an illusion for 5 seconds. The illusion deals 35% damage, receives 300% damage and cannot proc this item."
+  },
+  {
+   "id": "itemtip:None:1495",
+   "en": "+45 Attack Speed"
+  },
+  {
+   "id": "itemtip:None:1496",
+   "en": "+15 Strength"
+  },
+  {
+   "id": "itemtip:None:1497",
+   "en": "+50 Agility"
+  },
+  {
+   "id": "itemtip:None:1498",
+   "en": "+15 Intelligence"
+  },
+  {
+   "id": "itemtip:None:1503",
+   "en": "Spend half of your current Mana to throw a bomb at target location. After 2.5 seconds, the bomb explodes, dealing Magic Damage equal to 100% of mana spent to throw it to all enemies within 500 range of the point."
+  },
+  {
+   "id": "itemtip:None:1504",
+   "en": "+200% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:None:1505",
+   "en": "+500 Max Mana"
+  },
+  {
+   "id": "itemtip:None:1564",
+   "en": "Every 6th attack deals an extra 100 True Damage, removes all buffs and reduces the targetâs Movement Speed by 100% tapering over 1 second."
+  },
+  {
+   "id": "itemtip:None:1565",
+   "en": "+45 Attack Damage"
+  },
+  {
+   "id": "itemtip:None:1566",
+   "en": "+55 Attack Speed"
+  },
+  {
+   "id": "itemtip:None:1567",
+   "en": "+12% Lifesteal"
+  },
+  {
+   "id": "itemtip:None:1569",
+   "en": "If killed by an enemy hero, blast them by dealing True Damage equal to 250+10% of their Max Health. If this effect kills, you revive with 250+10% Health."
+  },
+  {
+   "id": "itemtip:None:1570",
+   "en": "+20% Slow Resistance"
+  },
+  {
+   "id": "itemtip:None:1602",
+   "en": "Teleport to target location, slowing enemies upon landing within 600 range of you by 50% for 2 seconds. You take 50% less damage for 3 seconds after landing.\n\nGoes on a 3 seconds cooldown if damaged by an enemy player."
+  },
+  {
+   "id": "itemtip:None:1603",
+   "en": "+14 Strength"
+  },
+  {
+   "id": "itemtip:None:1604",
+   "en": "+12 Armor"
+  },
+  {
+   "id": "itemtip:None:1673",
+   "en": "On Hero Kill/Assist: Reduce remaining cooldowns of your basic abilities by 4 seconds."
+  },
+  {
+   "id": "itemtip:None:1690",
+   "en": "Teleport to target location, enemies within 1000 radius take 20% more damage from sources you control. After 4 seconds, return to the casting point."
+  },
+  {
+   "id": "itemtip:None:1691",
+   "en": "+100 Cast Speed"
+  },
+  {
+   "id": "itemtip:None:1693",
+   "en": "Store 12% of damage received, up to 360 damage can be stored this way."
+  },
+  {
+   "id": "itemtip:None:1694",
+   "en": "Deal Magic Damage equal to 90 + damage stored to all enemies within 600 units. All stored damage is lost."
+  },
+  {
+   "id": "itemtip:None:1792",
+   "en": "When Attacked, gain a bonus of 3 Attack Damage & Attack Speed for 5 seconds. This effect stacks up to 10 times."
+  },
+  {
+   "id": "itemtip:None:1898",
+   "en": "When toggled off: Deal and take 15% less damage from all sources (10% for ranged heroes).\n\nWhen toggled on: Deal and take 15% more damage from all sources (10% for ranged heroes)."
+  },
+  {
+   "id": "itemtip:None:1899",
+   "en": "+450 Max Mana"
+  },
+  {
+   "id": "ability:Ability_Riptide1:desc",
+   "en": "Drench an enemy unit with a blast of water, dealing 100 / 175 / 250 / 325 Magic Damage and Slowing their Movement Speed by 50% and Attack Speed by 20% for 2 / 2.5 / 3 / 3.5 seconds.\n\nStaff of the Master: Bounces 2 times."
+  },
+  {
+   "id": "ability:Ability_Riptide1:name",
+   "en": "Watery Grave"
+  },
+  {
+   "id": "ability:Ability_Riptide2:desc",
+   "en": "Turn into a tidal wave and travel to target location. You are invulnerable during the effect.\n\nUpon reaching the target, Undertow creates a huge puddle of water for 6 seconds, and deals 40 / 60 / 80 / 100 Magic Damage and applies a 1.5 / 2 / 2.5 / 3 second Silence to enemies within radius."
+  },
+  {
+   "id": "ability:Ability_Riptide2:name",
+   "en": "Undertow"
+  },
+  {
+   "id": "ability:Ability_Riptide3:desc",
+   "en": "Gain the following buffs while on water:\n- Agility: 20 / 30 / 40 / 50\n- Movement Speed: 15 / 30 / 45 / 60\n- Unitwalking.\n\nUpon use, spawn a permanent puddle of water with Clearvision at your feet. Can only have 1 permanent puddle at a time.\n\nStaff of the Masters: Generate a shield at a pace of 20 Health per second, up to 340, while standing in the water. While you have this shield, you are considered to be in water."
+  },
+  {
+   "id": "ability:Ability_Riptide3:name",
+   "en": "In My Element"
+  },
+  {
+   "id": "ability:Ability_Riptide4:desc",
+   "en": "Call down the Perfect Storm, covering the Map in water for 30 seconds, allowing you to receive all the \"In My Element\" buffs, and become Hidden from the minimap to enemies as long there aren't any visible enemy heroes within 2000 radius.\n\nIn addition, all allied heroes within 1200 radius receive Bonus Damage equal to 15 / 25 / 35% of your Agility and 20 / 30 / 40 Movement Speed during the effect. If you die, the Perfect Storm ends early."
+  },
+  {
+   "id": "ability:Ability_Riptide4:name",
+   "en": "Perfect Storm"
+  },
+  {
+   "id": "hero:riptide:lore",
+   "en": "The creature known as Riptide was the finest captain of the Legion's Armada, and any who questioned her ability due to gender would find it hard to continue their insults with a slit throat. Her ship, The Mermaid's Wrath, was sailing upon calm waters when the sea began to swirl and churn. The Maw was hungry. The Mermaid's Wrath and her entire crew were lost to the whirlpool, and as soon as the top castle disappeared the waters returned to serenity. But below the surface, these fine sailors and their captain were just beginning the endless torture of The Maw. Their lungs were filled with its icy waters, which had a terrible, undeniable consciousness, and their bodies were broken, battered, and reformed in the undertow. When the Second Corruption occurred and all of Newerth shook, The Maw released Riptide to serve as a protector of the deep, imbued with additional strength whenever she feels the cold comfort of water, and to deliver the most skilled warriors of Newerth back to the abyss. If the shape-shifting Riptide is any indication of what will become of them, it is best for everyone to stay out of the river."
+  },
+  {
+   "id": "hero:riptide:name",
+   "en": "Riptide"
+  },
+  {
+   "id": "ability:Ability_Tarot1:desc",
+   "en": "Fire a bolt at target enemy, dealing 75% of your Attack Damage + 60 / 80 / 100 / 120 Physical Damage and applying a 60% tapering Movement Speed Slow for 4 seconds to all units within radius of the initial target.\n\nThe Bolt will bounce up to 2 / 4 / 6 / 8 times to nearby enemies, dealing minor Physical Damage to them.\n\nIf Luck of the Draw is leveled, the initial impact and bounces can Crit."
+  },
+  {
+   "id": "ability:Ability_Tarot1:name",
+   "en": "Ricochet"
+  },
+  {
+   "id": "ability:Ability_Tarot2:desc",
+   "en": "Mark an enemy hero for 8 / 10 / 12 / 14 seconds.\n\nWhen you attack, your Attack will bounce to the Marked Target if they are within a 800 unit radius of your main target. If attacking the Marked target, it will bounce to the closest nearby enemy hero within radius.\n\nA Marked target cannot dodge attacks, has -20 / 30 / 40 / 50% Armor, and becomes Sighted & Revealed.\n\nIf Luck of the Draw is leveled, you gain a flat +10% Critical Chance against the Marked target."
+  },
+  {
+   "id": "ability:Ability_Tarot2:name",
+   "en": "Far Scry"
+  },
+  {
+   "id": "ability:Ability_Tarot3:desc",
+   "en": "Target an enemy unit to apply a 30% Movement Speed Slow, and Bind it to the closest enemy unit (prioritizes heroes) for 6 seconds.\n\nIf the two Bound units die or move further than 675 units apart, the Bind snaps and pulls them together, applying a 1.25 / 1.5 / 1.75 / 2 second Stun and dealing 80 / 160 / 240 / 320 Magic Damage.\n\nMagic Damage and Stun Duration is reduced to 50% effectiveness for the Bound unit if the other Bound unit is killed and is a non-hero unit."
+  },
+  {
+   "id": "ability:Ability_Tarot3:name",
+   "en": "Bound by Fate"
+  },
+  {
+   "id": "ability:Ability_Tarot4:desc",
+   "en": "Grants a 25% chance to perform a 2 / 2.8 / 3.6x Critical Hit on attack.\n\nStaff of the Master: Allows you to activate this ability to empower your next basic ability cast.\nRicochet: Disarms and Silences all enemies hit by the initial blast for 2 seconds.\nFar Scry: The next 4 attacks against the target gain 165 Attack Speed.\nBound by Fate: Binds an additional pair of enemies and restrains all enemies affected this way."
+  },
+  {
+   "id": "ability:Ability_Tarot4:name",
+   "en": "Luck of the Draw"
+  },
+  {
+   "id": "hero:tarot:lore",
+   "en": "For centuries, the Ageless Oracle has been reborn at the peak of conflict to serve as the voice of the gods and share her visions with the mortals, but to never interfere.\n\nReborn after the Beast Bone Years as Tarot, a fortune teller who travels with her caravan of gypsies through the ravaged Forests of Caldavar, she foresaw the downfall of Maliken Grimm and the opening of The Scar but was powerless to stop it.\n\nNow Tarot has visions of the destruction of the World Tree, and with full awareness of the doomed future of Newerth she cannot continue with mere divination. She must join the fight against the Hellbourne and tip fate, wavering on the precarious tip of destruction, toward life."
+  },
+  {
+   "id": "hero:tarot:name",
+   "en": "Tarot"
+  },
+  {
+   "id": "ability:Ability_Prophet1:desc",
+   "en": "Sick your crow at an enemy, dealing 80 / 130 / 180 / 230 Magic Damage and applying a tapering 25% Movement Speed Slow for 4 seconds. They take a bonus 4 / 8 / 12 / 16% Damage from all sources."
+  },
+  {
+   "id": "ability:Ability_Prophet1:name",
+   "en": "Debilitate"
+  },
+  {
+   "id": "ability:Ability_Prophet2:desc",
+   "en": "Invigorate an allied hero and yourself for 5 seconds, granting a 80 / 120 / 140 / 160 Health Heal and a 110 Attack Speed buff for the next 1 / 2 / 3 / 4 attacks. If you target yourself, it will apply to you and the closest ally hero within 800 radius.\n\nStaff of the Master: Reduces cooldown to 4 seconds."
+  },
+  {
+   "id": "ability:Ability_Prophet2:name",
+   "en": "Invigorate"
+  },
+  {
+   "id": "ability:Ability_Prophet3:desc",
+   "en": "Curse an enemy to deal 50 Magic Damage and apply a 0.5 Second Stun and Persecution to them for 5 Seconds. Every time an enemy affected by Persecution is attacked by a player-controlled unit, the enemy receives 50 Magic Damage and a 0.25 second Stun.\n\nPersecution lasts for up to 1 / 2 / 3 / 4 attacks."
+  },
+  {
+   "id": "ability:Ability_Prophet3:name",
+   "en": "Persecution"
+  },
+  {
+   "id": "ability:Ability_Prophet4:desc",
+   "en": "Apply Shared Fate to all units within 800 radius for 4 / 6 / 8 Seconds.\n\nAffected Enemies receive a 40% Movement Speed Slow that lasts for 1 / 1.5 / 2 seconds and then tapers off slowly. In addition, your spells that target an affected enemy will also apply to other valid nearby hero enemies; your attacks will also propagate to them, dealing 50% damage.\n\nAffected Allies will have Invigorate applied on all of them if it is cast on one.\n\nStaff of the Master: Damage from propagated autoattacks increased from 50% to 100%. Movement Speed Slow duration increased to 1.5 / 2 / 2.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Prophet4:name",
+   "en": "Shared Fate"
+  },
+  {
+   "id": "hero:prophet:lore",
+   "en": "There are those who take a different path to power, one of pacts and binding. These are not the infernal pacts of the Deamons, but instead they are made with the forces that oppose the chaos the Hellbourne bring. The creatures of the world and the forces of life, death, and nature themselves all wish to have their say in the fate of Newerth. To ensure the Hellbourne are driven back into the pits from which they spawned, each will empower an avatar to fight on their behalf, a Prophet to ensure that fate favors the bold. Although the pacts started out as noble, the Prophet did not realize that Raven is a trickster and his pacts come at a cost. The power that the Prophet wielded was more than any one man should taste, and soon he craved more. The only way to achieve such levels of power was the sacrifice of others and when the Legion discovered this wickedness, the Prophet was marked for retribution. He escaped to join the ranks of the Hellbourne where his prophecies can be cast without regard for life or morality."
+  },
+  {
+   "id": "hero:prophet:name",
+   "en": "Prophet"
+  },
+  {
+   "id": "ability:Ability_ShadowBlade1:desc",
+   "en": "Deal 70 / 120 / 170 / 220 Magic Damage and apply a 25% Movement Speed Slow for 2.5 / 3 / 3.5 / 4 seconds to enemies in radius.\n\nGargantuan form lasts 15 seconds or until another form is summoned.\nGargantuan form grants 4 / 8 / 12 / 16 Strength. Also grants you 3 / 6 / 9 / 12 Armor and 1 / 2 / 3 / 4 Magic Armor for the first 3.5 seconds of the form."
+  },
+  {
+   "id": "ability:Ability_ShadowBlade1:name",
+   "en": "Gargantuan's Blast"
+  },
+  {
+   "id": "ability:Ability_ShadowBlade2:desc",
+   "en": "Leap at target unit. Upon contact with an enemy, Feint deals 70 / 120 / 170 / 220 Magic Damage and drains 10 / 20 / 30 / 40% of a player-controlled enemy's damage to yourself for 5 seconds (0.5x for NPC units).\n\nFeint form lasts 15 seconds or until another form is summoned.\nFeint Form grants 25 / 30 / 35 / 40 Movement Speed and 4 / 8 / 12 / 16 Agility."
+  },
+  {
+   "id": "ability:Ability_ShadowBlade2:name",
+   "en": "Feint's Siphon"
+  },
+  {
+   "id": "ability:Ability_ShadowBlade3:desc",
+   "en": "Gain Clearvision in an 800 unit radius around the location on cast for 6 seconds.\n\nUpon use, summons Soul to wield the sword for 15 seconds or until another form is summoned.\n\nSoul's attacks have 550 range and do bonus Magic Damage equal to 20 / 40 / 60 / 80% of his Intelligence.\n\nGrants a bonus 5 / 10 / 15 / 20 Intelligence while in this form.\n\nYour first attack in this form within the next 5 seconds deals a bonus 8 / 16 / 24 / 32 Magic Damage and applies a 0.6 / 0.8 / 1 / 1.2 second Stun. Mana Cost of Soul's Sight is increased while in this form."
+  },
+  {
+   "id": "ability:Ability_ShadowBlade3:name",
+   "en": "Soul's Sight"
+  },
+  {
+   "id": "ability:Ability_ShadowBlade4:desc",
+   "en": "Target a hero or yourself to gain 20 / 25 / 30% of the target's primary attribute. Your primary stat then changes to the one that you gained. If Strength is your primary stat, your Max Health is reduced by 2.5 / 1.75 / 1 per point of bonus Strength granted by Essence Shift.\n\nYou will gain the primary stat of whatever form you have taken while targetting yourself.\n\nStaff of the Master: Reduces cooldown to 5 seconds and grants additional unique passives based on your primary attribute. Strength grants Cleave, Agility grants UnitWalking & Truestrike, Intelligence gives your attacks Mana Steal based on your Intelligence."
+  },
+  {
+   "id": "ability:Ability_ShadowBlade4:name",
+   "en": "Essence Shift"
+  },
+  {
+   "id": "hero:shadowblade:lore",
+   "en": "Only whispered of by those who dare to speak its name aloud. A blade forged by the daemons themselves in the pits of the abyss and tempered in the still-beating hearts of their enemies. Its tainted magic ensured that no one slain by the blade will ever find refuge in the light of Sol or the branches of the Tree of Life. Instead they will find themselves forever bound within its cold metal prison and giving shape to its infernal form. It is the Shadowblade, drinker of souls."
+  },
+  {
+   "id": "hero:shadowblade:name",
+   "en": "Shadowblade"
+  },
+  {
+   "id": "ability:Ability_Bushwack1:desc",
+   "en": "Fire a quick shot at an enemy unit, dealing 45 / 75 / 105 / 135 + 100% Physical Damage and applying a 75% Movement Speed Slow for 1.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Bushwack1:name",
+   "en": "Crippling Dart"
+  },
+  {
+   "id": "ability:Ability_Bushwack2:desc",
+   "en": "Dash towards target position, granting you a 3 seconds buff. During that duration, if an enemy unit is attacked, get Sight of it for 3 seconds.\n\nAttacks reduce the cooldown of this ability by 3 seconds."
+  },
+  {
+   "id": "ability:Ability_Bushwack2:name",
+   "en": "Side Step"
+  },
+  {
+   "id": "ability:Ability_Bushwack3:desc",
+   "en": "Grants your next attack a 1.2 / 1.3 / 1.4 / 1.5x Critical Strike and applies 1 / 1 / 2 / 3 (1 / 1 / 2 / 2 for enemy heroes) charges of Jungle Toxin's DoT debuff to other enemies within 300 radius of the target.\n\nUsing Side Step resets the cooldown."
+  },
+  {
+   "id": "ability:Ability_Bushwack3:name",
+   "en": "Spiked Dart"
+  },
+  {
+   "id": "ability:Ability_Bushwack4:desc",
+   "en": "Applies Jungle Toxin to non-boss enemies for 2.5 seconds whenever you attack or use Crippling Dart. Stacks up to 20 times.\n\nJungle Toxin Reveals the target and deals 6 / 10 / 14 Physical Damage per second, and steals 10 / 15 / 20 Attack Speed per charge.\n\nMax Attack Speed Slow of 50 on enemies. Max bonus Attack Speed bonus of 200 / 300 / 400 on you. Attack speed buff resets if another target is hit.\n\nStaff of the Master: No longer loses bonus Attack Speed when switching attack targets. Also Sights the target."
+  },
+  {
+   "id": "ability:Ability_Bushwack4:name",
+   "en": "Jungle Toxin"
+  },
+  {
+   "id": "hero:bushwack:lore",
+   "en": "In the northeast reaches of the Rulian Marsh exist a tribe that have fought hard for a place to call their own. However there are those who leave the marsh, sometimes by choice, but most times by force. Bushwack is a hunter that has been living on his own for years. Ostracized from his tribe at a young age for tampering with the technology of an abandoned Dwarven village. Considered to be bad voodoo by the tribal elders, such interactions with the strange machinery was not only forbidden but punishable by exile. Bushwack pleaded with the elders saying that it is foolish to not use the power of one of their greatest foes, but his pleas fell on deaf ears. So he parted ways with his people in order to pursue his passions. Now he is one of the most feared hunters of the southern parts of Death's Cradle, using his troll cunning and dwarven ingenuity, to eliminate foes from great distances. Even though he works alone he is steadfast in the protection of his home and has aligned himself with the Helbourne who are also enemies of the Dwarves. Meeting the Electrician and Dr. Repulsor cemented his belief that the only way for his people to survive in these changing times is through harnessing technology, and leaving the voodoo behind."
+  },
+  {
+   "id": "hero:bushwack:name",
+   "en": "Bushwack"
+  },
+  {
+   "id": "ability:Ability_Geomancer1:desc",
+   "en": "Charge in target direction underground, exploding back to the surface after 1250 distance or when activated again.\n\nWhen surfacing, deal 80 / 140 / 200 / 260 Magic Damage and stun nearby enemies for 1.4 / 1.6 / 1.8 / 2 seconds."
+  },
+  {
+   "id": "ability:Ability_Geomancer1:name",
+   "en": "Dig"
+  },
+  {
+   "id": "ability:Ability_Geomancer2:desc",
+   "en": "Launch a wave of grounded energy in a targeted vector, dealing 65 / 85 / 105 / 125 Magic Damage on impact and applying Earth's Grasp to units hit for 2 / 3 / 4 / 5 seconds.\n\nEarth's Grasp deals 35 / 40 / 45 / 50 Magic Damage every second and Sights & Reveals the target. The Magic Damage dealt is reduced by 50% if the target is moving."
+  },
+  {
+   "id": "ability:Ability_Geomancer2:name",
+   "en": "Earth's Grasp"
+  },
+  {
+   "id": "ability:Ability_Geomancer3:desc",
+   "en": "Burrow for up to 30 seconds, becoming invisible and gaining 5 / 10 / 15 / 20 Movement Speed, as well as the ability to sense enemies within 1200 / 1800 / 2400 / 3000 radius every 2 seconds.\n\nWhile burrowed, you have Melee attack range, have your sight range greatly reduced to 425 units, and are revealed if there are enemies within 400 radius. Can unburrow early by activating this skill again."
+  },
+  {
+   "id": "ability:Ability_Geomancer3:name",
+   "en": "Geo Stalk"
+  },
+  {
+   "id": "ability:Ability_Geomancer4:desc",
+   "en": "Create a rapidly growing crystal field that explodes after 2.5 seconds, dealing 300 / 450 / 600 Magic Damage and stunning enemies for 2 / 2.5 / 3 seconds.\n\nStaff of the Master: Creates an additional field in the area dealing 100 / 120 / 140 Magic Damage and applying a 50% Movement Speed Slow to enemies in a 600 radius. Also slows enemy Movement Speed by 35% while the field is growing."
+  },
+  {
+   "id": "ability:Ability_Geomancer4:name",
+   "en": "Crystal Field"
+  }
+ ],
+ "count": 114,
+ "chars": 17768
+}

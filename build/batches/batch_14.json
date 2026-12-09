@@ -1,0 +1,891 @@
+{
+ "batch": 14,
+ "segments": [
+  {
+   "id": "item:Item_LoggersHatchet:desc",
+   "en": "Contains a Creep Damage Modifier which does not stack.\n\nDoes not refund any gold when sold.\n\nDoes not increase the damage from splash/cleave."
+  },
+  {
+   "id": "item:Item_LoggersHatchet:flavor",
+   "en": "Grants bonus damage against creeps. Can be thrown at creeps and trees."
+  },
+  {
+   "id": "item:Item_LoggersHatchet:name",
+   "en": "Logger's Hatchet"
+  },
+  {
+   "id": "itemtip:Item_LoggersHatchet:1588",
+   "en": "Destroys target tree or deals your Attack Damage to an enemy creep, gadget or ward.\n\nCooldown is reduced to 20 seconds if targeting a tree, gadget or ward."
+  },
+  {
+   "id": "item:Item_MysticVestments:flavor",
+   "en": "Spun with infinite patience by the deft fingers of Beast weavers, Mystic Vestments are as much a symbol of faith as they are a practical defense. Nevertheless, because each thread is blessed with prayers for protection-and coated with special oils known only to Beast shamans-these thin shirts are often prized by warriors seeking magical defense."
+  },
+  {
+   "id": "item:Item_MysticVestments:name",
+   "en": "Mystic Vestments"
+  },
+  {
+   "id": "itemtip:Item_MysticVestments:1642",
+   "en": "+5 Magic Armor"
+  },
+  {
+   "id": "item:Item_Genjuro:desc",
+   "en": "Consumes a charge on use. Gains a charge every 16 seconds unless in use, up to 2 charges.\n\nCannot be dropped (but can be sold)."
+  },
+  {
+   "id": "item:Item_Genjuro:flavor",
+   "en": "This mystical blade was crafted by a master assassin. It seems to whisper at you."
+  },
+  {
+   "id": "item:Item_Genjuro:name",
+   "en": "Genjuro"
+  },
+  {
+   "id": "itemtip:Item_Genjuro:1435",
+   "en": "Use to grant stealth. Holds 2 charges. Attacking out of stealth grants bonus damage and slow."
+  },
+  {
+   "id": "itemtip:Item_Genjuro:1436",
+   "en": "Applies Master Assassin's Stealth to self for 11 seconds."
+  },
+  {
+   "id": "itemtip:Item_Genjuro:1437",
+   "en": "+30 Agility"
+  },
+  {
+   "id": "item:Item_HelmOfTheVictim:flavor",
+   "en": "Legend tells of a circle of Hell where heroes are subjected to the cruelest of tortures. These victims are fitted with helmets that protect them from fatal injury and restore their bodies to Health so that their torment can continue without the release of death. Such is the explanation for Helms of the Victim, brought to Newerth by the Hellbourne."
+  },
+  {
+   "id": "item:Item_HelmOfTheVictim:name",
+   "en": "Helm of the Victim"
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheVictim:1501",
+   "en": "+5 Armor"
+  },
+  {
+   "id": "item:Item_MarkOfTheNovice:flavor",
+   "en": "For decades, wandering hedge-wizards and conjurers would leave a Mark of the Novice in the crib of a child whose star-signs portended a life spent in the study of &#34;magic&#34;--those natural forces incomprehensible to common folk. Of little practical worth, these trinkets nevertheless help sharpen the intellect and prepare one for the paths of power."
+  },
+  {
+   "id": "item:Item_MarkOfTheNovice:name",
+   "en": "Mark of the Novice"
+  },
+  {
+   "id": "item:Item_SpikedBola:flavor",
+   "en": "Cast to Disarm an enemy."
+  },
+  {
+   "id": "item:Item_SpikedBola:name",
+   "en": "Spiked Bola"
+  },
+  {
+   "id": "itemtip:Item_SpikedBola:1835",
+   "en": "On use, deals 200 Physical Damage and Disarms the target for 3.5 seconds.\n\nSpiked Bola's active effect bypasses Magic Immunity. Purging Spiked Bola's debuff will result in reducing its current duration by 50% and making that state unpurgeable.\n\nCannot be used on a target that has been affected by Spiked Bola within the last 9 seconds."
+  },
+  {
+   "id": "item:Item_Firebrand:flavor",
+   "en": "Slash is an assassin's dagger that gives one the agility and attacking speed to inflict quick, accurate blows, and the Movement Speed to escape afterwards. Despite these helpful traits, the weapon itself inflicts little damage, and is perhaps most effective as a charm."
+  },
+  {
+   "id": "item:Item_Firebrand:name",
+   "en": "Firebrand"
+  },
+  {
+   "id": "itemtip:Item_Firebrand:1377",
+   "en": "Firebrand Modifier\nBoosts your agility, movement speed, and attack speed."
+  },
+  {
+   "id": "itemtip:Item_Firebrand:1378",
+   "en": "+16 Agility"
+  },
+  {
+   "id": "item:Item_Soultrap:desc",
+   "en": "When an enemy hero dies within 1000 radius of you, Soultrap gains a charge.\n\nEach use consumes 1 charge. This item does not get negated by Null Stone."
+  },
+  {
+   "id": "item:Item_Soultrap:name",
+   "en": "Soultrap"
+  },
+  {
+   "id": "itemtip:Item_Soultrap:1824",
+   "en": "Target an ally (or self) to heal them for 400 Health over 10 seconds. Taking damage from enemies except for Lane Creeps dispels the effect.\n\nTarget an enemy to deal 200 Magic Damage over 10 seconds."
+  },
+  {
+   "id": "item:Item_BehemothsHeart:desc",
+   "en": "This item's Health Regeneration bonus does not stack with itself."
+  },
+  {
+   "id": "item:Item_BehemothsHeart:flavor",
+   "en": "Torn from a Behemoth moments before its death, a Behemoth's Heart provides some of the incredible strength, Health, and recovery of the creature of which it was once a part."
+  },
+  {
+   "id": "item:Item_BehemothsHeart:name",
+   "en": "Behemoth's Heart"
+  },
+  {
+   "id": "itemtip:Item_BehemothsHeart:1220",
+   "en": "Adds high Health and Strength. Adds Health regen based on your max Health."
+  },
+  {
+   "id": "itemtip:Item_BehemothsHeart:1221",
+   "en": "+35 Strength"
+  },
+  {
+   "id": "itemtip:Item_BehemothsHeart:1222",
+   "en": "+350 Max Health"
+  },
+  {
+   "id": "item:Item_SoulscreamRing:flavor",
+   "en": "Forged from spirits torn untimely from their bodies, Soulscream Rings are both a blessing and curse. Anyone depraved enough to wear one gains some portion of the abilities and powers of the souls bound within, but must endure the endless shrieking of those victims. Of course, such howling leaves one especially alert and quick on his feet."
+  },
+  {
+   "id": "item:Item_SoulscreamRing:name",
+   "en": "Soulscream Ring"
+  },
+  {
+   "id": "item:Item_ProtectiveTalisman:flavor",
+   "en": "A talisman that seemingly activates with spell damage."
+  },
+  {
+   "id": "item:Item_ProtectiveTalisman:name",
+   "en": "Protective Talisman"
+  },
+  {
+   "id": "itemtip:Item_ProtectiveTalisman:1722",
+   "en": "80% chance to block hero damage.Sustain Spell damage taken. 0.5 Mana Regen"
+  },
+  {
+   "id": "itemtip:Item_ProtectiveTalisman:1723",
+   "en": "Gives a 80% chance to block 20 Damage when attacked by a hero if wielder is a Melee Hero. Only 10 damage is blocked for Ranged Heroes.\n\nThe chance to block damage is 50% when attacked by non-hero targets."
+  },
+  {
+   "id": "item:Item_ShrunkenHead:flavor",
+   "en": "A grim relic of the war between the Beast Horde and the Legion of Man, Shrunken Heads bestow the strength of the dead warrior from which they were carved, and protect against hostile enchantments."
+  },
+  {
+   "id": "item:Item_ShrunkenHead:name",
+   "en": "Shrunken Head"
+  },
+  {
+   "id": "itemtip:Item_ShrunkenHead:1804",
+   "en": "Activation Modifier Activate to temporarily grant complete immunity to Magic."
+  },
+  {
+   "id": "itemtip:Item_ShrunkenHead:1805",
+   "en": "Dispels debuffs and grants Magic Immunity to self for 7 seconds."
+  },
+  {
+   "id": "item:Item_FortifiedBracer:flavor",
+   "en": "The Builders of the Legion of Man spent years perfecting Fortified Bracelets for the laboring folk of Newerth. These wristbands give strength, as well as a dash of agility and quick wits: exactly what a worker needs to complete the arduous tasks set before him. Warriors, however, often commandeer these relics for themselves."
+  },
+  {
+   "id": "item:Item_FortifiedBracer:name",
+   "en": "Fortified Bracer"
+  },
+  {
+   "id": "item:Item_Lightbrand:desc",
+   "en": "Searing: Non-DoT Damage dealt applies a stacking 9 Magic Damage per second for 3 seconds (max of 2 stacks).\n\nThis item contains a Searing Modifier and a Magic Lifesteal Modifier, which do not stack."
+  },
+  {
+   "id": "item:Item_Lightbrand:flavor",
+   "en": "Searing, Magic Lifesteal Modifier\nApplies stacking Magic DoT on attacks"
+  },
+  {
+   "id": "item:Item_Lightbrand:name",
+   "en": "Lightbrand"
+  },
+  {
+   "id": "itemtip:Item_Lightbrand:1583",
+   "en": "6% non-DoT Magic Lifesteal (2% vs. non-hero units)"
+  },
+  {
+   "id": "itemtip:Item_Lightbrand:1584",
+   "en": "+1.5 Mana/s"
+  },
+  {
+   "id": "item:Item_TabletOfCommand:flavor",
+   "en": "Cast on a player-controlled unit to push it in the direction it's facing. Interrupts channeling."
+  },
+  {
+   "id": "item:Item_TabletOfCommand:name",
+   "en": "Tablet of Command"
+  },
+  {
+   "id": "itemtip:Item_TabletOfCommand:1873",
+   "en": "Pushes target player-controlled unit 500 units in the direction it is facing. Interrupts channeling.\n\nCannot be cast on immobilized or restrained targets. Destroys trees within 100 radius of the target while it is being pushed."
+  },
+  {
+   "id": "item:Item_PretendersCrown:flavor",
+   "en": "During the Time of Strife, when dozens of petty warlords aspired to dominion over humanity, many falsely proclaimed themselves king. Each Pretender's Crown--and there are many--gives a modest boost to the wearer's abilities, at the price of seeming slightly ridiculous."
+  },
+  {
+   "id": "item:Item_PretendersCrown:name",
+   "en": "Pretender's Crown"
+  },
+  {
+   "id": "itemtip:Item_PretendersCrown:1717",
+   "en": "+2 Strength"
+  },
+  {
+   "id": "itemtip:Item_PretendersCrown:1718",
+   "en": "+2 Agility"
+  },
+  {
+   "id": "itemtip:Item_PretendersCrown:1719",
+   "en": "+2 Intelligence"
+  },
+  {
+   "id": "item:Item_BarrierIdol:flavor",
+   "en": "Magic Armor, Stun & Debuff Resistance Modifier\nCast to shield allies in a magic-absorbing barrier."
+  },
+  {
+   "id": "item:Item_BarrierIdol:name",
+   "en": "Barrier Idol"
+  },
+  {
+   "id": "itemtip:Item_BarrierIdol:1211",
+   "en": "Applies Barrier to targets in radius for 10 seconds. Non-hero units receive a shield with 2x the duration and magnitude.\n\nBarrier cannot affect a unit more than once every 50 seconds."
+  },
+  {
+   "id": "itemtip:Item_BarrierIdol:1212",
+   "en": "+12 Health/s"
+  },
+  {
+   "id": "itemtip:Item_BarrierIdol:1213",
+   "en": "+200 Max Health"
+  },
+  {
+   "id": "item:Item_Bottle:desc",
+   "en": "Depletes upon use. Must be filled at the Well or by picking up Runes."
+  },
+  {
+   "id": "item:Item_Bottle:flavor",
+   "en": "A simple empty bottle that can be filled with healing water or magical runes."
+  },
+  {
+   "id": "item:Item_Bottle:name",
+   "en": "Bottle (3/3)"
+  },
+  {
+   "id": "itemtip:Item_Bottle:1249",
+   "en": "Restores Health and Mana over 3 seconds. Recharges at the Well and holds Runes."
+  },
+  {
+   "id": "itemtip:Item_Bottle:1250",
+   "en": "Restores 135 Health and 80 Mana on self over 3 seconds. Dispels upon taking damage."
+  },
+  {
+   "id": "item:Item_DuckBoots:flavor",
+   "en": "Little humor has survived in these bleak times, but goofy, quacking Duck Boots provide laughter from time to time. First created by a Beast shaman indignant at a haughty human warrior's demand for &#34;shoes that will make me agile,&#34; these boots barely do what was requested--at the price of much dignity."
+  },
+  {
+   "id": "item:Item_DuckBoots:name",
+   "en": "Duck Boots"
+  },
+  {
+   "id": "item:Item_IronBuckler:flavor",
+   "en": "A simple shield forged by human blacksmiths for rank-and-file soldiers, Iron Bucklers are too small to protect a warrior from all or even most attacks. Nevertheless, their ease of use and low cost assures that they can be found on most battlefields, often among the dead."
+  },
+  {
+   "id": "item:Item_IronBuckler:name",
+   "en": "Iron Buckler"
+  },
+  {
+   "id": "itemtip:Item_IronBuckler:1548",
+   "en": "+20 Deflection"
+  },
+  {
+   "id": "itemtip:Item_IronBuckler:1549",
+   "en": "+50% Deflection Chance"
+  },
+  {
+   "id": "item:Item_PlatedGreaves:desc",
+   "en": "Shares cooldown with Shield of the Five."
+  },
+  {
+   "id": "item:Item_PlatedGreaves:flavor",
+   "en": "Movement Modifier\n55 Movement Speed. Use to grant Armor to allies."
+  },
+  {
+   "id": "item:Item_PlatedGreaves:name",
+   "en": "Plated Greaves"
+  },
+  {
+   "id": "itemtip:Item_PlatedGreaves:1701",
+   "en": "Grants +1 Armor to allied heroes/structures and applies Plated to allied non-hero units in radius for 30 seconds.\n\nDoes not stack with Shield of the Five or Ultor's Heavy Helm."
+  },
+  {
+   "id": "itemtip:Item_PlatedGreaves:1702",
+   "en": "+55 Movement Speed"
+  },
+  {
+   "id": "item:Item_TomeOfElements:desc",
+   "en": "Consumable.\n\nStock: 1/2 (Initial/Max)\nRestock Time: 15/12 minutes (Initial/Ongoing)"
+  },
+  {
+   "id": "item:Item_TomeOfElements:flavor",
+   "en": "Grants Experience to its user.\n10-minute refresh time"
+  },
+  {
+   "id": "item:Item_TomeOfElements:name",
+   "en": "Tome of Elements"
+  },
+  {
+   "id": "itemtip:Item_TomeOfElements:1884",
+   "en": "Activate to grant you 300 Experience, plus 60% of the difference between your Experience and your team's average Experience if your Experience is the lower value."
+  },
+  {
+   "id": "item:Item_RefreshingOrnament:flavor",
+   "en": "An old recipe known to Beast shamans for centuries, the Refreshing Ornament is a pouch full of herbs and minerals that bestow a variety of small powers. Such is the interaction of these ingredients that even bystanders find they heal more quickly when nearby."
+  },
+  {
+   "id": "item:Item_RefreshingOrnament:name",
+   "en": "Refreshing Ornament"
+  },
+  {
+   "id": "itemtip:Item_RefreshingOrnament:1741",
+   "en": "Grants a Health Regeneration aura."
+  },
+  {
+   "id": "item:Item_BlessedOrb:flavor",
+   "en": "A living, seething bundle of energy created by the interaction of four attuned glowstones, a Blessed Orb is one of the most powerful uses of Ancient technology. These mighty devices significantly improve all attributes, making a mighty hero of any who has one."
+  },
+  {
+   "id": "item:Item_BlessedOrb:name",
+   "en": "Blessed Orb"
+  },
+  {
+   "id": "itemtip:Item_BlessedOrb:1229",
+   "en": "+10 Strength"
+  },
+  {
+   "id": "itemtip:Item_BlessedOrb:1230",
+   "en": "+10 Agility"
+  },
+  {
+   "id": "itemtip:Item_BlessedOrb:1231",
+   "en": "+10 Intelligence"
+  },
+  {
+   "id": "item:Item_Brutalizer:flavor",
+   "en": "Favored by the most primal Beast warriors, Brutalizers are simple, spiked clubs used to bash an opponent into submission. They strengthen the wielder and inflict significant damage, occasionally knocking a foe senseless."
+  },
+  {
+   "id": "item:Item_Brutalizer:name",
+   "en": "Brutalizer"
+  },
+  {
+   "id": "itemtip:Item_Brutalizer:1267",
+   "en": "Bash Modifier\nGrants a chance to Stun your target on attack."
+  },
+  {
+   "id": "itemtip:Item_Brutalizer:1268",
+   "en": "+35 Attack Damage"
+  },
+  {
+   "id": "item:Item_Arcana:flavor",
+   "en": "Glistening with its own magical power, a Great Arcana staff is a favored weapon for many sorcerers, for it enhances their intellect and hastens their recovery of mystic strength. Moreover, it strikes with great speed and lands a smarting blow."
+  },
+  {
+   "id": "item:Item_Arcana:name",
+   "en": "Arcana"
+  },
+  {
+   "id": "itemtip:Item_Arcana:1177",
+   "en": "+12 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_Arcana:1178",
+   "en": "+10 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_Arcana:1179",
+   "en": "+-50% Mana Regeneration"
+  },
+  {
+   "id": "item:Item_RestorationStone:desc",
+   "en": "Cannot be dropped (but can be sold)."
+  },
+  {
+   "id": "item:Item_RestorationStone:flavor",
+   "en": "Upon activation, resets the cooldown of all abilities and items."
+  },
+  {
+   "id": "item:Item_RestorationStone:name",
+   "en": "Restoration Stone"
+  },
+  {
+   "id": "itemtip:Item_RestorationStone:1745",
+   "en": "Resets the cooldown of all abilities and items of your owned units.\n\nThe cooldown of Restoration Stone is based on the amount of cooldown reset + 30 seconds and a maximum of 210 seconds."
+  },
+  {
+   "id": "item:Item_DancingBlade:flavor",
+   "en": "Favored by elegant killers, Dancing Blades are both deadly and fast, bestowing more agility, more attacking speed, and even a greater evasive ability on one who has mastered the technique of wielding them. Though perhaps a bit effete, these swords are highly sought after."
+  },
+  {
+   "id": "item:Item_DancingBlade:name",
+   "en": "Dancing Blade"
+  },
+  {
+   "id": "itemtip:Item_DancingBlade:1310",
+   "en": "+25 Agility"
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss2:desc",
+   "en": "Phoenix flings the chain off its wing and kicks it forward, dealing 150 Magic Damage and applying a 1.5 second Stun to enemies it hits.\n\nThe Phoenix then rears its head after a short delay, swinging the chain back to its wing and dealing the same effects to enemies hit on its return."
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss2:name",
+   "en": "Hot Chains"
+  },
+  {
+   "id": "item:Item_Madfreds_BrassKnuckles:desc",
+   "en": "Collects a charge for every hero kill or assist that you get, permanently gaining 4 bonus Attack Damage per charge, up to a max of 5 charges.\n\nAt max charges, also grants 15 Bonus Movement Speed."
+  },
+  {
+   "id": "item:Item_Madfreds_BrassKnuckles:flavor",
+   "en": "Collects damage for hero kills and assists."
+  },
+  {
+   "id": "item:Item_Madfreds_BrassKnuckles:name",
+   "en": "Madfred's Brass Knuckles"
+  },
+  {
+   "id": "itemtip:Item_Madfreds_BrassKnuckles:1599",
+   "en": "+5 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_Madfreds_BrassKnuckles:1600",
+   "en": "+4 Movement Speed"
+  },
+  {
+   "id": "item:Item_WarsteamBoots:flavor",
+   "en": "These boots align to the wielder in such a way that they empower what is strongest. Don't read the flavor unless you want to cringe."
+  },
+  {
+   "id": "item:Item_WarsteamBoots:name",
+   "en": "Warsteam Boots"
+  },
+  {
+   "id": "itemtip:Item_WarsteamBoots:1931",
+   "en": "Movement Modifier\n75 Movement Speed. Can cycle between stat bonuses."
+  },
+  {
+   "id": "itemtip:Item_WarsteamBoots:1932",
+   "en": "+20% Strength|Agility|Intelligence when changed"
+  },
+  {
+   "id": "itemtip:Item_WarsteamBoots:1933",
+   "en": "+12 Agility"
+  },
+  {
+   "id": "itemtip:Item_WarsteamBoots:1934",
+   "en": "+75 Movement Speed"
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss1:desc",
+   "en": "Phoenix launches a fireball into the sky, targeting up to 8 hero spots within 600 range and marking them on the ground.\n\nDeals 100 Magic Damage on impact and burning them for continuously increasing Magic Damage per second, until the unit makes contact with water on the ground."
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss1:name",
+   "en": "Fiery Rain"
+  },
+  {
+   "id": "item:Item_AxeOfTheMalphai:flavor",
+   "en": "Favored weapons of one particularly hulking clan of daemons, Axes of the Malphai bestow fantastic strength to those who wield them in battle. There is little more terrifying than a phalanx of smoldering foes clutching such axes as they march into battle."
+  },
+  {
+   "id": "item:Item_AxeOfTheMalphai:name",
+   "en": "Axe of the Malphai"
+  },
+  {
+   "id": "itemtip:Item_AxeOfTheMalphai:1203",
+   "en": "+25 Strength"
+  },
+  {
+   "id": "item:Item_HungrySpirit:flavor",
+   "en": "The battle-ravaged lands of Newerth are rife with the ghosts of the restless dead. Among them one can find Hungry Spirits willing to yield their life-stealing powers to anyone brave, or foolish, enough to serve as a host."
+  },
+  {
+   "id": "item:Item_HungrySpirit:name",
+   "en": "Hungry Spirit"
+  },
+  {
+   "id": "itemtip:Item_HungrySpirit:1508",
+   "en": "Lifesteal Modifier\n10% Lifesteal"
+  },
+  {
+   "id": "itemtip:Item_HungrySpirit:1509",
+   "en": "+10% Lifesteal"
+  },
+  {
+   "id": "item:Item_TwinBlades:desc",
+   "en": "When off cooldown, passively causes a secondary attack which deals 80% Damage and applies a 100% Movement Speed Slow for 0.7 seconds.\n\nEvery attack reduces cooldown by 0.5 seconds.\n\nOnly works when carried by a melee hero."
+  },
+  {
+   "id": "item:Item_TwinBlades:flavor",
+   "en": "Grants a secondary attack."
+  },
+  {
+   "id": "item:Item_TwinBlades:name",
+   "en": "Twin Blades"
+  },
+  {
+   "id": "itemtip:Item_TwinBlades:1896",
+   "en": "+100% Movement Speed"
+  },
+  {
+   "id": "item:Item_NeophytesBook:flavor",
+   "en": "Familiar recipes, helpful rituals, and a great variety of abstruse but seemingly prophetic sayings fill every Neophyte's Book, providing access to a storehouse of information that provides a boost to one's intellect and, likely, a greater boost to his pomposity."
+  },
+  {
+   "id": "item:Item_NeophytesBook:name",
+   "en": "Neophyte's Book"
+  },
+  {
+   "id": "item:Item_Marchers:flavor",
+   "en": "The reclusive inventor who devised Marchers meant to alleviate the exhaustion of campaigning armies by allowing soldiers to move significantly faster. Instead, he discovered they were forced to march for just as many hours and for longer distances."
+  },
+  {
+   "id": "item:Item_Marchers:name",
+   "en": "Marchers"
+  },
+  {
+   "id": "itemtip:Item_Marchers:1619",
+   "en": "+45 Movement Speed"
+  },
+  {
+   "id": "item:Item_Sustainer:flavor",
+   "en": "Modeled after Ancient devices described in books of lore, Sustainers feed life and energy directly into whomever wears them. Moreover, the heightened state brought on by the surging powers of the Sustainer makes warriors strike stronger blows against their foes."
+  },
+  {
+   "id": "item:Item_Sustainer:name",
+   "en": "Sustainer"
+  },
+  {
+   "id": "item:Item_HealthPotion:flavor",
+   "en": "A basic concoction of healing herbs that, over time, will help a wounded warrior recuperate."
+  },
+  {
+   "id": "item:Item_HealthPotion:name",
+   "en": "Health Potion"
+  },
+  {
+   "id": "itemtip:Item_HealthPotion:1478",
+   "en": "Use to heal target 400 Health over 10 seconds."
+  },
+  {
+   "id": "itemtip:Item_HealthPotion:1479",
+   "en": "Has no cooldown in Mid Wars.\n\nApplies Health Potion to target for 10 seconds, regenerating 400 Health over duration."
+  },
+  {
+   "id": "ability:Ability_Kongor1:desc",
+   "en": "Throws rock at target location that lands after 2 seconds. Deals [150 + 10% of target's Max Health] in Magic Damage and stuns for 2 seconds.\n\nKongor will randomly use this ability as long as he is fighting at least 1 enemy hero (20% chance every second)."
+  },
+  {
+   "id": "ability:Ability_Kongor1:name",
+   "en": "Boulder Toss"
+  },
+  {
+   "id": "item:Item_SolsBulwark:desc",
+   "en": "Applies an armor aura to nearby allies or a negative armor aura to nearby enemies based on the mode it is switched into. This aura does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_SolsBulwark:flavor",
+   "en": "Grants 2 Armor to nearby Allies or removes 3 Armor from nearby Enemies."
+  },
+  {
+   "id": "item:Item_SolsBulwark:name",
+   "en": "Sol's Bulwark"
+  },
+  {
+   "id": "item:Item_GuardianRing:flavor",
+   "en": "A simple blessing upon a barely-adorned copper ring is all that is necessary to create a Guardian Ring, which offers weak protection against attacks. An old soldiers' joke runs, &#34;Barely good for anything, but barely alive is better than dead.&#34;"
+  },
+  {
+   "id": "item:Item_GuardianRing:name",
+   "en": "Guardian Ring"
+  },
+  {
+   "id": "item:Item_Scarab:flavor",
+   "en": "Thousands of Scarabs have been uncovered in the Great Waste, left by some civilization lost beneath the shifting sands. These simple artifacts bestow a modest improvement to one's magical recovery and were no doubt used by pagan conjurers in times long past."
+  },
+  {
+   "id": "item:Item_Scarab:name",
+   "en": "Scarab"
+  },
+  {
+   "id": "ability:Ability_Kongor4:desc",
+   "en": "Grants 70% Debuff Duration Reduction, Stun Duration Reduction and Slow Resistance.\n\nThese resistances increase by 15% when Stunned, with a 20 second duration (6 second cooldown for this increase).\n\nEnemies attacking Kongor will lifesteal 50% less."
+  },
+  {
+   "id": "ability:Ability_Kongor4:name",
+   "en": "Resilience"
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss4:desc",
+   "en": "Grants 70% Debuff Duration Reduction, Stun Duration Reduction and Slow Resistance.\n\nThese resistances increase by 15% when Stunned, with a 20 second duration (6 second cooldown for this increase).\n\nEnemies attacking Phoenix will lifesteal 50% less."
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss4:name",
+   "en": "Tenacity"
+  },
+  {
+   "id": "item:Item_DevourersGauntlet:desc",
+   "en": "Collects a charge for every enemy unit or 3 charges for every enemy hero that you kill, permanently gaining 2 bonus Health per charge, up to a max of 60 charges.\n\nAt max charges, also grants extra 2 Magic Armor."
+  },
+  {
+   "id": "item:Item_DevourersGauntlet:flavor",
+   "en": "Collects health for kills."
+  },
+  {
+   "id": "item:Item_DevourersGauntlet:name",
+   "en": "Devourer's Gauntlet"
+  },
+  {
+   "id": "item:Item_ManaBattery:desc",
+   "en": "A charge is gained every time a nearby enemy casts a spell. When activated, all charges are removed."
+  },
+  {
+   "id": "item:Item_ManaBattery:flavor",
+   "en": "Absorb power from enemy spellcasts. Discharge to gain a bit of Health and Mana."
+  },
+  {
+   "id": "item:Item_ManaBattery:name",
+   "en": "Mana Battery"
+  },
+  {
+   "id": "itemtip:Item_ManaBattery:1610",
+   "en": "Restores 10 Health and 15 mana per charge. Maximum of 10 charges."
+  },
+  {
+   "id": "item:Item_LunarTear:flavor",
+   "en": "A perfectly crystallized teardrop from Luna during an eclipse."
+  },
+  {
+   "id": "item:Item_LunarTear:name",
+   "en": "Lunar Tear"
+  },
+  {
+   "id": "itemtip:Item_LunarTear:1593",
+   "en": "Restores 100 Mana to ally/self\n+0.5 Health Regeneration\nNon-stackable & non-shareable"
+  },
+  {
+   "id": "itemtip:Item_LunarTear:1594",
+   "en": "Instantly restores 100 Mana to target ally. Can be double-activated to use on self."
+  },
+  {
+   "id": "itemtip:Item_LunarTear:1595",
+   "en": "+0.5 Health/s"
+  },
+  {
+   "id": "item:Item_CrushingClaws:flavor",
+   "en": "Crushing Claws are filled with clockwork gears, sprockets, and springs that give a boost of strength to whomever wears them. Despite their role in numerous practical jokes gone awry, these gauntlets remain in widespread use in the ranks."
+  },
+  {
+   "id": "item:Item_CrushingClaws:name",
+   "en": "Crushing Claws"
+  },
+  {
+   "id": "item:Item_GeometersBane:flavor",
+   "en": "Firebrand Modifier\nActivate to dispel debuffs and create two illusions of yourself."
+  },
+  {
+   "id": "item:Item_GeometersBane:name",
+   "en": "Geometer's Bane"
+  },
+  {
+   "id": "itemtip:Item_GeometersBane:1440",
+   "en": "Dispels debuffs, disjoints projectiles, and spawns 2 illusions of yourself.\n\nIllusions deal 33% damage, take 350% damage, and last 15 seconds."
+  },
+  {
+   "id": "itemtip:Item_GeometersBane:1441",
+   "en": "+26 Agility"
+  },
+  {
+   "id": "item:Item_ImmortalPride:flavor",
+   "en": "Stun & Debuff Resistance Modifier\nActivate to greatly increase Strength and damage while draining your own Health."
+  },
+  {
+   "id": "item:Item_ImmortalPride:name",
+   "en": "Immortal Pride"
+  },
+  {
+   "id": "itemtip:Item_ImmortalPride:1527",
+   "en": "Instantly replenishes 525 Health when toggled on and applies Immortal Pride to self until toggled off."
+  },
+  {
+   "id": "itemtip:Item_ImmortalPride:1528",
+   "en": "+6 Armor"
+  },
+  {
+   "id": "itemtip:Item_ImmortalPride:1529",
+   "en": "+10 Health/s"
+  },
+  {
+   "id": "item:Item_AbyssalSkull:desc",
+   "en": "Applies an aura to all nearby allies. This aura does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_AbyssalSkull:flavor",
+   "en": "Grants a lifesteal aura to allied units based on their Attack Range (Melee or Ranged)."
+  },
+  {
+   "id": "item:Item_AbyssalSkull:name",
+   "en": "Abyssal Skull"
+  },
+  {
+   "id": "itemtip:Item_AbyssalSkull:1147",
+   "en": "Changes aura target scheme to Ally Heroes."
+  },
+  {
+   "id": "itemtip:Item_AbyssalSkull:1148",
+   "en": "+2 Armor"
+  },
+  {
+   "id": "item:Item_JadeSpire:desc",
+   "en": "Increases the Cast Range of your Abilities & Items by 150.\n\nThese effects do not stack with themselves.\n\nCannot boost the Cast Range of Drunken Master's Stagger and Bushwack's Side Step."
+  },
+  {
+   "id": "item:Item_JadeSpire:flavor",
+   "en": "Bonus Cast Range"
+  },
+  {
+   "id": "item:Item_JadeSpire:name",
+   "en": "Jade Spire"
+  },
+  {
+   "id": "itemtip:Item_JadeSpire:1556",
+   "en": "+15% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:Item_JadeSpire:1557",
+   "en": "+300 Max Mana"
+  },
+  {
+   "id": "item:Item_GlovesOfTheSwift:flavor",
+   "en": "The most popular component in the apparel of the Gentlemen of the Night--the band of thieves that plagues Adkarna--are Gloves of the Swift. These marvels give one far quicker hands, helpful to warriors seeking faster attacks."
+  },
+  {
+   "id": "item:Item_GlovesOfTheSwift:name",
+   "en": "Gloves of the Swift"
+  },
+  {
+   "id": "item:Item_Icebrand:desc",
+   "en": "Passively applies a 20% Movement Speed Slow on attack for 3 seconds. Only slows by 10% when wielded by ranged heroes.\n\nThis item contains a Freeze Modifier which does not stack."
+  },
+  {
+   "id": "item:Item_Icebrand:flavor",
+   "en": "Freeze Modifier\nGrants a slowing attack."
+  },
+  {
+   "id": "item:Item_Icebrand:name",
+   "en": "Icebrand"
+  },
+  {
+   "id": "itemtip:Item_Icebrand:1518",
+   "en": "+20% Movement Speed"
+  },
+  {
+   "id": "ability:Ability_Kongor2:desc",
+   "en": "Slams the ground to deal Magic Damage equal to [70 + 100 x the number of times Kongor respawned this game], and slows the Movement Speed and Attack Speed of all nearby players.\n\nOnly used when 3 or more units are in melee range of Kongor."
+  },
+  {
+   "id": "ability:Ability_Kongor2:name",
+   "en": "Slam"
+  },
+  {
+   "id": "item:Item_MinorTotem:flavor",
+   "en": "A simple homage to one of the lesser woodland spirits worshipped by the beasts, Minor Totems provide a sort of general confidence that manifests itself in a slight boost to all attributes."
+  },
+  {
+   "id": "item:Item_MinorTotem:name",
+   "en": "Minor Totem"
+  },
+  {
+   "id": "itemtip:Item_MinorTotem:1631",
+   "en": "+1 Strength"
+  },
+  {
+   "id": "itemtip:Item_MinorTotem:1632",
+   "en": "+1 Agility"
+  },
+  {
+   "id": "itemtip:Item_MinorTotem:1633",
+   "en": "+1 Intelligence"
+  },
+  {
+   "id": "item:Item_InquisitorsFlail:flavor",
+   "en": "Magic Armor Modifier\n7 Magic Armor"
+  },
+  {
+   "id": "item:Item_InquisitorsFlail:name",
+   "en": "Inquisitor's Flail"
+  },
+  {
+   "id": "itemtip:Item_InquisitorsFlail:1532",
+   "en": "Upon taking an instance of a 60+ Spell Damage from an enemy: if the target is not Magic Immune, smite them to deal 150 Magic Damage and Silence them for 1.5 seconds."
+  },
+  {
+   "id": "itemtip:Item_InquisitorsFlail:1533",
+   "en": "+7 Magic Armor"
+  },
+  {
+   "id": "item:Item_ArmorOfTheMadMage:desc",
+   "en": "Passively applies an aura to nearby enemies."
+  },
+  {
+   "id": "item:Item_ArmorOfTheMadMage:flavor",
+   "en": "-Magic Armor Aura\nActive: gain temporary Armor"
+  },
+  {
+   "id": "item:Item_ArmorOfTheMadMage:name",
+   "en": "Armor of the Mad Mage"
+  },
+  {
+   "id": "itemtip:Item_ArmorOfTheMadMage:1183",
+   "en": "Activate to dispel Debuffs on self and gain 20 Armor that tapers off over 6 seconds."
+  },
+  {
+   "id": "itemtip:Item_ArmorOfTheMadMage:1184",
+   "en": "+20 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_ArmorOfTheMadMage:1185",
+   "en": "+8 Armor"
+  },
+  {
+   "id": "itemtip:Item_ArmorOfTheMadMage:1186",
+   "en": "+8 Health/s"
+  },
+  {
+   "id": "item:Item_ManaPotion:flavor",
+   "en": "A simple alchemist's nostrum that replenishes magic energy over a period of time."
+  },
+  {
+   "id": "item:Item_ManaPotion:name",
+   "en": "Mana Potion"
+  },
+  {
+   "id": "itemtip:Item_ManaPotion:1613",
+   "en": "Use to regenerate target's Mana by 125 over 20 seconds."
+  },
+  {
+   "id": "itemtip:Item_ManaPotion:1614",
+   "en": "Applies Mana Potion to target for 20 seconds, restoring 125 Mana over duration."
+  },
+  {
+   "id": "item:Item_SandScepter:flavor",
+   "en": "Immobilizes enemies & dispels"
+  },
+  {
+   "id": "item:Item_SandScepter:name",
+   "en": "Sand Scepter"
+  }
+ ],
+ "count": 221,
+ "chars": 17842
+}

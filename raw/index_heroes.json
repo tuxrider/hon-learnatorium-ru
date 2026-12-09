@@ -1,0 +1,674 @@
+[
+ {
+  "kind": "heroes",
+  "slug": "accursed",
+  "name": "Accursed",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/342/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "aluna",
+  "name": "Aluna",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/365/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "amun-ra",
+  "name": "Amun-Ra",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/391/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "andromeda",
+  "name": "Andromeda",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/410/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "arachna",
+  "name": "Arachna",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/431/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "armadon",
+  "name": "Armadon",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/446/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "artesia",
+  "name": "Artesia",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4297/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "behemoth",
+  "name": "Behemoth",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/464/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "berzerker",
+  "name": "Berzerker",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4141/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "blacksmith",
+  "name": "Blacksmith",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/480/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "blood-hunter",
+  "name": "Blood Hunter",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/493/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "bombardier",
+  "name": "Bombardier",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3209/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "bubbles",
+  "name": "Bubbles",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/508/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "bushwack",
+  "name": "Bushwack",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3946/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "chronos",
+  "name": "Chronos",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/555/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "corrupted-disciple",
+  "name": "Corrupted Disciple",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/578/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "cthulhuphant",
+  "name": "Cthulhuphant",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3858/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "dampeer",
+  "name": "Dampeer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3766/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "deadwood",
+  "name": "Deadwood",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3661/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "defiler",
+  "name": "Defiler",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/599/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "demented-shaman",
+  "name": "Demented Shaman",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/618/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "devourer",
+  "name": "Devourer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/641/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "doctor-repulsor",
+  "name": "Doctor Repulsor",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/660/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "drunken-master",
+  "name": "Drunken Master",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/684/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "electrician",
+  "name": "Electrician",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/700/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "ellonia",
+  "name": "Ellonia",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/721/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "emerald-warden",
+  "name": "Emerald Warden",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3880/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "empath",
+  "name": "Empath",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/741/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "engineer",
+  "name": "Engineer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3588/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "fayde",
+  "name": "Fayde",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/765/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "flint-beastwood",
+  "name": "Flint Beastwood",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/784/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "flux",
+  "name": "Flux",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/805/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "forsaken-archer",
+  "name": "Forsaken Archer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/830/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "gauntlet",
+  "name": "Gauntlet",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/860/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "gemini",
+  "name": "Gemini",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/938/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "geomancer",
+  "name": "Geomancer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/963/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "glacius",
+  "name": "Glacius",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/982/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "gravekeeper",
+  "name": "Gravekeeper",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4227/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "gunblade",
+  "name": "Gunblade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3121/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "hammerstorm",
+  "name": "Hammerstorm",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1025/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "hellbringer",
+  "name": "Hellbringer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1052/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "jeraziah",
+  "name": "Jeraziah",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1077/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "kane",
+  "name": "Kane",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4100/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "keeper-of-the-forest",
+  "name": "Keeper of the Forest",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1098/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "kinesis",
+  "name": "Kinesis",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3797/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "king-klout",
+  "name": "King Klout",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3149/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "klanx",
+  "name": "Klanx",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4264/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "kraken",
+  "name": "Kraken",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1156/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "legionnaire",
+  "name": "Legionnaire",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1174/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "lodestone",
+  "name": "Lodestone",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1195/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "lord-salforis",
+  "name": "Lord Salforis",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3963/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "magebane",
+  "name": "Magebane",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1227/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "magmus",
+  "name": "Magmus",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1247/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "maliken",
+  "name": "Maliken",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1264/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "martyr",
+  "name": "Martyr",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1281/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "master-of-arms",
+  "name": "Master Of Arms",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3681/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "midas",
+  "name": "Midas",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1310/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "monarch",
+  "name": "Monarch",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1339/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "monkey-king",
+  "name": "Monkey King",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1371/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "moon-queen",
+  "name": "Moon Queen",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1380/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "moraxus",
+  "name": "Moraxus",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1394/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "myrmidon",
+  "name": "Myrmidon",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1417/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "night-hound",
+  "name": "Night Hound",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3159/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "nomad",
+  "name": "Nomad",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3266/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "nymphora",
+  "name": "Nymphora",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1436/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "ophelia",
+  "name": "Ophelia",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1451/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "pandamonium",
+  "name": "Pandamonium",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1477/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "parasite",
+  "name": "Parasite",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4165/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "pearl",
+  "name": "Pearl",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1504/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "pebbles",
+  "name": "Pebbles",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1526/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "pestilence",
+  "name": "Pestilence",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1542/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "pharaoh",
+  "name": "Pharaoh",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1570/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "plague-rider",
+  "name": "Plague Rider",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1589/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "pollywog-priest",
+  "name": "Pollywog Priest",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1603/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "predator",
+  "name": "Predator",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3227/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "prisoner-945",
+  "name": "Prisoner 945",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4041/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "prophet",
+  "name": "Prophet",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1631/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "puppet-master",
+  "name": "Puppet Master",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1653/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "pyromancer",
+  "name": "Pyromancer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1668/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "rampage",
+  "name": "Rampage",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1701/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "ravenor",
+  "name": "Ravenor",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3739/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "revenant",
+  "name": "Revenant",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3720/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "rhapsody",
+  "name": "Rhapsody",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1721/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "riftwalker",
+  "name": "Riftwalker",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1743/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "riptide",
+  "name": "Riptide",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3835/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "sand-wraith",
+  "name": "Sand Wraith",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1778/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "scout",
+  "name": "Scout",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1800/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "shadowblade",
+  "name": "Shadowblade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3923/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "silhouette",
+  "name": "Silhouette",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1832/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "sir-benzington",
+  "name": "Sir Benzington",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1851/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "slither",
+  "name": "Slither",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1868/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "solstice",
+  "name": "Solstice",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1918/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "soul-reaper",
+  "name": "Soul Reaper",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1952/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "soulstealer",
+  "name": "Soulstealer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1935/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "succubus",
+  "name": "Succubus",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4117/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "swiftblade",
+  "name": "Swiftblade",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1975/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "tarot",
+  "name": "Tarot",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4043/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "tempest",
+  "name": "Tempest",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1998/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "the-chipper",
+  "name": "The Chipper",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/532/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "the-dark-lady",
+  "name": "The Dark Lady",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/3994/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "the-gladiator",
+  "name": "The Gladiator",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1010/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "the-madman",
+  "name": "The Madman",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/1212/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "thunderbringer",
+  "name": "Thunderbringer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2013/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "torturer",
+  "name": "Torturer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2028/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "tundra",
+  "name": "Tundra",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2067/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "valkyrie",
+  "name": "Valkyrie",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2087/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "vindicator",
+  "name": "Vindicator",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2103/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "voodoo-jester",
+  "name": "Voodoo Jester",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2123/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "war-beast",
+  "name": "War Beast",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2138/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "witch-slayer",
+  "name": "Witch Slayer",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2152/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "wretched-hag",
+  "name": "Wretched Hag",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2164/icon.webp"
+ },
+ {
+  "kind": "heroes",
+  "slug": "zephyr",
+  "name": "Zephyr",
+  "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/2184/icon.webp"
+ }
+]
