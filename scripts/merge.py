@@ -23,10 +23,24 @@ TEAM = {"Legion": "Legion", "Hellbourne": "Hellbourne"}
 g = json.loads((RAW / "gamedata.json").read_text(encoding="utf-8"))
 hero_pages = json.loads((RAW / "hero_pages.json").read_text(encoding="utf-8"))
 item_pages = json.loads((RAW / "item_pages.json").read_text(encoding="utf-8"))
+index_items = json.loads((RAW / "index_items.json").read_text(encoding="utf-8"))
 
 heroes_by_name = {h["name"]: h for h in g["heroes"]}
 abilities_by_name = {a["name"]: a for a in g["abilities"]}
 items_by_name = {i["name"]: i for i in g["items"]}
+items_by_id = {i["id"]: i for i in g["items"]}
+
+# Страницы обучения отдают иконку предмета с его игровым id в URL
+# (.../items/3451/icon.webp). Это надёжнее совпадения по названию: у реликвий
+# Жар-птицы translatedName содержит уровень ("Brimstone Plate\n^vTier II^*")
+# и по имени страницы (без уровня) они не находились.
+idx_item_id = {}
+idx_icon = {}
+for _x in index_items:
+    _m = re.search(r"/items/(\d+)/", _x.get("icon") or "")
+    if _m and _x.get("slug"):
+        idx_item_id[_x["slug"]] = int(_m.group(1))
+        idx_icon[_x["slug"]] = _x["icon"]
 strings = g["strings"]
 item_cats = g["itemCategories"]
 
@@ -166,11 +180,18 @@ for slug, p in sorted(hero_pages.items(), key=lambda kv: kv[1]["name"].lower()):
 items = []
 listed = set(item_pages)
 for slug, p in sorted(item_pages.items(), key=lambda kv: kv[1]["name"].lower()):
-    gi = items_by_name.get(f"Item_{re.sub(r'[^A-Za-z0-9]', '', slug).title()}")
+    gi = items_by_id.get(idx_item_id.get(slug, -1))
+    if gi is None:
+        gi = items_by_name.get(f"Item_{re.sub(r'[^A-Za-z0-9]', '', slug).title()}")
     if gi is None:
         cand = [i for i in g["items"] if i["translatedName"].lower() == p["name"].lower()]
         gi = cand[0] if cand else None
     key = gi["name"] if gi else None
+    tier = None
+    if gi:
+        tn = (gi.get("translatedName") or "").replace("^v", " ").replace("^*", " ")
+        mt = re.search(r"Tier\s+(IV|III|II|I)\b", tn)
+        tier = mt.group(1) if mt else None
     full = expand(strings.get(f"{key}_description", "")) if key else ""
     flavor = expand(strings.get(f"{key}_shop_flavor", "")) if key else ""
     simple = expand(strings.get(f"{key}_description_simple", "")) if key else ""
@@ -218,7 +239,8 @@ for slug, p in sorted(item_pages.items(), key=lambda kv: kv[1]["name"].lower()):
                 if gi and gi.get("maxStock") is not None
                 else None
             ),
-            "icon": icon(gi.get("icon")) if gi else None,
+            "icon": (icon(gi.get("icon")) if gi else None) or idx_icon.get(slug),
+            "tier": tier,
             "listed": True,
         }
     )
@@ -298,12 +320,21 @@ seen: dict[str, str] = {}      # text -> id
 
 
 def add(seg_id: str, text: str, kind: str) -> None:
+    """Сегмент текста. Один текст = один сегмент (переvod переиспользуется).
+    Если под тем же id уже лежит ДРУГОЙ текст (в игре служебные имена вроде
+    Ability_AttributeBoost носят несколько способностей), второму создаётся
+    собственный id — иначе генератор подставит перевод чужой записи."""
     t = (text or "").strip()
     if len(t) < 2:
         return
     key = norm(t)
     if key in seen:
         return
+    if seg_id in segments and norm(segments[seg_id]) != key:
+        n = 2
+        while f"{seg_id}#{n}" in segments:
+            n += 1
+        seg_id = f"{seg_id}#{n}"
     seen[key] = seg_id
     segments[seg_id] = t
 
@@ -329,13 +360,15 @@ for it in items:
         add(f"item:{it['game_name']}:desc", it["description_en"], "desc")
     if it["flavor_en"] and norm(it["flavor_en"]) != norm(it["description_en"]):
         add(f"item:{it['game_name']}:flavor", it["flavor_en"], "flavor")
-    for s in it["tooltip_sections"]:
+    for si, s in enumerate(it["tooltip_sections"]):
         if s["heading"]:
             headings.add(s["heading"])
-        for l in s["lines"]:
+        for li, l in enumerate(s["lines"]):
             if "activation" in l["class"]:
                 continue
-            add(f"itemtip:{it['game_name']}:{len(segments)}", l["text"], "desc")
+            # id строки — позиция в подсказке, а не счётчик сегментов: иначе любой
+            # новый сегмент сдвигает все остальные id и обнуляет переводы
+            add(f"itemtip:{it['game_name']}:{si}.{li}", l["text"], "desc")
 
 for a in extra_abilities:
     add(f"ability:{a['game_name']}:name", a["name_en"], "name")

@@ -25,7 +25,7 @@ The Benevolent and Merciful King Klout began his epic journey as the leader of a
 
 ### Q — Бросок гоблина (Goblin Toss)
 
-<img src="../../images/abilities/3123_pet_normal.webp" alt="Goblin Toss" loading="lazy" width="80">
+<img src="../../images/ui/icon.webp" alt="Goblin Toss" loading="lazy" width="80">
 
 Получите до 7 прислужников, которые следуют за вами, получая по 1 каждые 6 секунд.
 

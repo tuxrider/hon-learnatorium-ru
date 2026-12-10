@@ -2,142 +2,6 @@
  "batch": 11,
  "segments": [
   {
-   "id": "ability:Ability_SoulReaper1:desc",
-   "en": "Release a soul at every nearby unit. Souls deal 75 / 150 / 225 / 300 Magic Damage to enemies while allies are healed for 60 / 85 / 110 / 135.\n\nStaff of the Master: Increases damage dealt by 10% of target's current Health and healing done by 5% of target's missing health."
-  },
-  {
-   "id": "ability:Ability_SoulReaper1:name",
-   "en": "Judgment"
-  },
-  {
-   "id": "ability:Ability_SoulReaper2:desc",
-   "en": "Slowly deplete enemies' life totals around you, causing them to lose .4 / .6 / .8 / 1% of their max Health per second.\n\nActivate to double the health loss effect and slow enemies by 4 / 6 / 8 / 10% for the duration but halve the range for 10 seconds."
-  },
-  {
-   "id": "ability:Ability_SoulReaper2:name",
-   "en": "Withering Presence"
-  },
-  {
-   "id": "ability:Ability_SoulReaper3:desc",
-   "en": "Stores up to 10 charges when nearby units are killed by you or your allies.\n\nTarget yourself or an allied hero to consume all charges and restore mana equal to 10 / 20 / 30 / 40 per charge to the target.\n\nYou may autocast this ability to always consume all charges on yourself."
-  },
-  {
-   "id": "ability:Ability_SoulReaper3:name",
-   "en": "Inhuman Nature"
-  },
-  {
-   "id": "ability:Ability_SoulReaper4:desc",
-   "en": "Carry out a demonic execution against an enemy unit, stunning them for 1.5 seconds and dealing 40 / 65 / 90% of the target's missing Health as Magic Damage."
-  },
-  {
-   "id": "ability:Ability_SoulReaper4:name",
-   "en": "Demonic Execution"
-  },
-  {
-   "id": "hero:soul-reaper:lore",
-   "en": "The Soul Reaper is born in the depths of Hell itself and has risen to the surface on a mission to capture the souls of Newerth. With the authority to instantly judge those he comes in contact with, even the strongest of the Legion wither when he approaches."
-  },
-  {
-   "id": "hero:soul-reaper:name",
-   "en": "Soul Reaper"
-  },
-  {
-   "id": "ability:Ability_Legionnaire1:desc",
-   "en": "Taunt nearby enemies, gaining 8 / 12 / 16 / 20 Armor and forcing them to attack you for 2 / 2.4 / 2.8 / 3.2 seconds."
-  },
-  {
-   "id": "ability:Ability_Legionnaire1:name",
-   "en": "Taunt"
-  },
-  {
-   "id": "ability:Ability_Legionnaire2:desc",
-   "en": "Charge at an enemy unit with 100 / 200 / 300 / 400 bonus Movement Speed and 0 / 2 / 4 / 6 Armor and Magic Armor. Upon reaching, deal 150 / 200 / 250 / 300% of your Base Damage to enemies in a cone and apply -50% Attack Damage and 50% Attack Speed to them for 4 / 5 / 6 / 7 seconds."
-  },
-  {
-   "id": "ability:Ability_Legionnaire2:name",
-   "en": "Terrifying Charge"
-  },
-  {
-   "id": "ability:Ability_Legionnaire3:desc",
-   "en": "Gain a charge that lasts for 5 seconds when attacked. Each charge gives a 9% chance to spin your battle axe and deal 125 / 155 / 190 / 220 Physical Damage to nearby enemies.\n\nAutomatically spins if no spins occur after 9 attacks."
-  },
-  {
-   "id": "ability:Ability_Legionnaire3:name",
-   "en": "Whirling Blade"
-  },
-  {
-   "id": "ability:Ability_Legionnaire4:desc",
-   "en": "Attempt to Decapitate an injured enemy unit, Instantly killing them if they have less than 300 / 450 / 600 Health.\n\nOtherwise, deal 150 / 250 / 350 Magic Damage to it.\n\nStaff of the Master Now instantly refreshes all of your abilities whenever you successfully Decapitate a hero."
-  },
-  {
-   "id": "ability:Ability_Legionnaire4:name",
-   "en": "Decapitate"
-  },
-  {
-   "id": "hero:legionnaire:lore",
-   "en": "Legionnaires, the namesakes of the Legion itself, bring unflinching power to the battlefield. With their massive battle-axes, these warriors spread carnage among their foes and cleave bloody swaths through enemy ranks. Even those daemons born of fear itself can be terrified by these heroes of the Legion."
-  },
-  {
-   "id": "hero:legionnaire:name",
-   "en": "Legionnaire"
-  },
-  {
-   "id": "ability:Ability_PollywogPriest1:desc",
-   "en": "Jolt an enemy unit dealing 105 / 170 / 235 / 300 Magic Damage to it and all enemies behind it in a cone.\n\nStaff of the Master reduces cooldown to 4 seconds and increases Attack Speed of Voodoo Wards in the area by 175 for 1 second."
-  },
-  {
-   "id": "ability:Ability_PollywogPriest1:name",
-   "en": "Electric Jolt"
-  },
-  {
-   "id": "ability:Ability_PollywogPriest2:desc",
-   "en": "Turn an enemy unit into a bullfrog for 1.25 / 2 / 2.75 / 3.5 seconds, leaving it unable to attack, cast spells, or use items. Instantly kills enemy illusions and dispels stealth.\n\nIf cast on self, during the duration, you cannot attack, cast spells, or use items but have 50% evasion and a Movement Speed boost of +35%."
-  },
-  {
-   "id": "ability:Ability_PollywogPriest2:name",
-   "en": "Morph"
-  },
-  {
-   "id": "ability:Ability_PollywogPriest3:desc",
-   "en": "Channel to hold an enemy unit with your tongue for 2.5 / 3.25 / 4.0 / 4.75 seconds, dealing 40 / 50 / 60 / 70 Magic Damage per second and suppressing them."
-  },
-  {
-   "id": "ability:Ability_PollywogPriest3:name",
-   "en": "Tongue Tied"
-  },
-  {
-   "id": "ability:Ability_PollywogPriest4:desc",
-   "en": "Summon 8 controllable Voodoo Wards at target location. The wards will attack nearby enemies, dealing 40 / 65 / 90 Physical Damage per attack (25% less damage vs. Structures), and die from 2 attacks."
-  },
-  {
-   "id": "ability:Ability_PollywogPriest4:name",
-   "en": "Voodoo Wards"
-  },
-  {
-   "id": "hero:pollywog-priest:lore",
-   "en": "For centuries, every great Frog of the marsh peoples has wielded both political and magical power as the chief priest of the Wild Cults. Called upon by his Beast brethren in this time of war, the Pollywog Priest has come forth to use those powers in defense of his people and Newerth itself."
-  },
-  {
-   "id": "hero:pollywog-priest:name",
-   "en": "Pollywog Priest"
-  },
-  {
-   "id": "ability:Ability_Thunderbringer1:desc",
-   "en": "Zap an enemy unit with lightning, bouncing between the closest 3 / 5 / 7 / 9 enemies, dealing 85 / 100 / 115 / 130 Magic Damage to each."
-  },
-  {
-   "id": "ability:Ability_Thunderbringer1:name",
-   "en": "Chain Lightning"
-  },
-  {
-   "id": "ability:Ability_Thunderbringer2:desc",
-   "en": "Blast an enemy unit with thunder lightning, dealing 105 / 180 / 255 / 330 Magic Damage and Stunning for 0.1 / 0.2 / 0.3 / 0.4 seconds. Provides 1000/700 day/night clearvision and reveals stealthed units for 5 seconds.\n\nCan target an Ally to instead grant 60 / 75 / 90 / 105 Movement Speed for 5 seconds."
-  },
-  {
-   "id": "ability:Ability_Thunderbringer2:name",
-   "en": "Blast of Lightning"
-  },
-  {
    "id": "ability:Ability_Thunderbringer3:desc",
    "en": "Deals 2.5 / 4 / 5.5 / 7% of their current health in Magic Damage to enemy heroes each time you deal Ability Damage to them. Damage is reduced to half if affected hero is farther than 1100 units from you."
   },
@@ -294,11 +158,11 @@
    "en": "Puzzlebox"
   },
   {
-   "id": "itemtip:Item_Puzzlebox:1735",
+   "id": "itemtip:Item_Puzzlebox:1.0",
    "en": "Use to summon two minions. Melee minion Reveals stealth.\nCan be upgraded 2 times."
   },
   {
-   "id": "itemtip:Item_Puzzlebox:1736",
+   "id": "itemtip:Item_Puzzlebox:2.0",
    "en": "Spawns a Puzzlebox Wizard and Puzzlebox Mauler under your control for 35 seconds. Both Minions have 450 / 650 / 850 Health, 6 / 8 / 10 Armor, 12 Magic Armor, and 350 / 370 / 390 Movement Speed.\n\nPuzzlebox Wizard\n- 40 / 65 / 90 Attack Damage, 500 Attack Range\n- Can cast Mana Burn: Burns 125 / 175 / 225 Mana from target and deal Magic Damage equal to 100% of Mana burnt. Has an aura that grants +3 / 6 / 9% Movement Speed and 3 / 6 / 9 Attack Speed to allies.\n\nPuzzlebox Mauler\n- 35 / 55 / 75 Attack Damage. Attacks burn 25 / 50 / 75 Mana and deal Physical Damage equal to 100% of Mana burnt.\n- Reveals enemies and wards in a 300 / 650 / 1000 radius. Deals 200 / 400 / 600 True Damage to killer."
   },
   {
@@ -354,19 +218,19 @@
    "en": "Frostwolf's Skull"
   },
   {
-   "id": "itemtip:Item_FrostwolfsSkull:1422",
+   "id": "itemtip:Item_FrostwolfsSkull:1.0",
    "en": "Freeze Modifier\nAttacks & single-target spells slow enemies."
   },
   {
-   "id": "itemtip:Item_FrostwolfsSkull:1423",
+   "id": "itemtip:Item_FrostwolfsSkull:2.0",
    "en": "Activate to spawn 2 Scouting Frost Wolves that seek out the nearest enemy heroes within radius, Sighting and Revealing them and applying a 20% Movement Speed Slow for 3 seconds.\n\nAfter activating it this way, can activate again within the next 40 seconds to send Dire Frost Wolves to impact nearby enemy player-controlled units, dealing 100 Magic Damage and applying 50% Movement Speed Slow to enemies in radius for 4 seconds, applying a 1 second Root on initial impact."
   },
   {
-   "id": "itemtip:Item_FrostwolfsSkull:1424",
+   "id": "itemtip:Item_FrostwolfsSkull:3.1",
    "en": "+26 Strength"
   },
   {
-   "id": "itemtip:Item_FrostwolfsSkull:1425",
+   "id": "itemtip:Item_FrostwolfsSkull:3.4",
    "en": "+40% Movement Speed"
   },
   {
@@ -382,11 +246,11 @@
    "en": "Ward of Revelation"
   },
   {
-   "id": "itemtip:Item_WardOfRevelation:1918",
+   "id": "itemtip:Item_WardOfRevelation:1.0",
    "en": "Place to temporarily Reveal stealth in the nearby area for 3 minutes."
   },
   {
-   "id": "itemtip:Item_WardOfRevelation:1919",
+   "id": "itemtip:Item_WardOfRevelation:2.0",
    "en": "Places a Ward of Revelation at target location, which lasts 3 minutes or until destroyed. The Ward of Revelation provides 200 day and night vision, Reveals stealthed units and wards in a 850 radius, and is Stealthed.\n\nUpon placement, will grant vision of all enemy Wards in fog within 425 radius for 12 seconds if they had already been placed.\n\nDies in 4 hits.\n\nWhen an enemy ward is destroyed, its bounty will go the owner of the closest Ward of Revelation within range (if possible)."
   },
   {
@@ -482,7 +346,7 @@
    "en": "Ophelia's Pact"
   },
   {
-   "id": "itemtip:Item_OpheliasPact:1677",
+   "id": "itemtip:Item_OpheliasPact:1.0",
    "en": "Earn 25 points through support actions to unlock a permanent Raven upgrade of your choice."
   },
   {
@@ -498,19 +362,19 @@
    "en": "Sacrificial Stone"
   },
   {
-   "id": "itemtip:Item_SacrificialStone:1769",
+   "id": "itemtip:Item_SacrificialStone:1.0",
    "en": "Reduces respawn time.\nBoosts Healing, Heals on Death"
   },
   {
-   "id": "itemtip:Item_SacrificialStone:1770",
+   "id": "itemtip:Item_SacrificialStone:2.0",
    "en": "Restores 12 Health and 15 Mana per charge. Maximum of 15 charges."
   },
   {
-   "id": "itemtip:Item_SacrificialStone:1771",
+   "id": "itemtip:Item_SacrificialStone:3.0",
    "en": "+7 Strength"
   },
   {
-   "id": "itemtip:Item_SacrificialStone:1772",
+   "id": "itemtip:Item_SacrificialStone:3.2",
    "en": "+7 Intelligence"
   },
   {
@@ -524,8 +388,132 @@
   {
    "id": "item:Item_IconOfTheGoddess:name",
    "en": "Icon of the Goddess"
+  },
+  {
+   "id": "itemtip:Item_IconOfTheGoddess:1.0",
+   "en": "Grants bonus HP & Mana Regeneration per enemy hero death near you."
+  },
+  {
+   "id": "itemtip:Item_IconOfTheGoddess:2.1",
+   "en": "+-70% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:Item_IconOfTheGoddess:2.2",
+   "en": "+450 Max Health"
+  },
+  {
+   "id": "item:Item_AdevesCloak:desc",
+   "en": "While off cooldown, taking damage from player-controlled enemy sources starts a 3 second timer on the item and starts accumulating damage. The timer is refreshed each time you take damage from player-controlled enemy sources.\n\nIf the accumulated post-mitigation damage exceeds 20% of your Max Health or 300 (whichever is higher) while the timer is active, the item is placed on cooldown and Adeve's Protection is applied for 3 seconds.\n\nAdeve's Protection grants 15 / 25 Health Regeneration and 10 / 20 Mana Regeneration, 20 / 50% Debuff and Stun Reduction, 20 / 50% Damage Reduction, and 85 / 60% Damage Output reduction."
+  },
+  {
+   "id": "item:Item_AdevesCloak:flavor",
+   "en": "A cloak from a mysterious mage focused on warding off unexpected lethal bursts of damage."
+  },
+  {
+   "id": "item:Item_AdevesCloak:name",
+   "en": "Adeve's Cloak"
+  },
+  {
+   "id": "itemtip:Item_AdevesCloak:1.0",
+   "en": "Anti-burst passive\nCan be upgraded 1 time."
+  },
+  {
+   "id": "itemtip:Item_AdevesCloak:3.0",
+   "en": "+150 Max Health"
+  },
+  {
+   "id": "itemtip:Item_AdevesCloak:3.1",
+   "en": "+120 Max Mana"
+  },
+  {
+   "id": "item:Item_DaemonicBreastplate:desc",
+   "en": "Applies a positive armor aura to nearby allied units and structures and a negative armor aura to nearby enemy units and structures.\n\nPower of the aura can be swapped on use."
+  },
+  {
+   "id": "item:Item_DaemonicBreastplate:flavor",
+   "en": "Daemonic Breastplates carry within them damned souls shrieking out for blood sacrifices. These spirits help defend not only the wearer but his allies, but far more importantly weaken the defenses of foes and accelerate the attacks of the wearer and any nearby friends."
+  },
+  {
+   "id": "item:Item_DaemonicBreastplate:name",
+   "en": "Daemonic Breastplate"
+  },
+  {
+   "id": "itemtip:Item_DaemonicBreastplate:1.0",
+   "en": "Grants an armor and attack speed aura to allies. Reduces armor of enemies."
+  },
+  {
+   "id": "itemtip:Item_DaemonicBreastplate:2.0",
+   "en": "Currently in Enemy Mode\n\nOn use, swaps between Ally or Enemy mode.\n\nIn Ally mode, passively grants:\nAllies: +7 Armor/25 Attack Speed\nEnemies: -3 Armor\n\nIn Enemy mode, passively grants:\nAllies: +3 Armor/25 Attack Speed\nEnemies: -7 Armor"
+  },
+  {
+   "id": "item:Item_Riftshards:desc",
+   "en": "On attack, grants a 25% chance to deal a 1.25 / 1.5 / 1.75 / 2x critical strike and 2.5 / 5 / 7.5 / 10% of the target's Max Health as bonus damage (except vs. Bosses).\n\nAfter obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded 3 times."
+  },
+  {
+   "id": "item:Item_Riftshards:flavor",
+   "en": "When Hellbourne rifts are closed, they leave behind unhealed scars that taint the land for years. Daemon and mortal alike have discovered that Riftshards harvested from this unholy ground can be used as powerful enhancements to weapons, especially given their occasional tendency to explode for massive damage.\n\nAfter obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded three times."
+  },
+  {
+   "id": "item:Item_Riftshards:name",
+   "en": "Riftshards"
+  },
+  {
+   "id": "itemtip:Item_Riftshards:1.0",
+   "en": "Grants a chance to deal critical strikes on attack.\nCan be upgraded 3 times."
+  },
+  {
+   "id": "item:Item_FrostfieldPlate:desc",
+   "en": "Gain 3 mana per Enemy unit killed.\n\nGrants an aura to reduce enemy Attack Speed."
+  },
+  {
+   "id": "item:Item_FrostfieldPlate:flavor",
+   "en": "In the bitterly cold northern reaches of Newerth, enterprising scholars have found a means to forge armor from ice itself. The famous Frostfield Plate armor not only keeps its wearer's mind bracingly alert, it also chills and slows any nearby foe. Perhaps most remarkably, at the flip of a switch the armor can release the explosive cold stored within."
+  },
+  {
+   "id": "item:Item_FrostfieldPlate:name",
+   "en": "Frostfield Plate"
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:1.0",
+   "en": "Grants an aura to reduce enemy Attack Speed. Activate to heavily Slow nearby enemies."
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:2.0",
+   "en": "Releases an expanding ring of ice that deals 200 Magic Damage to enemies in radius and applies Frostfield for 4 seconds.\n\nGrants 800 day and night Clearvision around self on cast for 2 seconds."
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:3.2",
+   "en": "+35 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_FrostfieldPlate:3.3",
+   "en": "+14 Armor"
+  },
+  {
+   "id": "item:Item_NullfireBlade:desc",
+   "en": "Burns the targets mana, dealing damage based on the mana burnt.\n\nCan be upgraded 2 times. Level 2+ activation dispels buffs on enemy targets, while Level 3 activation can target self to dispel debuffs."
+  },
+  {
+   "id": "item:Item_NullfireBlade:flavor",
+   "en": "Forged on a plane of Hell devoid of matter or energy, the Nullfire Blade seeks always to destroy magic around it, whether by burning it out of a foe or stripping him of enchantments. In addition, the vortex of emptiness it projects around itself bestows both speed and insight to one who wields it."
+  },
+  {
+   "id": "item:Item_NullfireBlade:name",
+   "en": "Nullfire Blade"
+  },
+  {
+   "id": "itemtip:Item_NullfireBlade:1.0",
+   "en": "Mana Combustion Modifier\nBurns enemy mana and slows.\nCan be upgraded 2 times."
+  },
+  {
+   "id": "itemtip:Item_NullfireBlade:2.0",
+   "en": "Target an enemy unit to apply a Tapering 60% Movement Speed Slow to them for 4 seconds. Deals 800 True Damage to summoned units and instantly kills illusions."
+  },
+  {
+   "id": "item:Item_DoomBringer:desc",
+   "en": "This item cannot be dropped, sold, moved to stash or destroyed, and cannot enter the Flying Courier's inventory.\n\nEach hero kill adds 1 charge to Doom Bringer, increasing its Bonus Attack Damage by 10 per charge, up to a maximum of 20 charges. Charges are not lost upon dropping the item."
   }
  ],
- "count": 131,
- "chars": 17944
+ "count": 128,
+ "chars": 17896
 }

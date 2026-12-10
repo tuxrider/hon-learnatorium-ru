@@ -5,6 +5,7 @@
   "name_en": "Abyssal Flower",
   "game_name": "Item_AbyssalFlower",
   "id": 3789,
+  "tier": null,
   "cost": 0,
   "cost_text": "3 150",
   "shop_categories": [],
@@ -150,6 +151,7 @@
   "name_en": "Abyssal Skull",
   "game_name": "Item_AbyssalSkull",
   "id": 2361,
+  "tier": null,
   "cost": 525,
   "cost_text": "1 900",
   "shop_categories": [
@@ -160,7 +162,7 @@
    "damage armor"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -287,6 +289,7 @@
   "name_en": "Acolyte's Staff",
   "game_name": "Item_AcolytesStaff",
   "id": 2218,
+  "tier": null,
   "cost": 2600,
   "cost_text": "2 600",
   "shop_categories": [
@@ -373,12 +376,13 @@
   "name_en": "Adeve's Cloak",
   "game_name": "Item_AdevesCloak",
   "id": 2363,
+  "tier": null,
   "cost": 900,
   "cost_text": "2 100",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -505,6 +509,7 @@
   "name_en": "Alacrity Band",
   "game_name": "Item_AlacrityBand",
   "id": 2219,
+  "tier": null,
   "cost": 1200,
   "cost_text": "1 200",
   "shop_categories": [
@@ -588,6 +593,7 @@
   "name_en": "Alchemist's Bones",
   "game_name": "Item_AlchemistsBones",
   "id": 2365,
+  "tier": null,
   "cost": 750,
   "cost_text": "1 950",
   "shop_categories": [
@@ -598,7 +604,7 @@
    "damage utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -704,6 +710,7 @@
   "name_en": "Amulet of Exile",
   "game_name": "Item_AmuletOfExile",
   "id": 2367,
+  "tier": null,
   "cost": 165,
   "cost_text": "480",
   "shop_categories": [
@@ -716,7 +723,7 @@
    "damage armor utility magic"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -853,6 +860,7 @@
   "name_en": "Apprentice's Robe",
   "game_name": "Item_ApprenticesRobe",
   "id": 2220,
+  "tier": null,
   "cost": 450,
   "cost_text": "450",
   "shop_categories": [
@@ -944,6 +952,7 @@
   "name_en": "Arcana",
   "game_name": "Item_Arcana",
   "id": 2368,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 575",
   "shop_categories": [
@@ -953,7 +962,7 @@
    "magic"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -1093,6 +1102,7 @@
   "name_en": "Armor of the Mad Mage",
   "game_name": "Item_ArmorOfTheMadMage",
   "id": 2369,
+  "tier": null,
   "cost": 1000,
   "cost_text": "3 400",
   "shop_categories": [
@@ -1102,7 +1112,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -1240,6 +1250,7 @@
   "name_en": "Assassin's Shroud",
   "game_name": "Item_AssassinsShroud",
   "id": 2372,
+  "tier": null,
   "cost": 1200,
   "cost_text": "3 200",
   "shop_categories": [
@@ -1250,7 +1261,7 @@
    "damage utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -1372,6 +1383,7 @@
   "name_en": "Astrolabe",
   "game_name": "Item_Astrolabe",
   "id": 2374,
+  "tier": null,
   "cost": 710,
   "cost_text": "1 760",
   "shop_categories": [
@@ -1382,7 +1394,7 @@
    "armor utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -1540,6 +1552,7 @@
   "name_en": "Axe of the Malphai",
   "game_name": "Item_AxeOfTheMalphai",
   "id": 2221,
+  "tier": null,
   "cost": 3200,
   "cost_text": "3 200",
   "shop_categories": [
@@ -1610,6 +1623,7 @@
   "name_en": "Barbed Armor",
   "game_name": "Item_BarbedArmor",
   "id": 2377,
+  "tier": null,
   "cost": 900,
   "cost_text": "2 300",
   "shop_categories": [
@@ -1619,7 +1633,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -1741,6 +1755,7 @@
   "name_en": "Barrier Idol",
   "game_name": "Item_BarrierIdol",
   "id": 2379,
+  "tier": null,
   "cost": 750,
   "cost_text": "3 750",
   "shop_categories": [
@@ -1751,7 +1766,7 @@
    "armor utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -1865,6 +1880,7 @@
   "name_en": "Beastheart",
   "game_name": "Item_Beastheart",
   "id": 2222,
+  "tier": null,
   "cost": 1100,
   "cost_text": "1 100",
   "shop_categories": [
@@ -1948,6 +1964,7 @@
   "name_en": "Behemoth's Heart",
   "game_name": "Item_BehemothsHeart",
   "id": 2383,
+  "tier": null,
   "cost": 500,
   "cost_text": "4 800",
   "shop_categories": [
@@ -1957,7 +1974,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -2067,6 +2084,7 @@
   "name_en": "Belt Of Vitality",
   "game_name": "Item_BeltOfVitality",
   "id": 3606,
+  "tier": null,
   "cost": 300,
   "cost_text": "1 200",
   "shop_categories": [
@@ -2076,7 +2094,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -2201,6 +2219,7 @@
   "name_en": "Blessed Orb",
   "game_name": "Item_BlessedOrb",
   "id": 2223,
+  "tier": null,
   "cost": 2100,
   "cost_text": "2 100",
   "shop_categories": [
@@ -2318,6 +2337,7 @@
   "name_en": "Blight Stones",
   "game_name": "Item_BlightStones",
   "id": 2224,
+  "tier": null,
   "cost": 75,
   "cost_text": "75",
   "shop_categories": [
@@ -2327,8 +2347,8 @@
    "consumable"
   ],
   "tags": [
-   "consumables",
-   "initiation"
+   "расходники",
+   "инициация"
   ],
   "tags_en": [
    "consumables",
@@ -2388,6 +2408,7 @@
   "name_en": "Blood Chalice",
   "game_name": "Item_BloodChalice",
   "id": 2384,
+  "tier": null,
   "cost": 0,
   "cost_text": "625",
   "shop_categories": [
@@ -2398,7 +2419,7 @@
    "magic utility"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -2518,6 +2539,7 @@
   "name_en": "Blood Ruby",
   "game_name": "Item_BloodRuby",
   "id": 2226,
+  "tier": null,
   "cost": 550,
   "cost_text": "550",
   "shop_categories": [],
@@ -2583,6 +2605,7 @@
   "name_en": "Bolstering Armband",
   "game_name": "Item_BolsteringArmband",
   "id": 2227,
+  "tier": null,
   "cost": 450,
   "cost_text": "450",
   "shop_categories": [
@@ -2673,6 +2696,7 @@
   "name_en": "Bottle (3/3)",
   "game_name": "Item_Bottle",
   "id": 2228,
+  "tier": null,
   "cost": 650,
   "cost_text": "650",
   "shop_categories": [
@@ -2685,8 +2709,8 @@
    "damage armor magic utility"
   ],
   "tags": [
-   "consumables",
-   "initiation"
+   "расходники",
+   "инициация"
   ],
   "tags_en": [
    "consumables",
@@ -2755,6 +2779,7 @@
   "name_en": "Bound Eye",
   "game_name": "Item_BoundEye",
   "id": 2230,
+  "tier": null,
   "cost": 700,
   "cost_text": "700",
   "shop_categories": [
@@ -2767,7 +2792,7 @@
    "damage armor utility magic"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -2837,18 +2862,23 @@
  },
  {
   "slug": "brimstone-plate-tier-ii",
-  "name_ru": "Серная пластина",
-  "name_en": "Brimstone Plate",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Серная пластина II",
+  "name_en": "Brimstone Plate II",
+  "game_name": "Item_BrimstonePlate",
+  "id": 3451,
+  "tier": "II",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -2889,16 +2919,29 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "healthRegen": {
+    "label_ru": "Регенерация здоровья",
+    "values": [
+     "14"
+    ]
+   },
+   "armor": {
+    "label_ru": "Броня",
+    "values": [
+     "10"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
   "cooldown": [],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3451/icon.webp",
+  "icon_file": "images/items/3451.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/brimstone-plate-tier-ii",
   "listed": true
  },
@@ -2908,6 +2951,7 @@
   "name_en": "Broadsword",
   "game_name": "Item_Broadsword",
   "id": 2233,
+  "tier": null,
   "cost": 1200,
   "cost_text": "1 200",
   "shop_categories": [
@@ -2991,6 +3035,7 @@
   "name_en": "Brutalizer",
   "game_name": "Item_Brutalizer",
   "id": 2388,
+  "tier": null,
   "cost": 350,
   "cost_text": "3 000",
   "shop_categories": [
@@ -3000,7 +3045,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -3117,18 +3162,23 @@
  },
  {
   "slug": "burning-temper-tier-iv",
-  "name_ru": "Пылающий нрав",
-  "name_en": "Burning Temper",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Пылающий нрав IV",
+  "name_en": "Burning Temper IV",
+  "game_name": "Item_BurningTemper",
+  "id": 3453,
+  "tier": "IV",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -3175,33 +3225,57 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "strength": {
+    "label_ru": "Сила",
+    "values": [
+     "25"
+    ]
+   },
+   "maxHealth": {
+    "label_ru": "Здоровье",
+    "values": [
+     "625"
+    ]
+   },
+   "attackSpeed": {
+    "label_ru": "Скорость атаки",
+    "values": [
+     "0.7"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
   "cooldown": [],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3453/icon.webp",
+  "icon_file": "images/items/3453.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/burning-temper-tier-iv",
   "listed": true
  },
  {
   "slug": "chaosbrand-tier-iv",
-  "name_ru": "Клинок хаоса",
-  "name_en": "Chaosbrand",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Клинок хаоса IV",
+  "name_en": "Chaosbrand IV",
+  "game_name": "Item_Chaosbrand",
+  "id": 3454,
+  "tier": "IV",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -3253,16 +3327,39 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "strength": {
+    "label_ru": "Сила",
+    "values": [
+     "40"
+    ]
+   },
+   "agility": {
+    "label_ru": "Ловкость",
+    "values": [
+     "40"
+    ]
+   },
+   "intelligence": {
+    "label_ru": "Интеллект",
+    "values": [
+     "40"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
+  "mana_cost": [
+   0
+  ],
+  "cooldown": [
+   120000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 7,
+  "icon_url": "https://gamestorage.juvio.com/items/3454/starting.webp",
+  "icon_file": "images/items/3454.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/chaosbrand-tier-iv",
   "listed": true
  },
@@ -3272,6 +3369,7 @@
   "name_en": "Codex",
   "game_name": "Item_Codex",
   "id": 2392,
+  "tier": null,
   "cost": 1000,
   "cost_text": "2 540",
   "shop_categories": [
@@ -3281,7 +3379,7 @@
    "damage"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -3439,6 +3537,7 @@
   "name_en": "Corrupted Sword",
   "game_name": "Item_CorruptedSword",
   "id": 2393,
+  "tier": null,
   "cost": 600,
   "cost_text": "4 000",
   "shop_categories": [
@@ -3448,7 +3547,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -3534,18 +3633,23 @@
  },
  {
   "slug": "crimson-guard-tier-iii",
-  "name_ru": "Багровый страж",
-  "name_en": "Crimson Guard",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Багровый страж III",
+  "name_en": "Crimson Guard III",
+  "game_name": "Item_CrimsonGuard",
+  "id": 3459,
+  "tier": "III",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.\n\nЭтот предмет содержит пассивный бонус к магической броне, который не складывается с другими предметами на магическую броню.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -3591,16 +3695,31 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "healthRegen": {
+    "label_ru": "Регенерация здоровья",
+    "values": [
+     "15"
+    ]
+   },
+   "damage": {
+    "label_ru": "Урон от атаки",
+    "values": [
+     "55"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
-  "cooldown": [],
+  "cooldown": [
+   90000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3459/icon.webp",
+  "icon_file": "images/items/3459.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/crimson-guard-tier-iii",
   "listed": true
  },
@@ -3610,12 +3729,13 @@
   "name_en": "Crown Greaves",
   "game_name": "Item_CrownGreaves",
   "id": 3607,
+  "tier": null,
   "cost": 1750,
   "cost_text": "5 100",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -3771,6 +3891,7 @@
   "name_en": "Crushing Claws",
   "game_name": "Item_CrushingClaws",
   "id": 2235,
+  "tier": null,
   "cost": 150,
   "cost_text": "150",
   "shop_categories": [
@@ -3841,6 +3962,7 @@
   "name_en": "Daemonic Breastplate",
   "game_name": "Item_DaemonicBreastplate",
   "id": 2395,
+  "tier": null,
   "cost": 500,
   "cost_text": "5 200",
   "shop_categories": [
@@ -3850,7 +3972,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -3982,6 +4104,7 @@
   "name_en": "Dancing Blade",
   "game_name": "Item_DancingBlade",
   "id": 2236,
+  "tier": null,
   "cost": 3000,
   "cost_text": "3 000",
   "shop_categories": [
@@ -4059,6 +4182,7 @@
   "name_en": "Dawnbringer",
   "game_name": "Item_Dawnbringer",
   "id": 2400,
+  "tier": null,
   "cost": 0,
   "cost_text": "6 600",
   "shop_categories": [
@@ -4069,7 +4193,7 @@
    "damage magic"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -4245,12 +4369,13 @@
   "name_en": "Desert Scream",
   "game_name": "Item_DesertScream",
   "id": 3612,
+  "tier": null,
   "cost": 900,
   "cost_text": "5 100",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -4382,6 +4507,7 @@
   "name_en": "Devourer's Gauntlet",
   "game_name": "Item_DevourersGauntlet",
   "id": 3616,
+  "tier": null,
   "cost": 350,
   "cost_text": "1 200",
   "shop_categories": [
@@ -4394,7 +4520,7 @@
    "damage utility magic armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -4540,6 +4666,7 @@
   "name_en": "Doom Bringer",
   "game_name": "Item_DoomBringer",
   "id": 2403,
+  "tier": null,
   "cost": 0,
   "cost_text": "5 600",
   "shop_categories": [
@@ -4549,7 +4676,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -4645,6 +4772,7 @@
   "name_en": "Dreamcatcher",
   "game_name": "Item_Dreamcatcher",
   "id": 2405,
+  "tier": null,
   "cost": 600,
   "cost_text": "2 700",
   "shop_categories": [
@@ -4654,7 +4782,7 @@
    "utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -4824,6 +4952,7 @@
   "name_en": "Duck Boots",
   "game_name": "Item_DuckBoots",
   "id": 2237,
+  "tier": null,
   "cost": 150,
   "cost_text": "150",
   "shop_categories": [
@@ -4901,6 +5030,7 @@
   "name_en": "Dust of Revelation",
   "game_name": "Item_DustOfRevelation",
   "id": 2241,
+  "tier": null,
   "cost": 100,
   "cost_text": "100",
   "shop_categories": [
@@ -4910,7 +5040,7 @@
    "consumable"
   ],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -4978,6 +5108,7 @@
   "name_en": "Elder Parasite",
   "game_name": "Item_ElderParasite",
   "id": 2409,
+  "tier": null,
   "cost": 800,
   "cost_text": "2 200",
   "shop_categories": [
@@ -4987,7 +5118,7 @@
    "damage"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -5109,18 +5240,23 @@
  },
  {
   "slug": "emberstone-bracers-tier-ii",
-  "name_ru": "Наручи Углекамня",
-  "name_en": "Emberstone Bracers",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Наручи Углекамня II",
+  "name_en": "Emberstone Bracers II",
+  "game_name": "Item_EmberstoneBracers",
+  "id": 3461,
+  "tier": "II",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.\n\nЭтот предмет содержит пассивный бонус модификатора сокращения перезарядки способностей, который не складывается с другими предметами с модификатором сокращения перезарядки способностей.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Ability Cooldown Reduction Modifier bonus which does not stack with other Ability Cooldown Reduction Modifier items.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -5172,16 +5308,37 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "strength": {
+    "label_ru": "Сила",
+    "values": [
+     "10"
+    ]
+   },
+   "agility": {
+    "label_ru": "Ловкость",
+    "values": [
+     "10"
+    ]
+   },
+   "intelligence": {
+    "label_ru": "Интеллект",
+    "values": [
+     "10"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
-  "cooldown": [],
+  "cooldown": [
+   2000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3461/icon.webp",
+  "icon_file": "images/items/3461.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/emberstone-bracers-tier-ii",
   "listed": true
  },
@@ -5191,6 +5348,7 @@
   "name_en": "Energizer",
   "game_name": "Item_Energizer",
   "id": 2411,
+  "tier": null,
   "cost": 335,
   "cost_text": "1 400",
   "shop_categories": [
@@ -5200,7 +5358,7 @@
    "utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -5352,6 +5510,7 @@
   "name_en": "Ether Jewel",
   "game_name": "Item_EtherJewel",
   "id": 2244,
+  "tier": null,
   "cost": 450,
   "cost_text": "450",
   "shop_categories": [],
@@ -5417,6 +5576,7 @@
   "name_en": "Faux Bow",
   "game_name": "Item_FauxBow",
   "id": 2414,
+  "tier": null,
   "cost": 250,
   "cost_text": "1 900",
   "shop_categories": [
@@ -5426,7 +5586,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -5569,6 +5729,7 @@
   "name_en": "Firebrand",
   "game_name": "Item_Firebrand",
   "id": 2415,
+  "tier": null,
   "cost": 750,
   "cost_text": "2 200",
   "shop_categories": [
@@ -5578,7 +5739,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -5705,12 +5866,13 @@
   "name_en": "Flame Belcher",
   "game_name": "Item_FlameBelcher",
   "id": 3618,
+  "tier": null,
   "cost": 900,
   "cost_text": "5 000",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -5848,18 +6010,23 @@
  },
  {
   "slug": "flamekeepers-oath-tier-ii",
-  "name_ru": "Клятва хранителя пламени",
-  "name_en": "Flamekeeper's Oath",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Клятва хранителя пламени II",
+  "name_en": "Flamekeeper's Oath II",
+  "game_name": "Item_FlamekeeperOath",
+  "id": 3464,
+  "tier": "II",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -5918,16 +6085,33 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "intelligence": {
+    "label_ru": "Интеллект",
+    "values": [
+     "17"
+    ]
+   },
+   "healthRegen": {
+    "label_ru": "Регенерация здоровья",
+    "values": [
+     "9"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
+  "mana_cost": [
+   50
+  ],
+  "cooldown": [
+   60000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 5,
+  "icon_url": "https://gamestorage.juvio.com/items/3464/icon.webp",
+  "icon_file": "images/items/3464.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/flamekeepers-oath-tier-ii",
   "listed": true
  },
@@ -5937,6 +6121,7 @@
   "name_en": "Flayer",
   "game_name": "Item_Flayer",
   "id": 2416,
+  "tier": null,
   "cost": 1200,
   "cost_text": "1 200",
   "shop_categories": [
@@ -6027,6 +6212,7 @@
   "name_en": "Fleetfeet",
   "game_name": "Item_Fleetfeet",
   "id": 2245,
+  "tier": null,
   "cost": 450,
   "cost_text": "450",
   "shop_categories": [
@@ -6093,18 +6279,23 @@
  },
  {
   "slug": "fluffys-fleeting-feather-tier-i",
-  "name_ru": "Мимолётное перо Пушистика",
-  "name_en": "Fluffy's Fleeting Feather",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Мимолётное перо Пушистика I",
+  "name_en": "Fluffy's Fleeting Feather I",
+  "game_name": "Item_FluffyFleetingFeather",
+  "id": 3465,
+  "tier": "I",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -6145,33 +6336,49 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "moveSpeed": {
+    "label_ru": "Скорость передвижения",
+    "values": [
+     "30"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
+  "mana_cost": [
+   50
+  ],
+  "cooldown": [
+   30000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 5,
+  "icon_url": "https://gamestorage.juvio.com/items/3465/icon.webp",
+  "icon_file": "images/items/3465.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/fluffys-fleeting-feather-tier-i",
   "listed": true
  },
  {
   "slug": "fluffys-fletching-arrows-tier-iii",
-  "name_ru": "Оперённые стрелы Пушистика",
-  "name_en": "Fluffy's Fletching Arrows",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Оперённые стрелы Пушистика III",
+  "name_en": "Fluffy's Fletching Arrows III",
+  "game_name": "Item_FluffyFletchingArrows",
+  "id": 3467,
+  "tier": "III",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -6218,16 +6425,31 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "damage": {
+    "label_ru": "Урон от атаки",
+    "values": [
+     "40"
+    ]
+   },
+   "attackRange": {
+    "label_ru": "Дальность атаки",
+    "values": [
+     "100"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
-  "cooldown": [],
+  "cooldown": [
+   30000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 9,
+  "icon_url": "https://gamestorage.juvio.com/items/3467/icon.webp",
+  "icon_file": "images/items/3467.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/fluffys-fletching-arrows-tier-iii",
   "listed": true
  },
@@ -6237,6 +6459,7 @@
   "name_en": "Fortified Bracer",
   "game_name": "Item_FortifiedBracer",
   "id": 2417,
+  "tier": null,
   "cost": 185,
   "cost_text": "500",
   "shop_categories": [
@@ -6248,7 +6471,7 @@
    "damage magic armor"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -6380,6 +6603,7 @@
   "name_en": "Frostburn",
   "game_name": "Item_Frostburn",
   "id": 2418,
+  "tier": null,
   "cost": 0,
   "cost_text": "4 400",
   "shop_categories": [
@@ -6389,7 +6613,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -6521,6 +6745,7 @@
   "name_en": "Frostfield Plate",
   "game_name": "Item_FrostfieldPlate",
   "id": 2424,
+  "tier": null,
   "cost": 135,
   "cost_text": "4 615",
   "shop_categories": [
@@ -6531,7 +6756,7 @@
    "armor utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -6689,6 +6914,7 @@
   "name_en": "Frostwolf's Skull",
   "game_name": "Item_FrostwolfsSkull",
   "id": 2427,
+  "tier": null,
   "cost": 800,
   "cost_text": "5 100",
   "shop_categories": [
@@ -6699,7 +6925,7 @@
    "damage armor"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -6855,6 +7081,7 @@
   "name_en": "Frozen Light",
   "game_name": "Item_Frozenlight",
   "id": 2436,
+  "tier": null,
   "cost": 0,
   "cost_text": "4 400",
   "shop_categories": [
@@ -6865,7 +7092,7 @@
    "damage magic"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -7009,6 +7236,7 @@
   "name_en": "Genjuro",
   "game_name": "Item_Genjuro",
   "id": 2440,
+  "tier": null,
   "cost": 0,
   "cost_text": "6 200",
   "shop_categories": [
@@ -7018,7 +7246,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -7148,6 +7376,7 @@
   "name_en": "Geometer's Bane",
   "game_name": "Item_GeometersBane",
   "id": 2443,
+  "tier": null,
   "cost": 700,
   "cost_text": "5 000",
   "shop_categories": [
@@ -7158,7 +7387,7 @@
    "damage utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -7296,6 +7525,7 @@
   "name_en": "Ghost Marchers",
   "game_name": "Item_GhostMarchers",
   "id": 2445,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 500",
   "shop_categories": [
@@ -7305,7 +7535,7 @@
    "boots"
   ],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -7419,6 +7649,7 @@
   "name_en": "Gloves of the Swift",
   "game_name": "Item_GlovesOfTheSwift",
   "id": 2246,
+  "tier": null,
   "cost": 500,
   "cost_text": "500",
   "shop_categories": [
@@ -7502,6 +7733,7 @@
   "name_en": "Glowstone",
   "game_name": "Item_Glowstone",
   "id": 2247,
+  "tier": null,
   "cost": 1200,
   "cost_text": "1 200",
   "shop_categories": [
@@ -7592,6 +7824,7 @@
   "name_en": "Golden Apple",
   "game_name": "Item_GoldenApple",
   "id": 2248,
+  "tier": null,
   "cost": 75,
   "cost_text": "75",
   "shop_categories": [
@@ -7601,7 +7834,7 @@
    "consumable"
   ],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -7684,18 +7917,23 @@
  },
  {
   "slug": "golden-reach-tier-i",
-  "name_ru": "Золотая досягаемость",
-  "name_en": "Golden Reach",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Золотая досягаемость I",
+  "name_en": "Golden Reach I",
+  "game_name": "Item_GoldenReach",
+  "id": 3469,
+  "tier": "I",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -7741,16 +7979,31 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "attackSpeed": {
+    "label_ru": "Скорость атаки",
+    "values": [
+     "0.2"
+    ]
+   },
+   "damage": {
+    "label_ru": "Урон от атаки",
+    "values": [
+     "20"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
-  "cooldown": [],
+  "cooldown": [
+   5000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3469/icon.webp",
+  "icon_file": "images/items/3469.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/golden-reach-tier-i",
   "listed": true
  },
@@ -7760,6 +8013,7 @@
   "name_en": "Grimoire of Power",
   "game_name": "Item_GrimoireOfPower",
   "id": 2450,
+  "tier": null,
   "cost": 0,
   "cost_text": "5 400",
   "shop_categories": [
@@ -7770,7 +8024,7 @@
    "magic utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -7944,6 +8198,7 @@
   "name_en": "Guardian Ring",
   "game_name": "Item_GuardianRing",
   "id": 2249,
+  "tier": null,
   "cost": 150,
   "cost_text": "150",
   "shop_categories": [
@@ -8027,6 +8282,7 @@
   "name_en": "Halberd",
   "game_name": "Item_Halberd",
   "id": 2250,
+  "tier": null,
   "cost": 1000,
   "cost_text": "1 000",
   "shop_categories": [
@@ -8096,6 +8352,7 @@
   "name_en": "Harkon's Blade",
   "game_name": "Item_HarkonsBlade",
   "id": 2454,
+  "tier": null,
   "cost": 600,
   "cost_text": "4 775",
   "shop_categories": [
@@ -8107,7 +8364,7 @@
    "damage magic utility"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -8235,6 +8492,7 @@
   "name_en": "Health Potion",
   "game_name": "Item_HealthPotion",
   "id": 2251,
+  "tier": null,
   "cost": 100,
   "cost_text": "100",
   "shop_categories": [
@@ -8244,7 +8502,7 @@
    "consumable"
   ],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -8308,18 +8566,23 @@
  },
  {
   "slug": "heart-of-fire-tier-i",
-  "name_ru": "Сердце огня",
-  "name_en": "Heart of Fire",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Сердце огня I",
+  "name_en": "Heart of Fire I",
+  "game_name": "Item_HeartOfFire",
+  "id": 3470,
+  "tier": "I",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -8354,16 +8617,23 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "healthRegen": {
+    "label_ru": "Регенерация здоровья",
+    "values": [
+     "6"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
   "cooldown": [],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3470/icon.webp",
+  "icon_file": "images/items/3470.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/heart-of-fire-tier-i",
   "listed": true
  },
@@ -8373,6 +8643,7 @@
   "name_en": "Hellflower",
   "game_name": "Item_Hellflower",
   "id": 2458,
+  "tier": null,
   "cost": 200,
   "cost_text": "4 925",
   "shop_categories": [
@@ -8384,7 +8655,7 @@
    "magic damage utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -8516,6 +8787,7 @@
   "name_en": "Helm of the Black Legion",
   "game_name": "Item_HelmOfTheBlackLegion",
   "id": 2460,
+  "tier": null,
   "cost": 0,
   "cost_text": "2 175",
   "shop_categories": [
@@ -8525,7 +8797,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -8646,18 +8918,23 @@
  },
  {
   "slug": "helm-of-the-firelands-tier-iv",
-  "name_ru": "Шлем Огненных земель",
-  "name_en": "Helm of the Firelands",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Шлем Огненных земель IV",
+  "name_en": "Helm of the Firelands IV",
+  "game_name": "Item_HelmOfTheFirelands",
+  "id": 3472,
+  "tier": "IV",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -8710,16 +8987,41 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "strength": {
+    "label_ru": "Сила",
+    "values": [
+     "15"
+    ]
+   },
+   "agility": {
+    "label_ru": "Ловкость",
+    "values": [
+     "50"
+    ]
+   },
+   "intelligence": {
+    "label_ru": "Интеллект",
+    "values": [
+     "15"
+    ]
+   },
+   "attackSpeed": {
+    "label_ru": "Скорость атаки",
+    "values": [
+     "0.45"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
   "cooldown": [],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3472/icon.webp",
+  "icon_file": "images/items/3472.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/helm-of-the-firelands-tier-iv",
   "listed": true
  },
@@ -8729,6 +9031,7 @@
   "name_en": "Helm of the Victim",
   "game_name": "Item_HelmOfTheVictim",
   "id": 2253,
+  "tier": null,
   "cost": 900,
   "cost_text": "900",
   "shop_categories": [
@@ -8813,18 +9116,23 @@
  },
  {
   "slug": "holy-hand-grenade-tier-iii",
-  "name_ru": "Святая ручная граната",
-  "name_en": "Holy Hand Grenade",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Святая ручная граната III",
+  "name_en": "Holy Hand Grenade III",
+  "game_name": "Item_HolyHandGrenade",
+  "id": 3474,
+  "tier": "III",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -8871,16 +9179,27 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "maxMana": {
+    "label_ru": "Мана",
+    "values": [
+     "500"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
+  "mana_cost": [
+   0
+  ],
+  "cooldown": [
+   60000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 4,
+  "icon_url": "https://gamestorage.juvio.com/items/3474/icon.webp",
+  "icon_file": "images/items/3474.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/holy-hand-grenade-tier-iii",
   "listed": true
  },
@@ -8890,6 +9209,7 @@
   "name_en": "Hungry Spirit",
   "game_name": "Item_HungrySpirit",
   "id": 2254,
+  "tier": null,
   "cost": 900,
   "cost_text": "900",
   "shop_categories": [
@@ -8972,6 +9292,7 @@
   "name_en": "Hypercrown",
   "game_name": "Item_Hypercrown",
   "id": 2464,
+  "tier": null,
   "cost": 1000,
   "cost_text": "5 600",
   "shop_categories": [
@@ -8981,7 +9302,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -9095,6 +9416,7 @@
   "name_en": "Icebrand",
   "game_name": "Item_Icebrand",
   "id": 2466,
+  "tier": null,
   "cost": 750,
   "cost_text": "2 200",
   "shop_categories": [
@@ -9104,7 +9426,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -9249,6 +9571,7 @@
   "name_en": "Icon of the Goddess",
   "game_name": "Item_IconOfTheGoddess",
   "id": 2469,
+  "tier": null,
   "cost": 0,
   "cost_text": "3 250",
   "shop_categories": [
@@ -9260,7 +9583,7 @@
    "damage armor magic"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -9388,6 +9711,7 @@
   "name_en": "Immortal Pride",
   "game_name": "Item_ImmortalPride",
   "id": 3619,
+  "tier": null,
   "cost": 1350,
   "cost_text": "5 250",
   "shop_categories": [
@@ -9398,7 +9722,7 @@
    "damage utility"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -9546,6 +9870,7 @@
   "name_en": "Inquisitor's Flail",
   "game_name": "Item_InquisitorsFlail",
   "id": 3621,
+  "tier": null,
   "cost": 450,
   "cost_text": "2 000",
   "shop_categories": [
@@ -9557,7 +9882,7 @@
    "magic armor damage"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -9682,6 +10007,7 @@
   "name_en": "Insanitarius",
   "game_name": "Item_Insanitarius",
   "id": 2472,
+  "tier": null,
   "cost": 500,
   "cost_text": "2 700",
   "shop_categories": [
@@ -9692,7 +10018,7 @@
    "damage utility"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -9844,6 +10170,7 @@
   "name_en": "Ioyn Stone",
   "game_name": "Item_IoynStone",
   "id": 2256,
+  "tier": null,
   "cost": 200,
   "cost_text": "200",
   "shop_categories": [],
@@ -9944,6 +10271,7 @@
   "name_en": "Iron Buckler",
   "game_name": "Item_IronBuckler",
   "id": 2264,
+  "tier": null,
   "cost": 225,
   "cost_text": "225",
   "shop_categories": [
@@ -9953,7 +10281,7 @@
    "armor"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -10023,6 +10351,7 @@
   "name_en": "Iron Shield",
   "game_name": "Item_IronShield",
   "id": 2475,
+  "tier": null,
   "cost": 0,
   "cost_text": "525",
   "shop_categories": [
@@ -10033,7 +10362,7 @@
    "armor utility"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -10107,12 +10436,13 @@
   "name_en": "Jade Spire",
   "game_name": "Item_JadeSpire",
   "id": 2476,
+  "tier": null,
   "cost": 100,
   "cost_text": "1 900",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -10224,6 +10554,7 @@
   "name_en": "Kuldra's Sheepstick",
   "game_name": "Item_KuldrasSheepstick",
   "id": 2477,
+  "tier": null,
   "cost": 0,
   "cost_text": "5 425",
   "shop_categories": [
@@ -10233,7 +10564,7 @@
    "utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -10337,18 +10668,23 @@
  },
  {
   "slug": "laguna-orb-tier-iii",
-  "name_ru": "Сфера Лагуны",
-  "name_en": "Laguna Orb",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Сфера Лагуны III",
+  "name_en": "Laguna Orb III",
+  "game_name": "Item_LagunaOrb",
+  "id": 3477,
+  "tier": "III",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -10395,33 +10731,51 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "attackSpeed": {
+    "label_ru": "Скорость атаки",
+    "values": [
+     "0.55"
+    ]
+   },
+   "damage": {
+    "label_ru": "Урон от атаки",
+    "values": [
+     "45"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
   "cooldown": [],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3477/icon.webp",
+  "icon_file": "images/items/3477.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/laguna-orb-tier-iii",
   "listed": true
  },
  {
   "slug": "last-wail-tier-ii",
-  "name_ru": "Последний вопль",
-  "name_en": "Last Wail",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Последний вопль II",
+  "name_en": "Last Wail II",
+  "game_name": "Item_LastWail",
+  "id": 3479,
+  "tier": "II",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -10479,16 +10833,37 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "strength": {
+    "label_ru": "Сила",
+    "values": [
+     "15"
+    ]
+   },
+   "agility": {
+    "label_ru": "Ловкость",
+    "values": [
+     "10"
+    ]
+   },
+   "intelligence": {
+    "label_ru": "Интеллект",
+    "values": [
+     "10"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
-  "cooldown": [],
+  "cooldown": [
+   90000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3479/icon.webp",
+  "icon_file": "images/items/3479.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/last-wail-tier-ii",
   "listed": true
  },
@@ -10498,6 +10873,7 @@
   "name_en": "Lex Talionis",
   "game_name": "Item_LexTalionis",
   "id": 2480,
+  "tier": null,
   "cost": 425,
   "cost_text": "1 050",
   "shop_categories": [
@@ -10509,7 +10885,7 @@
    "damage magic utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -10642,8 +11018,8 @@
   "charge_cost": null,
   "stock": null,
   "action_type": 5,
-  "icon_url": "",
-  "icon_file": null,
+  "icon_url": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2480/icon.webp",
+  "icon_file": "images/items/2480.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/lex-talionis",
   "listed": true
  },
@@ -10653,6 +11029,7 @@
   "name_en": "Lifetube",
   "game_name": "Item_Lifetube",
   "id": 2265,
+  "tier": null,
   "cost": 850,
   "cost_text": "850",
   "shop_categories": [
@@ -10729,6 +11106,7 @@
   "name_en": "Lightbrand",
   "game_name": "Item_Lightbrand",
   "id": 2485,
+  "tier": null,
   "cost": 750,
   "cost_text": "2 200",
   "shop_categories": [
@@ -10739,7 +11117,7 @@
    "damage magic"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -10884,6 +11262,7 @@
   "name_en": "Logger's Hatchet",
   "game_name": "Item_LoggersHatchet",
   "id": 2266,
+  "tier": null,
   "cost": 150,
   "cost_text": "150",
   "shop_categories": [
@@ -10893,7 +11272,7 @@
    "damage"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -10969,6 +11348,7 @@
   "name_en": "Luminous Prism",
   "game_name": "Item_LuminousPrism",
   "id": 2268,
+  "tier": null,
   "cost": 1500,
   "cost_text": "1 500",
   "shop_categories": [],
@@ -11041,6 +11421,7 @@
   "name_en": "Lunar Tear",
   "game_name": "Item_LunarTear",
   "id": 2269,
+  "tier": null,
   "cost": 75,
   "cost_text": "75",
   "shop_categories": [
@@ -11050,7 +11431,7 @@
    "consumable"
   ],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -11137,6 +11518,7 @@
   "name_en": "Madfred's Brass Knuckles",
   "game_name": "Item_Madfreds_BrassKnuckles",
   "id": 2487,
+  "tier": null,
   "cost": 260,
   "cost_text": "1 240",
   "shop_categories": [
@@ -11148,7 +11530,7 @@
    "damage utility armor"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -11296,18 +11678,23 @@
  },
  {
   "slug": "magma-gauntlet-tier-iii",
-  "name_ru": "Магмовая рукавица",
-  "name_en": "Magma Gauntlet",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Магмовая рукавица III",
+  "name_en": "Magma Gauntlet III",
+  "game_name": "Item_MagmaGauntlet",
+  "id": 3483,
+  "tier": "III",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -11366,16 +11753,45 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "strength": {
+    "label_ru": "Сила",
+    "values": [
+     "14"
+    ]
+   },
+   "maxHealth": {
+    "label_ru": "Здоровье",
+    "values": [
+     "350"
+    ]
+   },
+   "healthRegen": {
+    "label_ru": "Регенерация здоровья",
+    "values": [
+     "8"
+    ]
+   },
+   "armor": {
+    "label_ru": "Броня",
+    "values": [
+     "12"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
+  "mana_cost": [
+   75
+  ],
+  "cooldown": [
+   15000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 4,
+  "icon_url": "https://gamestorage.juvio.com/items/3483/icon.webp",
+  "icon_file": "images/items/3483.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/magma-gauntlet-tier-iii",
   "listed": true
  },
@@ -11385,6 +11801,7 @@
   "name_en": "Major Totem",
   "game_name": "Item_MajorTotem",
   "id": 2270,
+  "tier": null,
   "cost": 540,
   "cost_text": "540",
   "shop_categories": [
@@ -11495,6 +11912,7 @@
   "name_en": "Mana Battery",
   "game_name": "Item_ManaBattery",
   "id": 2273,
+  "tier": null,
   "cost": 200,
   "cost_text": "200",
   "shop_categories": [
@@ -11577,6 +11995,7 @@
   "name_en": "Mana Potion",
   "game_name": "Item_ManaPotion",
   "id": 2274,
+  "tier": null,
   "cost": 45,
   "cost_text": "45",
   "shop_categories": [
@@ -11586,8 +12005,8 @@
    "consumable"
   ],
   "tags": [
-   "consumables",
-   "initiation"
+   "расходники",
+   "инициация"
   ],
   "tags_en": [
    "consumables",
@@ -11654,6 +12073,7 @@
   "name_en": "Manatube",
   "game_name": "Item_Manatube",
   "id": 2271,
+  "tier": null,
   "cost": 850,
   "cost_text": "850",
   "shop_categories": [
@@ -11731,6 +12151,7 @@
   "name_en": "Marchers",
   "game_name": "Item_Marchers",
   "id": 2276,
+  "tier": null,
   "cost": 500,
   "cost_text": "500",
   "shop_categories": [
@@ -11740,8 +12161,8 @@
    "boots"
   ],
   "tags": [
-   "boots",
-   "initiation"
+   "ботинки",
+   "инициация"
   ],
   "tags_en": [
    "boots",
@@ -11820,6 +12241,7 @@
   "name_en": "Mark of the Novice",
   "game_name": "Item_MarkOfTheNovice",
   "id": 2277,
+  "tier": null,
   "cost": 150,
   "cost_text": "150",
   "shop_categories": [
@@ -11897,6 +12319,7 @@
   "name_en": "Master's Legacy",
   "game_name": "Item_MastersLegacy",
   "id": 2488,
+  "tier": null,
   "cost": 2300,
   "cost_text": "6 500",
   "shop_categories": [
@@ -11908,7 +12331,7 @@
    "damage magic utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -12058,6 +12481,7 @@
   "name_en": "Mighty Blade",
   "game_name": "Item_MightyBlade",
   "id": 2278,
+  "tier": null,
   "cost": 1000,
   "cost_text": "1 000",
   "shop_categories": [
@@ -12135,6 +12559,7 @@
   "name_en": "Minor Totem",
   "game_name": "Item_MinorTotem",
   "id": 2279,
+  "tier": null,
   "cost": 50,
   "cost_text": "50",
   "shop_categories": [
@@ -12147,7 +12572,7 @@
    "damage magic utility armor"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -12249,6 +12674,7 @@
   "name_en": "Mock of Brilliance",
   "game_name": "Item_MockOfBrilliance",
   "id": 2490,
+  "tier": null,
   "cost": 400,
   "cost_text": "4 800",
   "shop_categories": [
@@ -12258,7 +12684,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -12376,6 +12802,7 @@
   "name_en": "Mystic Vestments",
   "game_name": "Item_MysticVestments",
   "id": 2284,
+  "tier": null,
   "cost": 600,
   "cost_text": "600",
   "shop_categories": [
@@ -12385,7 +12812,7 @@
    "armor"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -12449,6 +12876,7 @@
   "name_en": "Neophyte's Book",
   "game_name": "Item_NeophytesBook",
   "id": 2285,
+  "tier": null,
   "cost": 1000,
   "cost_text": "1 000",
   "shop_categories": [
@@ -12540,12 +12968,13 @@
   "name_en": "Nihil Crystal",
   "game_name": "Item_NihilCrystal",
   "id": 2286,
+  "tier": null,
   "cost": 200,
   "cost_text": "200",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -12621,6 +13050,7 @@
   "name_en": "Nome's Wisdom",
   "game_name": "Item_NomesWisdom",
   "id": 2492,
+  "tier": null,
   "cost": 75,
   "cost_text": "2 000",
   "shop_categories": [
@@ -12631,7 +13061,7 @@
    "armor utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -12755,6 +13185,7 @@
   "name_en": "Null Stone",
   "game_name": "Item_NullStone",
   "id": 2497,
+  "tier": null,
   "cost": 700,
   "cost_text": "4 500",
   "shop_categories": [
@@ -12764,7 +13195,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -12926,6 +13357,7 @@
   "name_en": "Nullfire Blade",
   "game_name": "Item_NullfireBlade",
   "id": 2495,
+  "tier": null,
   "cost": 860,
   "cost_text": "3 340",
   "shop_categories": [
@@ -12936,7 +13368,7 @@
    "damage utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -13098,6 +13530,7 @@
   "name_en": "Oblivion Hammer",
   "game_name": "Item_OblivionHammer",
   "id": 2499,
+  "tier": null,
   "cost": 975,
   "cost_text": "6 150",
   "shop_categories": [
@@ -13108,7 +13541,7 @@
    "damage armor"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -13258,6 +13691,7 @@
   "name_en": "Obsidian Bell",
   "game_name": "Item_ObsidianBell",
   "id": 3623,
+  "tier": null,
   "cost": 500,
   "cost_text": "5 400",
   "shop_categories": [
@@ -13267,7 +13701,7 @@
    "magic"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -13379,18 +13813,23 @@
  },
  {
   "slug": "obsidian-spear-tier-ii",
-  "name_ru": "Обсидиановое копьё",
-  "name_en": "Obsidian Spear",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Обсидиановое копьё II",
+  "name_en": "Obsidian Spear II",
+  "game_name": "Item_ObsidianSpear",
+  "id": 3486,
+  "tier": "II",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -13437,16 +13876,35 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "intelligence": {
+    "label_ru": "Интеллект",
+    "values": [
+     "15"
+    ]
+   },
+   "damage": {
+    "label_ru": "Урон от атаки",
+    "values": [
+     "35"
+    ]
+   },
+   "moveSpeed": {
+    "label_ru": "Скорость передвижения",
+    "values": [
+     "20"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
   "cooldown": [],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3486/icon.webp",
+  "icon_file": "images/items/3486.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/obsidian-spear-tier-ii",
   "listed": true
  },
@@ -13456,12 +13914,13 @@
   "name_en": "Ophelia's Pact",
   "game_name": "Item_OpheliasPact",
   "id": 2289,
+  "tier": null,
   "cost": 50,
   "cost_text": "50",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -13515,6 +13974,7 @@
   "name_en": "Pegasus Boots",
   "game_name": "Item_PegasusBoots",
   "id": 2510,
+  "tier": null,
   "cost": 2000,
   "cost_text": "4 000",
   "shop_categories": [
@@ -13524,7 +13984,7 @@
    "boots"
   ],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -13583,6 +14043,7 @@
   "name_en": "Perpetual Cogwheel",
   "game_name": "Item_PerpetualCogwheel",
   "id": 2293,
+  "tier": null,
   "cost": 1325,
   "cost_text": "1 325",
   "shop_categories": [],
@@ -13648,12 +14109,13 @@
   "name_en": "Phantasmal Treads",
   "game_name": "Item_PhantasmalTreads",
   "id": 3624,
+  "tier": null,
   "cost": 1800,
   "cost_text": "4 400",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -13779,18 +14241,23 @@
  },
  {
   "slug": "phoenixs-talon-tier-iv",
-  "name_ru": "Коготь феникса",
-  "name_en": "Phoenix's Talon",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Коготь феникса IV",
+  "name_en": "Phoenix's Talon IV",
+  "game_name": "Item_PhoenixTalon",
+  "id": 3488,
+  "tier": "IV",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -13837,33 +14304,55 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "castSpeed": {
+    "label_ru": "Скорость произнесения",
+    "values": [
+     "1"
+    ]
+   },
+   "moveSpeed": {
+    "label_ru": "Скорость передвижения",
+    "values": [
+     "60"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
+  "mana_cost": [
+   75
+  ],
+  "cooldown": [
+   10000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 4,
+  "icon_url": "https://gamestorage.juvio.com/items/3488/icon.webp",
+  "icon_file": "images/items/3488.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/phoenixs-talon-tier-iv",
   "listed": true
  },
  {
   "slug": "phoenixs-veil-tier-i",
-  "name_ru": "Вуаль феникса",
-  "name_en": "Phoenix's Veil",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Вуаль феникса I",
+  "name_en": "Phoenix's Veil I",
+  "game_name": "Item_PhoenixVeil",
+  "id": 3491,
+  "tier": "I",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.\n\nЭтот предмет содержит пассивный бонус к магической броне, который не складывается с другими предметами на магическую броню.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -13916,16 +14405,33 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "maxHealth": {
+    "label_ru": "Здоровье",
+    "values": [
+     "150"
+    ]
+   },
+   "maxMana": {
+    "label_ru": "Мана",
+    "values": [
+     "150"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
+  "mana_cost": [
+   50
+  ],
+  "cooldown": [
+   90000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 9,
+  "icon_url": "https://gamestorage.juvio.com/items/3491/icon.webp",
+  "icon_file": "images/items/3491.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/phoenixs-veil-tier-i",
   "listed": true
  },
@@ -13935,6 +14441,7 @@
   "name_en": "Pickled Brain",
   "game_name": "Item_PickledBrain",
   "id": 2298,
+  "tier": null,
   "cost": 950,
   "cost_text": "950",
   "shop_categories": [
@@ -14012,6 +14519,7 @@
   "name_en": "Plated Greaves",
   "game_name": "Item_PlatedGreaves",
   "id": 2512,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 450",
   "shop_categories": [
@@ -14022,7 +14530,7 @@
    "boots armor"
   ],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -14186,6 +14694,7 @@
   "name_en": "Platemail",
   "game_name": "Item_Platemail",
   "id": 2299,
+  "tier": null,
   "cost": 1400,
   "cost_text": "1 400",
   "shop_categories": [
@@ -14255,6 +14764,7 @@
   "name_en": "Portal Key",
   "game_name": "Item_PortalKey",
   "id": 2300,
+  "tier": null,
   "cost": 2250,
   "cost_text": "2 250",
   "shop_categories": [
@@ -14267,7 +14777,7 @@
    "damage utility magic armor"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -14325,6 +14835,7 @@
   "name_en": "Post Haste",
   "game_name": "Item_PostHaste",
   "id": 2520,
+  "tier": null,
   "cost": 1300,
   "cost_text": "2 000",
   "shop_categories": [
@@ -14334,7 +14845,7 @@
    "boots"
   ],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -14401,6 +14912,7 @@
   "name_en": "Power Supply",
   "game_name": "Item_PowerSupply",
   "id": 2528,
+  "tier": null,
   "cost": 240,
   "cost_text": "540",
   "shop_categories": [
@@ -14410,7 +14922,7 @@
    "utility"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -14562,6 +15074,7 @@
   "name_en": "Pretender's Crown",
   "game_name": "Item_PretendersCrown",
   "id": 2301,
+  "tier": null,
   "cost": 165,
   "cost_text": "165",
   "shop_categories": [
@@ -14672,13 +15185,14 @@
   "name_en": "Protective Talisman",
   "game_name": "Item_ProtectiveTalisman",
   "id": 2530,
+  "tier": null,
   "cost": 25,
   "cost_text": "600",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "defense",
-   "initiation"
+   "защита",
+   "инициация"
   ],
   "tags_en": [
    "defense",
@@ -14786,12 +15300,13 @@
   "name_en": "Psionic Hood",
   "game_name": "Item_PsionicHood",
   "id": 3626,
+  "tier": null,
   "cost": 500,
   "cost_text": "3 750",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -14925,6 +15440,7 @@
   "name_en": "Punchdagger",
   "game_name": "Item_Punchdagger",
   "id": 2302,
+  "tier": null,
   "cost": 500,
   "cost_text": "500",
   "shop_categories": [
@@ -15015,6 +15531,7 @@
   "name_en": "Puzzlebox",
   "game_name": "Item_Puzzlebox",
   "id": 2531,
+  "tier": null,
   "cost": 1000,
   "cost_text": "2 350",
   "shop_categories": [
@@ -15024,7 +15541,7 @@
    "utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -15180,6 +15697,7 @@
   "name_en": "Quickblade",
   "game_name": "Item_Quickblade",
   "id": 2303,
+  "tier": null,
   "cost": 1000,
   "cost_text": "1 000",
   "shop_categories": [
@@ -15257,6 +15775,7 @@
   "name_en": "Refreshing Ornament",
   "game_name": "Item_RefreshingOrnament",
   "id": 2541,
+  "tier": null,
   "cost": 150,
   "cost_text": "550",
   "shop_categories": [
@@ -15266,7 +15785,7 @@
    "utility"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -15410,6 +15929,7 @@
   "name_en": "Restoration Stone",
   "game_name": "Item_RestorationStone",
   "id": 2543,
+  "tier": null,
   "cost": 1875,
   "cost_text": "5 150",
   "shop_categories": [
@@ -15419,7 +15939,7 @@
    "utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -15575,6 +16095,7 @@
   "name_en": "Riftshards",
   "game_name": "Item_Riftshards",
   "id": 2544,
+  "tier": null,
   "cost": 925,
   "cost_text": "3 325",
   "shop_categories": [
@@ -15584,7 +16105,7 @@
    "magic"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -15685,6 +16206,7 @@
   "name_en": "Ring of Sorcery",
   "game_name": "Item_RingOfSorcery",
   "id": 2545,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 430",
   "shop_categories": [
@@ -15694,7 +16216,7 @@
    "utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -15844,6 +16366,7 @@
   "name_en": "Ring of the Teacher",
   "game_name": "Item_RingOfTheTeacher",
   "id": 2546,
+  "tier": null,
   "cost": 0,
   "cost_text": "475",
   "shop_categories": [
@@ -15854,7 +16377,7 @@
    "utility armor"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -15992,6 +16515,7 @@
   "name_en": "Ringmail",
   "game_name": "Item_Ringmail",
   "id": 2304,
+  "tier": null,
   "cost": 450,
   "cost_text": "450",
   "shop_categories": [
@@ -16061,12 +16585,13 @@
   "name_en": "Runed Cleaver",
   "game_name": "Item_RunedCleaver",
   "id": 3085,
+  "tier": null,
   "cost": 350,
   "cost_text": "3 800",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -16192,6 +16717,7 @@
   "name_en": "Sacrificial Stone",
   "game_name": "Item_SacrificialStone",
   "id": 2549,
+  "tier": null,
   "cost": 420,
   "cost_text": "1 500",
   "shop_categories": [
@@ -16201,7 +16727,7 @@
    "utility"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -16337,6 +16863,7 @@
   "name_en": "Sand Scepter",
   "game_name": "Item_SandScepter",
   "id": 2550,
+  "tier": null,
   "cost": 800,
   "cost_text": "2 300",
   "shop_categories": [
@@ -16346,7 +16873,7 @@
    "utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -16448,6 +16975,7 @@
   "name_en": "Savage Mace",
   "game_name": "Item_SavageMace",
   "id": 2554,
+  "tier": null,
   "cost": 400,
   "cost_text": "4 800",
   "shop_categories": [
@@ -16457,7 +16985,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -16582,6 +17110,7 @@
   "name_en": "Scarab",
   "game_name": "Item_Scarab",
   "id": 2305,
+  "tier": null,
   "cost": 325,
   "cost_text": "325",
   "shop_categories": [
@@ -16666,6 +17195,7 @@
   "name_en": "Searing Light",
   "game_name": "Item_Searinglight",
   "id": 2555,
+  "tier": null,
   "cost": 0,
   "cost_text": "4 400",
   "shop_categories": [
@@ -16676,7 +17206,7 @@
    "damage magic"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -16796,12 +17326,13 @@
   "name_en": "Shadow Mist",
   "game_name": "Item_ShadowMist",
   "id": 2307,
+  "tier": null,
   "cost": 150,
   "cost_text": "150",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -16875,6 +17406,7 @@
   "name_en": "Shaman's Headdress",
   "game_name": "Item_ShamansHeaddress",
   "id": 2557,
+  "tier": null,
   "cost": 0,
   "cost_text": "2 150",
   "shop_categories": [
@@ -16884,7 +17416,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -16987,18 +17519,23 @@
  },
  {
   "slug": "shield-of-honor-tier-i",
-  "name_ru": "Щит чести",
-  "name_en": "Shield of Honor",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Щит чести I",
+  "name_en": "Shield of Honor I",
+  "game_name": "Item_ShieldOfHonor",
+  "id": 3492,
+  "tier": "I",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -17045,16 +17582,35 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "maxHealth": {
+    "label_ru": "Здоровье",
+    "values": [
+     "200"
+    ]
+   },
+   "healthRegen": {
+    "label_ru": "Регенерация здоровья",
+    "values": [
+     "5"
+    ]
+   },
+   "armor": {
+    "label_ru": "Броня",
+    "values": [
+     "6"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
   "cooldown": [],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 1,
+  "icon_url": "https://gamestorage.juvio.com/items/3492/icon.webp",
+  "icon_file": "images/items/3492.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/shield-of-honor-tier-i",
   "listed": true
  },
@@ -17064,6 +17620,7 @@
   "name_en": "Shield of the Five",
   "game_name": "Item_ShieldOfTheFive",
   "id": 2561,
+  "tier": null,
   "cost": 300,
   "cost_text": "800",
   "shop_categories": [
@@ -17073,7 +17630,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -17238,6 +17795,7 @@
   "name_en": "Shieldbreaker",
   "game_name": "Item_Shieldbreaker",
   "id": 2558,
+  "tier": null,
   "cost": 1000,
   "cost_text": "2 600",
   "shop_categories": [
@@ -17247,7 +17805,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -17339,6 +17897,7 @@
   "name_en": "Shrunken Head",
   "game_name": "Item_ShrunkenHead",
   "id": 2564,
+  "tier": null,
   "cost": 1300,
   "cost_text": "3 900",
   "shop_categories": [
@@ -17349,7 +17908,7 @@
    "armor utility"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -17463,12 +18022,13 @@
   "name_en": "Sinner's Inscription",
   "game_name": "Item_SinnersInscription",
   "id": 3395,
+  "tier": null,
   "cost": 500,
   "cost_text": "4 175",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -17606,6 +18166,7 @@
   "name_en": "Slayer",
   "game_name": "Item_Slayer",
   "id": 2309,
+  "tier": null,
   "cost": 2200,
   "cost_text": "2 200",
   "shop_categories": [
@@ -17682,6 +18243,7 @@
   "name_en": "Snake Bracelet",
   "game_name": "Item_SnakeBracelet",
   "id": 2310,
+  "tier": null,
   "cost": 1000,
   "cost_text": "1 000",
   "shop_categories": [],
@@ -17752,6 +18314,7 @@
   "name_en": "Sol's Bulwark",
   "game_name": "Item_SolsBulwark",
   "id": 2566,
+  "tier": null,
   "cost": 1050,
   "cost_text": "1 500",
   "shop_categories": [
@@ -17761,7 +18324,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -17866,6 +18429,7 @@
   "name_en": "Sorcery Boots",
   "game_name": "Item_SorceryBoots",
   "id": 2569,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 930",
   "shop_categories": [
@@ -17876,7 +18440,7 @@
    "boots utility"
   ],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -18026,6 +18590,7 @@
   "name_en": "Soulscream Ring",
   "game_name": "Item_SoulscreamRing",
   "id": 2572,
+  "tier": null,
   "cost": 165,
   "cost_text": "480",
   "shop_categories": [
@@ -18037,7 +18602,7 @@
    "damage armor magic"
   ],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -18162,6 +18727,7 @@
   "name_en": "Soultrap",
   "game_name": "Item_Soultrap",
   "id": 2573,
+  "tier": null,
   "cost": 585,
   "cost_text": "800",
   "shop_categories": [
@@ -18171,7 +18737,7 @@
    "utility"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -18317,12 +18883,13 @@
   "name_en": "Spell Sunder",
   "game_name": "Item_SpellSunder",
   "id": 2578,
+  "tier": null,
   "cost": 150,
   "cost_text": "2 675",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -18432,6 +18999,7 @@
   "name_en": "Spellshards",
   "game_name": "Item_SpellShards",
   "id": 2577,
+  "tier": null,
   "cost": 525,
   "cost_text": "2 300",
   "shop_categories": [
@@ -18441,7 +19009,7 @@
    "magic"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -18565,6 +19133,7 @@
   "name_en": "Spiked Bola",
   "game_name": "Item_SpikedBola",
   "id": 2582,
+  "tier": null,
   "cost": 110,
   "cost_text": "3 610",
   "shop_categories": [
@@ -18574,7 +19143,7 @@
    "utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -18712,6 +19281,7 @@
   "name_en": "Staff of the Master",
   "game_name": "Item_StaffOfTheMaster",
   "id": 2586,
+  "tier": null,
   "cost": 0,
   "cost_text": "4 200",
   "shop_categories": [
@@ -18722,7 +19292,7 @@
    "damage magic"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -18884,12 +19454,13 @@
   "name_en": "Starscribe Boots",
   "game_name": "Item_StarscribeBoots",
   "id": 2587,
+  "tier": null,
   "cost": 435,
   "cost_text": "4 125",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -19051,6 +19622,7 @@
   "name_en": "Steamboots",
   "game_name": "Item_Steamboots",
   "id": 2590,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 450",
   "shop_categories": [
@@ -19060,7 +19632,7 @@
    "boots"
   ],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -19178,6 +19750,7 @@
   "name_en": "Steamstaff",
   "game_name": "Item_Steamstaff",
   "id": 2311,
+  "tier": null,
   "cost": 800,
   "cost_text": "800",
   "shop_categories": [
@@ -19266,12 +19839,13 @@
   "name_en": "Storm Lance",
   "game_name": "Item_StormLance",
   "id": 3627,
+  "tier": null,
   "cost": 250,
   "cost_text": "1 100",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -19409,6 +19983,7 @@
   "name_en": "Stormspirit",
   "game_name": "Item_Stormspirit",
   "id": 2592,
+  "tier": null,
   "cost": 600,
   "cost_text": "2 650",
   "shop_categories": [
@@ -19418,7 +19993,7 @@
    "utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -19558,6 +20133,7 @@
   "name_en": "Striders",
   "game_name": "Item_Striders",
   "id": 2596,
+  "tier": null,
   "cost": 200,
   "cost_text": "700",
   "shop_categories": [
@@ -19567,7 +20143,7 @@
    "boots"
   ],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -19653,6 +20229,7 @@
   "name_en": "Sustainer",
   "game_name": "Item_Sustainer",
   "id": 2599,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 700",
   "shop_categories": [
@@ -19662,7 +20239,7 @@
    "armor"
   ],
   "tags": [
-   "supportive"
+   "поддержка"
   ],
   "tags_en": [
    "supportive"
@@ -19768,6 +20345,7 @@
   "name_en": "Sword of the High",
   "game_name": "Item_SwordOfTheHigh",
   "id": 2312,
+  "tier": null,
   "cost": 3400,
   "cost_text": "3 400",
   "shop_categories": [
@@ -19844,6 +20422,7 @@
   "name_en": "Symbol of Rage",
   "game_name": "Item_SymbolOfRage",
   "id": 2600,
+  "tier": null,
   "cost": 1000,
   "cost_text": "6 000",
   "shop_categories": [
@@ -19854,7 +20433,7 @@
    "damage armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -19992,6 +20571,7 @@
   "name_en": "Tablet of Command",
   "game_name": "Item_TabletOfCommand",
   "id": 2605,
+  "tier": null,
   "cost": 625,
   "cost_text": "1 775",
   "shop_categories": [
@@ -20001,7 +20581,7 @@
    "utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -20135,6 +20715,7 @@
   "name_en": "Temporal Beads",
   "game_name": "Item_TemporalBeads",
   "id": 3628,
+  "tier": null,
   "cost": 325,
   "cost_text": "1 100",
   "shop_categories": [
@@ -20145,7 +20726,7 @@
    "utility magic"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -20264,6 +20845,7 @@
   "name_en": "Thunderclaw",
   "game_name": "Item_Thunderclaw",
   "id": 2609,
+  "tier": null,
   "cost": 400,
   "cost_text": "2 800",
   "shop_categories": [
@@ -20273,7 +20855,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -20394,12 +20976,13 @@
   "name_en": "Tome of Elements",
   "game_name": "Item_TomeOfElements",
   "id": 2322,
+  "tier": null,
   "cost": 200,
   "cost_text": "200",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -20473,12 +21056,13 @@
   "name_en": "Toxin Claws",
   "game_name": "Item_ToxinClaws",
   "id": 2323,
+  "tier": null,
   "cost": 270,
   "cost_text": "270",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -20550,6 +21134,7 @@
   "name_en": "Trinket of Restoration",
   "game_name": "Item_TrinketOfRestoration",
   "id": 2325,
+  "tier": null,
   "cost": 350,
   "cost_text": "350",
   "shop_categories": [
@@ -20633,6 +21218,7 @@
   "name_en": "Twin Blades",
   "game_name": "Item_TwinBlades",
   "id": 2610,
+  "tier": null,
   "cost": 325,
   "cost_text": "3 100",
   "shop_categories": [
@@ -20642,7 +21228,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -20779,18 +21365,23 @@
  },
  {
   "slug": "twin-tiki-mask-tier-iv",
-  "name_ru": "Парная маска тики",
-  "name_en": "Twin Tiki Mask",
-  "game_name": null,
-  "id": null,
+  "name_ru": "Парная маска тики IV",
+  "name_en": "Twin Tiki Mask IV",
+  "game_name": "Item_TwinTikiMask",
+  "id": 3494,
+  "tier": "IV",
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
   "shop_categories_en": [],
-  "tags": [],
-  "tags_en": [],
-  "desc_ru": "",
-  "desc_en": "",
+  "tags": [
+   "Жар-птица"
+  ],
+  "tags_en": [
+   "phoenix"
+  ],
+  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
+  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
   "flavor_ru": "",
   "flavor_en": "",
   "tooltips": [
@@ -20854,16 +21445,49 @@
     ]
    }
   ],
-  "bonuses": {},
+  "bonuses": {
+   "strength": {
+    "label_ru": "Сила",
+    "values": [
+     "20"
+    ]
+   },
+   "agility": {
+    "label_ru": "Ловкость",
+    "values": [
+     "20"
+    ]
+   },
+   "intelligence": {
+    "label_ru": "Интеллект",
+    "values": [
+     "20"
+    ]
+   },
+   "maxHealth": {
+    "label_ru": "Здоровье",
+    "values": [
+     "450"
+    ]
+   },
+   "maxMana": {
+    "label_ru": "Мана",
+    "values": [
+     "450"
+    ]
+   }
+  },
   "components": [],
   "upgrades": [],
   "mana_cost": [],
-  "cooldown": [],
+  "cooldown": [
+   3000
+  ],
   "charge_cost": null,
   "stock": null,
-  "action_type": null,
-  "icon_url": null,
-  "icon_file": null,
+  "action_type": 2,
+  "icon_url": "https://gamestorage.juvio.com/items/3494/icon.webp",
+  "icon_file": "images/items/3494.webp",
   "source_url": "https://heroesofnewerth.com/ru/learnatorium/items/twin-tiki-mask-tier-iv",
   "listed": true
  },
@@ -20873,6 +21497,7 @@
   "name_en": "Ultor's Heavy Helm",
   "game_name": "Item_UltorsHeavyPlate",
   "id": 2614,
+  "tier": null,
   "cost": 675,
   "cost_text": "3 650",
   "shop_categories": [
@@ -20882,7 +21507,7 @@
    "armor"
   ],
   "tags": [
-   "defense"
+   "защита"
   ],
   "tags_en": [
    "defense"
@@ -21056,6 +21681,7 @@
   "name_en": "Veiled Rot",
   "game_name": "Item_VeiledRot",
   "id": 2327,
+  "tier": null,
   "cost": 75,
   "cost_text": "75",
   "shop_categories": [
@@ -21065,7 +21691,7 @@
    "consumable"
   ],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -21139,6 +21765,7 @@
   "name_en": "Void Talisman",
   "game_name": "Item_VoidTalisman",
   "id": 2617,
+  "tier": null,
   "cost": 1060,
   "cost_text": "1 600",
   "shop_categories": [
@@ -21149,7 +21776,7 @@
    "armor utility"
   ],
   "tags": [
-   "enchantment"
+   "зачарование"
   ],
   "tags_en": [
    "enchantment"
@@ -21267,6 +21894,7 @@
   "name_en": "Voltstone",
   "game_name": "Item_Voltstone",
   "id": 2331,
+  "tier": null,
   "cost": 700,
   "cost_text": "700",
   "shop_categories": [
@@ -21341,6 +21969,7 @@
   "name_en": "Ward of Revelation",
   "game_name": "Item_WardOfRevelation",
   "id": 2333,
+  "tier": null,
   "cost": 50,
   "cost_text": "50",
   "shop_categories": [
@@ -21350,7 +21979,7 @@
    "consumable"
   ],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -21422,6 +22051,7 @@
   "name_en": "Ward of Sight",
   "game_name": "Item_WardOfSight",
   "id": 2337,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [
@@ -21431,7 +22061,7 @@
    "consumable"
   ],
   "tags": [
-   "consumables"
+   "расходники"
   ],
   "tags_en": [
    "consumables"
@@ -21503,6 +22133,7 @@
   "name_en": "Warhammer",
   "game_name": "Item_Warhammer",
   "id": 2340,
+  "tier": null,
   "cost": 1600,
   "cost_text": "1 600",
   "shop_categories": [
@@ -21579,6 +22210,7 @@
   "name_en": "Warpcleft",
   "game_name": "Item_Warpcleft",
   "id": 2341,
+  "tier": null,
   "cost": 1800,
   "cost_text": "1 800",
   "shop_categories": [
@@ -21648,12 +22280,13 @@
   "name_en": "Warsteam Boots",
   "game_name": "Item_WarsteamBoots",
   "id": 3629,
+  "tier": null,
   "cost": 1650,
   "cost_text": "5 200",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "boots"
+   "ботинки"
   ],
   "tags_en": [
    "boots"
@@ -21799,6 +22432,7 @@
   "name_en": "Whispering Helm",
   "game_name": "Item_WhisperingHelm",
   "id": 2619,
+  "tier": null,
   "cost": 0,
   "cost_text": "1 800",
   "shop_categories": [
@@ -21809,7 +22443,7 @@
    "damage armor"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -21923,12 +22557,13 @@
   "name_en": "Wind Whistle",
   "game_name": "Item_WindWhistle",
   "id": 2342,
+  "tier": null,
   "cost": 200,
   "cost_text": "200",
   "shop_categories": [],
   "shop_categories_en": [],
   "tags": [
-   "initiation"
+   "инициация"
   ],
   "tags_en": [
    "initiation"
@@ -22023,6 +22658,7 @@
   "name_en": "Wingbow",
   "game_name": "Item_Wingbow",
   "id": 2623,
+  "tier": null,
   "cost": 0,
   "cost_text": "5 900",
   "shop_categories": [
@@ -22032,7 +22668,7 @@
    "damage"
   ],
   "tags": [
-   "damage"
+   "урон"
   ],
   "tags_en": [
    "damage"
@@ -22179,6 +22815,7 @@
   "name_en": "Token of Life",
   "game_name": "Item_TokenOfLife",
   "id": 2313,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22209,6 +22846,7 @@
   "name_en": "Token of Sight",
   "game_name": "Item_TokenOfSight",
   "id": 2316,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22239,6 +22877,7 @@
   "name_en": "Impaler",
   "game_name": "Item_Impaler",
   "id": 2255,
+  "tier": null,
   "cost": 150,
   "cost_text": "150",
   "shop_categories": [],
@@ -22269,6 +22908,7 @@
   "name_en": "Tower Tinkerer",
   "game_name": "Item_TowerTinkerer",
   "id": 3305,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22301,6 +22941,7 @@
   "name_en": "Token of Stealth",
   "game_name": "Item_TokenOfStealth",
   "id": 2320,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22335,6 +22976,7 @@
   "name_en": "Kong's Tiny Head",
   "game_name": "Item_ShrunkenHead_Consumable",
   "id": 2563,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22367,6 +23009,7 @@
   "name_en": "Phoenix Egg",
   "game_name": "Item_PhoenixEgg",
   "id": 2295,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22397,6 +23040,7 @@
   "name_en": "Monster Hunter",
   "game_name": "Item_MonsterHunter",
   "id": 2280,
+  "tier": null,
   "cost": 400,
   "cost_text": "400",
   "shop_categories": [],
@@ -22429,6 +23073,7 @@
   "name_en": "Teleportation Stone",
   "game_name": "Item_TeleportationStone",
   "id": 3297,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22463,6 +23108,7 @@
   "name_en": "Item_ChargedHammer",
   "game_name": "Item_ChargedHammer",
   "id": 2390,
+  "tier": null,
   "cost": 4600,
   "cost_text": "4600",
   "shop_categories": [
@@ -22504,6 +23150,7 @@
   "name_en": "Bananas",
   "game_name": "Item_Cheese",
   "id": 2234,
+  "tier": null,
   "cost": 50,
   "cost_text": "50",
   "shop_categories": [],
@@ -22536,6 +23183,7 @@
   "name_en": "Raven",
   "game_name": "Item_Raven",
   "id": 3296,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -22566,642 +23214,11 @@
  },
  {
   "slug": null,
-  "name_ru": "Наручи Углекамня\nУровень II",
-  "name_en": "Emberstone Bracers\\n^vTier II^*",
-  "game_name": "Item_EmberstoneBracers",
-  "id": 3461,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.\n\nЭтот предмет содержит пассивный бонус модификатора сокращения перезарядки способностей, который не складывается с другими предметами с модификатором сокращения перезарядки способностей.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Ability Cooldown Reduction Modifier bonus which does not stack with other Ability Cooldown Reduction Modifier items.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "strength": {
-    "label_ru": "Сила",
-    "values": [
-     "10"
-    ]
-   },
-   "agility": {
-    "label_ru": "Ловкость",
-    "values": [
-     "10"
-    ]
-   },
-   "intelligence": {
-    "label_ru": "Интеллект",
-    "values": [
-     "10"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [
-   2000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3461/icon.webp",
-  "icon_file": "images/items/3461.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Святая ручная граната\nУровень III",
-  "name_en": "Holy Hand Grenade\\n^vTier III^*",
-  "game_name": "Item_HolyHandGrenade",
-  "id": 3474,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "maxMana": {
-    "label_ru": "Мана",
-    "values": [
-     "500"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [
-   0
-  ],
-  "cooldown": [
-   60000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 4,
-  "icon_url": "https://gamestorage.juvio.com/items/3474/icon.webp",
-  "icon_file": "images/items/3474.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Пылающий нрав\nУровень IV",
-  "name_en": "Burning Temper\\n^vTier IV^*",
-  "game_name": "Item_BurningTemper",
-  "id": 3453,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "strength": {
-    "label_ru": "Сила",
-    "values": [
-     "25"
-    ]
-   },
-   "maxHealth": {
-    "label_ru": "Здоровье",
-    "values": [
-     "625"
-    ]
-   },
-   "attackSpeed": {
-    "label_ru": "Скорость атаки",
-    "values": [
-     "0.7"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3453/icon.webp",
-  "icon_file": "images/items/3453.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Шлем Огненных земель\nУровень IV",
-  "name_en": "Helm of the Firelands\\n^vTier IV^*",
-  "game_name": "Item_HelmOfTheFirelands",
-  "id": 3472,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "strength": {
-    "label_ru": "Сила",
-    "values": [
-     "15"
-    ]
-   },
-   "agility": {
-    "label_ru": "Ловкость",
-    "values": [
-     "50"
-    ]
-   },
-   "intelligence": {
-    "label_ru": "Интеллект",
-    "values": [
-     "15"
-    ]
-   },
-   "attackSpeed": {
-    "label_ru": "Скорость атаки",
-    "values": [
-     "0.45"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3472/icon.webp",
-  "icon_file": "images/items/3472.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Парная маска тики\nУровень IV",
-  "name_en": "Twin Tiki Mask\\n^vTier IV^*",
-  "game_name": "Item_TwinTikiMask",
-  "id": 3494,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "strength": {
-    "label_ru": "Сила",
-    "values": [
-     "20"
-    ]
-   },
-   "agility": {
-    "label_ru": "Ловкость",
-    "values": [
-     "20"
-    ]
-   },
-   "intelligence": {
-    "label_ru": "Интеллект",
-    "values": [
-     "20"
-    ]
-   },
-   "maxHealth": {
-    "label_ru": "Здоровье",
-    "values": [
-     "450"
-    ]
-   },
-   "maxMana": {
-    "label_ru": "Мана",
-    "values": [
-     "450"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [
-   3000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 2,
-  "icon_url": "https://gamestorage.juvio.com/items/3494/icon.webp",
-  "icon_file": "images/items/3494.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Коготь феникса\nУровень IV",
-  "name_en": "Phoenix's Talon\\n^vTier IV^*",
-  "game_name": "Item_PhoenixTalon",
-  "id": 3488,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "castSpeed": {
-    "label_ru": "Скорость произнесения",
-    "values": [
-     "1"
-    ]
-   },
-   "moveSpeed": {
-    "label_ru": "Скорость передвижения",
-    "values": [
-     "60"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [
-   75
-  ],
-  "cooldown": [
-   10000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 4,
-  "icon_url": "https://gamestorage.juvio.com/items/3488/icon.webp",
-  "icon_file": "images/items/3488.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Мимолётное перо Пушистика\nУровень I",
-  "name_en": "Fluffy's Fleeting Feather\\n^vTier I^*",
-  "game_name": "Item_FluffyFleetingFeather",
-  "id": 3465,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "moveSpeed": {
-    "label_ru": "Скорость передвижения",
-    "values": [
-     "30"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [
-   50
-  ],
-  "cooldown": [
-   30000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 5,
-  "icon_url": "https://gamestorage.juvio.com/items/3465/icon.webp",
-  "icon_file": "images/items/3465.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Клятва хранителя пламени\nУровень II",
-  "name_en": "Flamekeeper's Oath\\n^vTier II^*",
-  "game_name": "Item_FlamekeeperOath",
-  "id": 3464,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "intelligence": {
-    "label_ru": "Интеллект",
-    "values": [
-     "17"
-    ]
-   },
-   "healthRegen": {
-    "label_ru": "Регенерация здоровья",
-    "values": [
-     "9"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [
-   50
-  ],
-  "cooldown": [
-   60000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 5,
-  "icon_url": "https://gamestorage.juvio.com/items/3464/icon.webp",
-  "icon_file": "images/items/3464.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Багровый страж\nУровень III",
-  "name_en": "Crimson Guard\\n^vTier III^*",
-  "game_name": "Item_CrimsonGuard",
-  "id": 3459,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.\n\nЭтот предмет содержит пассивный бонус к магической броне, который не складывается с другими предметами на магическую броню.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "healthRegen": {
-    "label_ru": "Регенерация здоровья",
-    "values": [
-     "15"
-    ]
-   },
-   "damage": {
-    "label_ru": "Урон от атаки",
-    "values": [
-     "55"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [
-   90000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3459/icon.webp",
-  "icon_file": "images/items/3459.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Обсидиановое копьё\nУровень II",
-  "name_en": "Obsidian Spear\\n^vTier II^*",
-  "game_name": "Item_ObsidianSpear",
-  "id": 3486,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "intelligence": {
-    "label_ru": "Интеллект",
-    "values": [
-     "15"
-    ]
-   },
-   "damage": {
-    "label_ru": "Урон от атаки",
-    "values": [
-     "35"
-    ]
-   },
-   "moveSpeed": {
-    "label_ru": "Скорость передвижения",
-    "values": [
-     "20"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3486/icon.webp",
-  "icon_file": "images/items/3486.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Клинок хаоса\nУровень IV",
-  "name_en": "Chaosbrand\\n^vTier IV^*",
-  "game_name": "Item_Chaosbrand",
-  "id": 3454,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "strength": {
-    "label_ru": "Сила",
-    "values": [
-     "40"
-    ]
-   },
-   "agility": {
-    "label_ru": "Ловкость",
-    "values": [
-     "40"
-    ]
-   },
-   "intelligence": {
-    "label_ru": "Интеллект",
-    "values": [
-     "40"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [
-   0
-  ],
-  "cooldown": [
-   120000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 7,
-  "icon_url": "https://gamestorage.juvio.com/items/3454/starting.webp",
-  "icon_file": "images/items/3454.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Сфера Лагуны\nУровень III",
-  "name_en": "Laguna Orb\\n^vTier III^*",
-  "game_name": "Item_LagunaOrb",
-  "id": 3477,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "attackSpeed": {
-    "label_ru": "Скорость атаки",
-    "values": [
-     "0.55"
-    ]
-   },
-   "damage": {
-    "label_ru": "Урон от атаки",
-    "values": [
-     "45"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3477/icon.webp",
-  "icon_file": "images/items/3477.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
   "name_ru": "Жетон предмета феникса",
   "name_en": "Phoenix Item Token",
   "game_name": "Item_Phoenix_ItemToken",
   "id": 3495,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -23232,51 +23249,11 @@
  },
  {
   "slug": null,
-  "name_ru": "Сердце огня\nУровень I",
-  "name_en": "Heart of Fire\\n^vTier I^*",
-  "game_name": "Item_HeartOfFire",
-  "id": 3470,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "healthRegen": {
-    "label_ru": "Регенерация здоровья",
-    "values": [
-     "6"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3470/icon.webp",
-  "icon_file": "images/items/3470.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Teleportation Stone",
+  "name_ru": "Камень телепортации",
   "name_en": "Teleportation Stone",
   "game_name": "Item_TeleportationStone_MidWars",
   "id": 3527,
+  "tier": null,
   "cost": 0,
   "cost_text": "",
   "shop_categories": [],
@@ -23302,373 +23279,6 @@
   "action_type": 4,
   "icon_url": "https://gamestorage.juvio.com/items/3527/icon.webp",
   "icon_file": "images/items/3527.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Серная пластина\nУровень II",
-  "name_en": "Brimstone Plate\\n^vTier II^*",
-  "game_name": "Item_BrimstonePlate",
-  "id": 3451,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "healthRegen": {
-    "label_ru": "Регенерация здоровья",
-    "values": [
-     "14"
-    ]
-   },
-   "armor": {
-    "label_ru": "Броня",
-    "values": [
-     "10"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3451/icon.webp",
-  "icon_file": "images/items/3451.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Магмовая рукавица\nУровень III",
-  "name_en": "Magma Gauntlet\\n^vTier III^*",
-  "game_name": "Item_MagmaGauntlet",
-  "id": 3483,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "strength": {
-    "label_ru": "Сила",
-    "values": [
-     "14"
-    ]
-   },
-   "maxHealth": {
-    "label_ru": "Здоровье",
-    "values": [
-     "350"
-    ]
-   },
-   "healthRegen": {
-    "label_ru": "Регенерация здоровья",
-    "values": [
-     "8"
-    ]
-   },
-   "armor": {
-    "label_ru": "Броня",
-    "values": [
-     "12"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [
-   75
-  ],
-  "cooldown": [
-   15000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 4,
-  "icon_url": "https://gamestorage.juvio.com/items/3483/icon.webp",
-  "icon_file": "images/items/3483.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Щит чести\nУровень I",
-  "name_en": "Shield of Honor\\n^vTier I^*",
-  "game_name": "Item_ShieldOfHonor",
-  "id": 3492,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "maxHealth": {
-    "label_ru": "Здоровье",
-    "values": [
-     "200"
-    ]
-   },
-   "healthRegen": {
-    "label_ru": "Регенерация здоровья",
-    "values": [
-     "5"
-    ]
-   },
-   "armor": {
-    "label_ru": "Броня",
-    "values": [
-     "6"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3492/icon.webp",
-  "icon_file": "images/items/3492.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Золотая досягаемость\nУровень I",
-  "name_en": "Golden Reach\\n^vTier I^*",
-  "game_name": "Item_GoldenReach",
-  "id": 3469,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "attackSpeed": {
-    "label_ru": "Скорость атаки",
-    "values": [
-     "0.2"
-    ]
-   },
-   "damage": {
-    "label_ru": "Урон от атаки",
-    "values": [
-     "20"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [
-   5000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3469/icon.webp",
-  "icon_file": "images/items/3469.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Оперённые стрелы Пушистика\nУровень III",
-  "name_en": "Fluffy's Fletching Arrows\\n^vTier III^*",
-  "game_name": "Item_FluffyFletchingArrows",
-  "id": 3467,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "damage": {
-    "label_ru": "Урон от атаки",
-    "values": [
-     "40"
-    ]
-   },
-   "attackRange": {
-    "label_ru": "Дальность атаки",
-    "values": [
-     "100"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [
-   30000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 9,
-  "icon_url": "https://gamestorage.juvio.com/items/3467/icon.webp",
-  "icon_file": "images/items/3467.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Последний вопль\nУровень II",
-  "name_en": "Last Wail\\n^vTier II^*",
-  "game_name": "Item_LastWail",
-  "id": 3479,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "strength": {
-    "label_ru": "Сила",
-    "values": [
-     "15"
-    ]
-   },
-   "agility": {
-    "label_ru": "Ловкость",
-    "values": [
-     "10"
-    ]
-   },
-   "intelligence": {
-    "label_ru": "Интеллект",
-    "values": [
-     "10"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [],
-  "cooldown": [
-   90000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 1,
-  "icon_url": "https://gamestorage.juvio.com/items/3479/icon.webp",
-  "icon_file": "images/items/3479.webp",
-  "source_url": null,
-  "listed": false
- },
- {
-  "slug": null,
-  "name_ru": "Вуаль феникса\nУровень I",
-  "name_en": "Phoenix's Veil\\n^vTier I^*",
-  "game_name": "Item_PhoenixVeil",
-  "id": 3491,
-  "cost": 0,
-  "cost_text": "",
-  "shop_categories": [],
-  "shop_categories_en": [],
-  "tags": [
-   "phoenix"
-  ],
-  "tags_en": [
-   "phoenix"
-  ],
-  "desc_ru": "Реликвия, выжженная в бытие смертью вечной Жар-птицы.\n\nЭтот предмет содержит пассивный бонус к магической броне, который не складывается с другими предметами на магическую броню.",
-  "desc_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
-  "flavor_ru": "",
-  "flavor_en": "",
-  "tooltips": [],
-  "bonuses": {
-   "maxHealth": {
-    "label_ru": "Здоровье",
-    "values": [
-     "150"
-    ]
-   },
-   "maxMana": {
-    "label_ru": "Мана",
-    "values": [
-     "150"
-    ]
-   }
-  },
-  "components": [],
-  "upgrades": [],
-  "mana_cost": [
-   50
-  ],
-  "cooldown": [
-   90000
-  ],
-  "charge_cost": null,
-  "stock": null,
-  "action_type": 9,
-  "icon_url": "https://gamestorage.juvio.com/items/3491/icon.webp",
-  "icon_file": "images/items/3491.webp",
   "source_url": null,
   "listed": false
  }

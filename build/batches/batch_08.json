@@ -2,126 +2,6 @@
  "batch": 8,
  "segments": [
   {
-   "id": "ability:Ability_Accursed3:desc",
-   "en": "Your attacks and abilities apply Sear to enemies that slows their Movement Speed by -5 / -10 / -15 / -20% for 2 seconds. Allies who attack a target afflicted with Sear gain 10 / 20 / 30 / 40 Attack Speed and 10% Movement Speed.\n\nActivate to create a Searing Flame on the ground for 4 seconds, dealing 10 / 20 / 30 / 40 Magic Damage per second to enemies and Healing yourself for 8 / 12 / 16 / 20 + 0.4 / 0.6 / 0.8 / 1% of your Max Health per second."
-  },
-  {
-   "id": "ability:Ability_Accursed3:name",
-   "en": "Sear"
-  },
-  {
-   "id": "ability:Ability_Accursed4:desc",
-   "en": "Surround yourself with a powerful fire tornado, removing Debuffs and converting 100% of damage taken to Health gained for 3 / 4 / 5 seconds.\n\nStaff of the Master increases the duration to 5 / 6 / 7 seconds and allows Flame Consumption to be cast while Silenced or Stunned."
-  },
-  {
-   "id": "ability:Ability_Accursed4:name",
-   "en": "Flame Consumption"
-  },
-  {
-   "id": "hero:accursed:lore",
-   "en": "Many have speculated as to what great, damned warrior now lives in torment within the burning armor that marches alongside the Hellbourne army. The Accursed, as he is known, screams in agony as he brings fiery devastation to his foes, but his actions seem driven more by a desire to find oblivion than by malice."
-  },
-  {
-   "id": "hero:accursed:name",
-   "en": "Accursed"
-  },
-  {
-   "id": "ability:Ability_Tempest1:desc",
-   "en": "Blast an enemy unit with glacial ice 3 times, dealing 30 / 50 / 70 / 90 Magic Damage and stunning for 0.25 / 0.5 / 0.75 / 1 seconds with each instance. Instances occur in 2 second intervals.\n\nStaff of the Master effect: Damage Type is changed to True."
-  },
-  {
-   "id": "ability:Ability_Tempest1:name",
-   "en": "Glacial Blasts"
-  },
-  {
-   "id": "ability:Ability_Tempest2:desc",
-   "en": "Sacrifice a creep to spawn 3 Elementals that last for 35 seconds. After an Elemental attacks 6 times, it will split into two elementals. Elementals have a ranged attack of 20 / 26 / 32 / 38 Physical Damage and 240 / 270 / 300 / 330 Health.\n\nLevel 1 of this ability cannot target allied units.\n\nStaff of the Master effect: Damage Type is changed to True."
-  },
-  {
-   "id": "ability:Ability_Tempest2:name",
-   "en": "Elemental"
-  },
-  {
-   "id": "ability:Ability_Tempest3:desc",
-   "en": "Travel to target location and spawn a Meteor on landing.\n\nThe Meteor's flames last 8 seconds and deals 2 / 3 / 4 / 5% of the enemy's Max Health as True Damage per second.\n\nGoes on a 3 second cooldown when taking damage from enemy players."
-  },
-  {
-   "id": "ability:Ability_Tempest3:name",
-   "en": "Meteor"
-  },
-  {
-   "id": "ability:Ability_Tempest4:desc",
-   "en": "Channel an Elemental Void in target location for up to 4 seconds. Enemies who are in the Void are Stunned, pulled towards the center, and take up to 200 / 400 / 600 Magic Damage.\n\nStaff Effect: Damage Type is changed to True, and decreases cooldown to 120 seconds."
-  },
-  {
-   "id": "ability:Ability_Tempest4:name",
-   "en": "Elemental Void"
-  },
-  {
-   "id": "hero:tempest:lore",
-   "en": "Spirits born of the elements, Tempests howl across the land raining fire and ice alike, indeed even calling great meteors from the heavens. Summoned of old by the Beast Horde, these ethereal beings now are summoners themselves, bringing elementals and even shadows of themselves onto the battlefield. Even their allies view these strange beings with awe bordering on fear."
-  },
-  {
-   "id": "hero:tempest:name",
-   "en": "Tempest"
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor1:desc",
-   "en": "Create a Contraption at your location that has a 1 second activation delay and lasts for 16 seconds. When an enemy gets into a 235 radius of the Contraption, it will explode dealing 105 / 160 / 215 / 270 Magic Damage in a 260 radius. Gives 400 Clearvision around it."
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor1:name",
-   "en": "Magnetic Contraption"
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor2:desc",
-   "en": "Magnetize an enemy unit, pulling them towards you and stunning them for 1.2 / 1.5 / 1.8 / 2.1 seconds."
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor2:name",
-   "en": "Opposite Charges"
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor3:desc",
-   "en": "Charges you with energy after casting a spell, adding 40 / 60 / 80 / 100 Magic Damage to your next attack in a 300 radius and apply -80% Movement Speed and -50 Attack Speed for 0.6 seconds.\n\nStaff of the Master increases damage dealt by 3% of your max Mana."
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor3:name",
-   "en": "Electric Frenzy"
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor4:desc",
-   "en": "Mana cost: 11% of Max Mana.\n\nGrants 2 / 3 / 4 + 0 / 40 / 80% Mana Regeneration per second.\n\nTravel to target location at 1500 / 2000 / 2500 Movement Speed, draining 10 + 0.9% of his Max Mana per 100 units travelled. You become Perplexed for 0.8 seconds upon stopping.\n\nDeals 10 / 15 / 20 Magic Damage for every 100 units traveled.\n\nStaff of the Master causes this ability to no longer Perplex Doctor Repulsor."
-  },
-  {
-   "id": "ability:Ability_DoctorRepulsor4:name",
-   "en": "Ludicrous Speed"
-  },
-  {
-   "id": "hero:doctor-repulsor:lore",
-   "en": "The storied professor of archaeology had never been content. The earth was full of artifacts; artifacts that held secrets to the prior lives of men. Science, psychology, sociology... the forgotten vices of man and the primal tenets of the Hellbourne, poured into the professor as he absorbed the forbidden knowledge and was consumed. Devoid of free will, he is now a slave to the power he once coveted."
-  },
-  {
-   "id": "hero:doctor-repulsor:name",
-   "en": "Doctor Repulsor"
-  },
-  {
-   "id": "ability:Ability_Pharaoh1:desc",
-   "en": "Conjure plumes of fire that hit a random target around you every 0.75 seconds for 10 seconds.\n\nEach impact deals 25 / 50 / 75 / 100 Magic Damage and stuns for 0.1 second Stun."
-  },
-  {
-   "id": "ability:Ability_Pharaoh1:name",
-   "en": "Hellfire"
-  },
-  {
-   "id": "ability:Ability_Pharaoh2:desc",
-   "en": "Spawn 10 mummies in a ring around you for 3 / 4 / 5 / 6 seconds.\n\nEnemies that touch a mummy get pushed back by 250 units and take 80 / 120 / 160 / 200 Magic Damage, lose 40 / 60 / 80 / 100 Mana and get Mini-Stunned. Mummies die in 3 hits from other heroes and 1 hit from you.\n\nMummies can be killed early by activating again."
-  },
-  {
-   "id": "ability:Ability_Pharaoh2:name",
-   "en": "Wall of Mummies"
-  },
-  {
    "id": "ability:Ability_Pharaoh3:desc",
    "en": "Unleash a tormented soul towards a target location globally, granting vision during its flight. Deals 80 / 120 / 160 / 200 Magic Damage and applies a tapering 60% Movement Speed Slow for 1.5 seconds on impact."
   },
@@ -472,8 +352,128 @@
   {
    "id": "ability:Ability_Nymphora1:name",
    "en": "Volatile Pod"
+  },
+  {
+   "id": "ability:Ability_Nymphora2:desc",
+   "en": "Shoot forth a wisp in target direction which will then return back to you, dealing 50 / 80 / 110 / 140 Magic Damage and stunning for 1 / 1.1 / 1.2 / 1.3 seconds each time the wisp touches enemy units."
+  },
+  {
+   "id": "ability:Ability_Nymphora2:name",
+   "en": "Nymphora's Zeal"
+  },
+  {
+   "id": "ability:Ability_Nymphora3:desc",
+   "en": "Bless an ally with your grace, restoring 85 / 160 / 230 / 300 Mana over 3 seconds and granting 100 Movement Speed for the duration.\n\nExpires upon taking Damage from enemy player-controlled units."
+  },
+  {
+   "id": "ability:Ability_Nymphora3:name",
+   "en": "Grace of the Nymph"
+  },
+  {
+   "id": "ability:Ability_Nymphora4:desc",
+   "en": "Channel for 5 seconds to teleport to target location with the nearest 1 / 2 / 3 allied heroes.\n\nStaff of the Master reduces cast time to 3.5 seconds, increases the number of teleported heroes to 3 / 4 / 5 & teleport radius, and automatically casts Volatile Pod, Grace of the Nymph and 4 instances of Nymphora's Zeal (stun only) in a 600 radius of your targeted location when the channel finishes."
+  },
+  {
+   "id": "ability:Ability_Nymphora4:name",
+   "en": "Teleport"
+  },
+  {
+   "id": "hero:nymphora:lore",
+   "en": "Nymphora has long been a protectress of Newerth's secret beauties, its secluded glades and crystal springs. One might think that the paragon of butterflies and skylarks would have little role in the brutal carnage that has engulfed the world, but one need only see the tiny fangs Revealed by her smile to know that she holds secret dangers of her own."
+  },
+  {
+   "id": "hero:nymphora:name",
+   "en": "Nymphora"
+  },
+  {
+   "id": "ability:Ability_Rhapsody1:desc",
+   "en": "Sing a mind-shattering verse to an enemy unit, dealing 50 / 60 / 65 / 70 Magic Damage and stunning for 1 second. Staccato then gains 1 / 2 / 3 / 4 charges for 5 seconds. Consume a charge to deal 50 Magic Damage and stunning for 0.25 second Stun to the target."
+  },
+  {
+   "id": "ability:Ability_Rhapsody1:name",
+   "en": "Staccato"
+  },
+  {
+   "id": "ability:Ability_Rhapsody2:desc",
+   "en": "Create a dance floor at target location for 6 seconds. Enemies on the dance floor take 18 / 27 / 36 / 45 Magic Damage per second (0.75x if moving) and allies heal 10 / 18 / 26 / 34 Health per second (1.25x if moving)."
+  },
+  {
+   "id": "ability:Ability_Rhapsody2:name",
+   "en": "Disco Inferno"
+  },
+  {
+   "id": "ability:Ability_Rhapsody3:desc",
+   "en": "Provides nearby allied heroes 0 / 0.5 / 1 / 1.5 / 2 Magic Armor Penetration, 0 / 8 / 12 / 16 / 20% Healing Output Increase, and 0 / 20 / 40 / 60 / 80 Cast Speed.\n\nActivate this ability to cast Disco Inferno on yourself and have its effects follow you for the duration."
+  },
+  {
+   "id": "ability:Ability_Rhapsody3:name",
+   "en": "Arcane Hymn"
+  },
+  {
+   "id": "ability:Ability_Rhapsody4:desc",
+   "en": "Channel for up to 4 / 5 / 6 seconds, granting other allies 100% Physical and Magic Damage Reduction in a 500 radius.\n\nStaff of the Master allows you to move while channeling. Increases duration to 5 / 6 / 7."
+  },
+  {
+   "id": "ability:Ability_Rhapsody4:name",
+   "en": "Protective Melody"
+  },
+  {
+   "id": "hero:rhapsody:lore",
+   "en": "A long, long time ago, I can still remember how that Rhapsody came to join the Legion. She knew if she had her chance, she could make the Malphas sing and dance, and maybe it would stop killing her fans. But then she ran into Slither, who poisoned her fans there and hither, she could no longer bear it, so she did so swear it. She pledged her life to the Legion cause, took Jeraziah as her boss, who consoled Rhapsody for her loss, and vowed to be at her side."
+  },
+  {
+   "id": "hero:rhapsody:name",
+   "en": "Rhapsody"
+  },
+  {
+   "id": "ability:Ability_Riftwalker1:desc",
+   "en": "Tear a hole in reality, collapsing in on itself after a 1.5 second delay, dealing 120 / 160 / 200 / 240 Magic Damage and pulling enemies in the radius towards the center. Deals an additional 10 / 12 / 14 / 16 damage for every enemy hero pulled."
+  },
+  {
+   "id": "ability:Ability_Riftwalker1:name",
+   "en": "Cascade Event"
+  },
+  {
+   "id": "ability:Ability_Riftwalker2:desc",
+   "en": "Apply a 30 / 35 / 40 / 45% Movement Speed Slow to an enemy for 4 seconds. Every time the target takes damage, the Slow is increased by 4 / 6 / 8 / 10%, up to 50 / 65 / 80 / 95%."
+  },
+  {
+   "id": "ability:Ability_Riftwalker2:name",
+   "en": "Shared Existence"
+  },
+  {
+   "id": "ability:Ability_Riftwalker3:desc",
+   "en": "Rip a temporary hole through the cosmos, instantly damaging enemies inside of the inner radius for 80 / 140 / 170 / 200 Magic Damage.\n\nThe Rift lingers for 3.6 seconds, dealing Magic Damage every 0.6 seconds. The damage increases with each pulse, up to a max of 150 / 200 / 250 / 300 Magic Damage over the whole duration."
+  },
+  {
+   "id": "ability:Ability_Riftwalker3:name",
+   "en": "Rift Burn"
+  },
+  {
+   "id": "ability:Ability_Riftwalker4:desc",
+   "en": "Channel for 0.5 to 2 seconds to teleport to target location, dealing up to 250 / 350 / 450 Magic Damage and up to 2 / 2.25 / 2.5 seconds Stun in the area.\n\nStaff of the Master Activate again to teleport back dragging all enemies with you. Increases cast range to 1400."
+  },
+  {
+   "id": "ability:Ability_Riftwalker4:name",
+   "en": "Wormhole"
+  },
+  {
+   "id": "hero:riftwalker:lore",
+   "en": "Manipulator of the forbidden arts, she reaches into the realms of the ancient evils. She seeks to discover more secrets that the Legion has forgotten, lest the Elder Gods awaken. Tapping into the darkness, she draws forth unholy power to aid the hordes of her liege. Do not let her pleasant demeanor fool you. The Riftwalker fears nothing and will serve only those who will aid her mad quest for power."
+  },
+  {
+   "id": "hero:riftwalker:name",
+   "en": "Riftwalker"
+  },
+  {
+   "id": "ability:Ability_Parasite1:desc",
+   "en": "Leech the essence of an enemy, dealing 90 / 150 / 210 / 270 Magic Damage and stealing 50 / 75 / 100 / 125 Movement Speed for 4 seconds."
+  },
+  {
+   "id": "ability:Ability_Parasite1:name",
+   "en": "Leech"
   }
  ],
  "count": 118,
- "chars": 17844
+ "chars": 17481
 }

@@ -2,70 +2,6 @@
  "batch": 7,
  "segments": [
   {
-   "id": "ability:Ability_PuppetMaster3:desc",
-   "en": "Grants every 4th Attack a 1.5 / 1.75 / 2 / 2.25x Critical Strike with 25 / 50 / 75 / 100% Splash Damage.\n\nNot attacking for 12 / 10 / 8 / 6 seconds removes 1 charge on the skill, reducing the number of attacks to proc the next Whiplash instance."
-  },
-  {
-   "id": "ability:Ability_PuppetMaster3:name",
-   "en": "Whiplash"
-  },
-  {
-   "id": "ability:Ability_PuppetMaster4:desc",
-   "en": "Grants 15 / 30 / 45 Attack Speed.\n\nTarget an enemy unit to spawn an attackable 500 / 750 / 1000 Health Puppet linked to them with a leash range of 1500. The Puppet deals Magic Damage to the target equal to 110 / 120 / 130% of the incoming damage.\n\nAll Debuffs and Stuns applied to the Puppet are transferred to the linked target. Upon reaching 0 HP, Voodoo Puppet persists for another 1.5 / 2.25 / 3 seconds.\n\nStaff of the Master increases the Magic Damage taken to 130 / 155 / 180%. Leash range increased to 2000 units."
-  },
-  {
-   "id": "ability:Ability_PuppetMaster4:name",
-   "en": "Voodoo Puppet"
-  },
-  {
-   "id": "hero:puppet-master:lore",
-   "en": "Although all the daemons of the Hellbourne ranks are terrifying, few deserve to be called \"creepy.\" Yet that is the best word for the Puppet Master, whose smirks and gibbers and cackles of glee bespeak not just the specter of death, but something worse. His puppets are offenses to life -- either false things imbued with stolen life, or living things twisted to his will."
-  },
-  {
-   "id": "hero:puppet-master:name",
-   "en": "Puppet Master"
-  },
-  {
-   "id": "ability:Ability_Pestilence1:desc",
-   "en": "Take Flight to increase your Movement Speed by 15 / 30 / 45 / 60% and gain unitwalking for 10 seconds.\n\nFlight can be activated again once for 25 Mana to fly to a target location with 600 / 750 / 900 / 1050 Range, reducing the bonus movement speed by half afterwards.\n\nGoes on a 3 second cooldown if damaged by a player-controlled unit."
-  },
-  {
-   "id": "ability:Ability_Pestilence1:name",
-   "en": "Flight"
-  },
-  {
-   "id": "ability:Ability_Pestilence2:desc",
-   "en": "Call on the aid of your underground insect brethren to strike nearby enemies, dealing 75 / 125 / 175 / 225 Physical Damage and stunning them for 1.25 / 1.5 / 1.75 / 2 seconds and a -20% Movement Speed for 2 seconds afterwards."
-  },
-  {
-   "id": "ability:Ability_Pestilence2:name",
-   "en": "Impale"
-  },
-  {
-   "id": "ability:Ability_Pestilence3:desc",
-   "en": "Grants your attacks a 25% chance to Bash, stunning for 0.9 / 1 / 1.1 / 1.2 seconds and dealing 40 / 60 / 80 / 100 bonus Physical Damage.\n\nIf Gore is off-cooldown, when killing a lane creep, their body is launched 700 units in the direction that you are facing, dealing 40 / 60 / 80 / 100 Physical damage and applying a 0.5 / 0.55 / 0.6 / 0.65 second Stun.\n\nNon-hero enemies receive a 2 second Stun.\n\nDoes not stack with other forms of Bash."
-  },
-  {
-   "id": "ability:Ability_Pestilence3:name",
-   "en": "Gore"
-  },
-  {
-   "id": "ability:Ability_Pestilence4:desc",
-   "en": "Release a swarm of locusts at an enemy to Reveal it and apply -7 / -12 / -17 Armor for 16 / 20 / 24 seconds.\n\nStaff of the Master causes the ability to apply to all enemies in a targeted cone area, and deals 50 / 100 / 150 Physical Damage on impact."
-  },
-  {
-   "id": "ability:Ability_Pestilence4:name",
-   "en": "Swarm"
-  },
-  {
-   "id": "hero:pestilence:lore",
-   "en": "Once a councilor to the Moon Queen, Pestilence betrayed his people -- for as a male, he could never have come to rule them himself. With his own powers augmented by the Hellbourne, he is as strong as the queen he served in the past. But his arts are unholy: mindless, ravenous insects he calls forth, cruel and violent skills he deploys."
-  },
-  {
-   "id": "hero:pestilence:name",
-   "en": "Pestilence"
-  },
-  {
    "id": "ability:Ability_Chipper1:desc",
    "en": "Shoot a rocket in target direction, hitting the first enemy it touches. The rocket deals 90 / 100 / 110 / 120 Magic Damage and applies a Mini-Stun. It deals an additional 7% Max Health to non-boss units if it travelled 2000 units or more.\n\nIf the target is affected by Tar Toss, they will burn for 15 / 20 / 25 / 30 Magic Damage per second for each rocket hit. The rocket grants vision around itself.\n\nMax of 1 / 2 / 3 / 4 charges and recharge time of 3 / 2.66 / 2.33 / 2 seconds.\n\nStaff of the Master: Increases number of charges to 3 / 4 / 5 / 6, and damage is now dealt in a 250 radius."
   },
@@ -306,54 +242,6 @@
    "en": "Voodoo Jester"
   },
   {
-   "id": "ability:Ability_AttributeBoost:desc",
-   "en": "Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it cannot act, loses 55 / 95 / 135 Health per second and you heal 55 / 95 / 135 Health per second, but you are also Restrained for the duration. Dying or Teleporting causes you to spit the enemy back out."
-  },
-  {
-   "id": "ability:Ability_AttributeBoost:name",
-   "en": "Gorge"
-  },
-  {
-   "id": "ability:Ability_Devourer1:desc",
-   "en": "Launch your Guttling Hook towards a target location, pulling the first unit it latches on to you. Enemies are Mini-Stunned and take 135 / 210 / 285 / 360 Physical Damage."
-  },
-  {
-   "id": "ability:Ability_Devourer1:name",
-   "en": "Guttling Hook"
-  },
-  {
-   "id": "ability:Ability_Devourer2:desc",
-   "en": "Toggleable.\n\nAllow your body to decay to release a poisonous gas at the cost of draining your own health over time, dealing 30 / 60 / 90 / 120 Magic Damage per second. Nearby enemies are slowed by -20% Movement Speed."
-  },
-  {
-   "id": "ability:Ability_Devourer2:name",
-   "en": "Decay"
-  },
-  {
-   "id": "ability:Ability_Devourer3:desc",
-   "en": "Grants 0 / 2 / 3 / 4 / 5 Magic Armor.\n\nPermanently gain 0 / 1 / 1.25 / 1.5 / 1.75 Strength when a nearby enemy hero dies."
-  },
-  {
-   "id": "ability:Ability_Devourer3:name",
-   "en": "Cadaver Armor"
-  },
-  {
-   "id": "ability:Ability_Devourer4:desc",
-   "en": "Feast on an enemy's flesh for up to 3 seconds, dealing 75 / 125 / 175 Magic Damage per second and Healing you for that amount and stunning them. For each second that Devour is channeled, you temporarily gain increased radius on Decay.\n\nStaff of the Master: grants the Gorge subability, which you can use to swallow enemies whole, disabling them and causes them to lose 55 / 95 / 135 Health per second and healing you for 55 / 95 / 135 Health per second, but you are also Restrained for the duration."
-  },
-  {
-   "id": "ability:Ability_Devourer4:name",
-   "en": "Devour"
-  },
-  {
-   "id": "hero:devourer:lore",
-   "en": "Consuming and destroying all in its path, the corpulent, putrid Devourer exists only to feed. No pain can match the agony of its hunger, and so it shrugs off all attacks, spreading its rot and disease across the battlefield like doom itself."
-  },
-  {
-   "id": "hero:devourer:name",
-   "en": "Devourer"
-  },
-  {
    "id": "ability:Ability_Swiftblade1:desc",
    "en": "Work yourself into a Blade Frenzy for 5 seconds, dealing 75 / 95 / 115 / 135 Magic Damage per second to nearby enemies while making you unable to crit.\n\nDispels debuffs and grants Magic Immunity."
   },
@@ -448,8 +336,128 @@
   {
    "id": "ability:Ability_Accursed2:name",
    "en": "Fire Shield"
+  },
+  {
+   "id": "ability:Ability_Accursed3:desc",
+   "en": "Your attacks and abilities apply Sear to enemies that slows their Movement Speed by -5 / -10 / -15 / -20% for 2 seconds. Allies who attack a target afflicted with Sear gain 10 / 20 / 30 / 40 Attack Speed and 10% Movement Speed.\n\nActivate to create a Searing Flame on the ground for 4 seconds, dealing 10 / 20 / 30 / 40 Magic Damage per second to enemies and Healing yourself for 8 / 12 / 16 / 20 + 0.4 / 0.6 / 0.8 / 1% of your Max Health per second."
+  },
+  {
+   "id": "ability:Ability_Accursed3:name",
+   "en": "Sear"
+  },
+  {
+   "id": "ability:Ability_Accursed4:desc",
+   "en": "Surround yourself with a powerful fire tornado, removing Debuffs and converting 100% of damage taken to Health gained for 3 / 4 / 5 seconds.\n\nStaff of the Master increases the duration to 5 / 6 / 7 seconds and allows Flame Consumption to be cast while Silenced or Stunned."
+  },
+  {
+   "id": "ability:Ability_Accursed4:name",
+   "en": "Flame Consumption"
+  },
+  {
+   "id": "hero:accursed:lore",
+   "en": "Many have speculated as to what great, damned warrior now lives in torment within the burning armor that marches alongside the Hellbourne army. The Accursed, as he is known, screams in agony as he brings fiery devastation to his foes, but his actions seem driven more by a desire to find oblivion than by malice."
+  },
+  {
+   "id": "hero:accursed:name",
+   "en": "Accursed"
+  },
+  {
+   "id": "ability:Ability_Tempest1:desc",
+   "en": "Blast an enemy unit with glacial ice 3 times, dealing 30 / 50 / 70 / 90 Magic Damage and stunning for 0.25 / 0.5 / 0.75 / 1 seconds with each instance. Instances occur in 2 second intervals.\n\nStaff of the Master effect: Damage Type is changed to True."
+  },
+  {
+   "id": "ability:Ability_Tempest1:name",
+   "en": "Glacial Blasts"
+  },
+  {
+   "id": "ability:Ability_Tempest2:desc",
+   "en": "Sacrifice a creep to spawn 3 Elementals that last for 35 seconds. After an Elemental attacks 6 times, it will split into two elementals. Elementals have a ranged attack of 20 / 26 / 32 / 38 Physical Damage and 240 / 270 / 300 / 330 Health.\n\nLevel 1 of this ability cannot target allied units.\n\nStaff of the Master effect: Damage Type is changed to True."
+  },
+  {
+   "id": "ability:Ability_Tempest2:name",
+   "en": "Elemental"
+  },
+  {
+   "id": "ability:Ability_Tempest3:desc",
+   "en": "Travel to target location and spawn a Meteor on landing.\n\nThe Meteor's flames last 8 seconds and deals 2 / 3 / 4 / 5% of the enemy's Max Health as True Damage per second.\n\nGoes on a 3 second cooldown when taking damage from enemy players."
+  },
+  {
+   "id": "ability:Ability_Tempest3:name",
+   "en": "Meteor"
+  },
+  {
+   "id": "ability:Ability_Tempest4:desc",
+   "en": "Channel an Elemental Void in target location for up to 4 seconds. Enemies who are in the Void are Stunned, pulled towards the center, and take up to 200 / 400 / 600 Magic Damage.\n\nStaff Effect: Damage Type is changed to True, and decreases cooldown to 120 seconds."
+  },
+  {
+   "id": "ability:Ability_Tempest4:name",
+   "en": "Elemental Void"
+  },
+  {
+   "id": "hero:tempest:lore",
+   "en": "Spirits born of the elements, Tempests howl across the land raining fire and ice alike, indeed even calling great meteors from the heavens. Summoned of old by the Beast Horde, these ethereal beings now are summoners themselves, bringing elementals and even shadows of themselves onto the battlefield. Even their allies view these strange beings with awe bordering on fear."
+  },
+  {
+   "id": "hero:tempest:name",
+   "en": "Tempest"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor1:desc",
+   "en": "Create a Contraption at your location that has a 1 second activation delay and lasts for 16 seconds. When an enemy gets into a 235 radius of the Contraption, it will explode dealing 105 / 160 / 215 / 270 Magic Damage in a 260 radius. Gives 400 Clearvision around it."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor1:name",
+   "en": "Magnetic Contraption"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor2:desc",
+   "en": "Magnetize an enemy unit, pulling them towards you and stunning them for 1.2 / 1.5 / 1.8 / 2.1 seconds."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor2:name",
+   "en": "Opposite Charges"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor3:desc",
+   "en": "Charges you with energy after casting a spell, adding 40 / 60 / 80 / 100 Magic Damage to your next attack in a 300 radius and apply -80% Movement Speed and -50 Attack Speed for 0.6 seconds.\n\nStaff of the Master increases damage dealt by 3% of your max Mana."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor3:name",
+   "en": "Electric Frenzy"
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor4:desc",
+   "en": "Mana cost: 11% of Max Mana.\n\nGrants 2 / 3 / 4 + 0 / 40 / 80% Mana Regeneration per second.\n\nTravel to target location at 1500 / 2000 / 2500 Movement Speed, draining 10 + 0.9% of his Max Mana per 100 units travelled. You become Perplexed for 0.8 seconds upon stopping.\n\nDeals 10 / 15 / 20 Magic Damage for every 100 units traveled.\n\nStaff of the Master causes this ability to no longer Perplex Doctor Repulsor."
+  },
+  {
+   "id": "ability:Ability_DoctorRepulsor4:name",
+   "en": "Ludicrous Speed"
+  },
+  {
+   "id": "hero:doctor-repulsor:lore",
+   "en": "The storied professor of archaeology had never been content. The earth was full of artifacts; artifacts that held secrets to the prior lives of men. Science, psychology, sociology... the forgotten vices of man and the primal tenets of the Hellbourne, poured into the professor as he absorbed the forbidden knowledge and was consumed. Devoid of free will, he is now a slave to the power he once coveted."
+  },
+  {
+   "id": "hero:doctor-repulsor:name",
+   "en": "Doctor Repulsor"
+  },
+  {
+   "id": "ability:Ability_Pharaoh1:desc",
+   "en": "Conjure plumes of fire that hit a random target around you every 0.75 seconds for 10 seconds.\n\nEach impact deals 25 / 50 / 75 / 100 Magic Damage and stuns for 0.1 second Stun."
+  },
+  {
+   "id": "ability:Ability_Pharaoh1:name",
+   "en": "Hellfire"
+  },
+  {
+   "id": "ability:Ability_Pharaoh2:desc",
+   "en": "Spawn 10 mummies in a ring around you for 3 / 4 / 5 / 6 seconds.\n\nEnemies that touch a mummy get pushed back by 250 units and take 80 / 120 / 160 / 200 Magic Damage, lose 40 / 60 / 80 / 100 Mana and get Mini-Stunned. Mummies die in 3 hits from other heroes and 1 hit from you.\n\nMummies can be killed early by activating again."
+  },
+  {
+   "id": "ability:Ability_Pharaoh2:name",
+   "en": "Wall of Mummies"
   }
  ],
- "count": 112,
- "chars": 17558
+ "count": 114,
+ "chars": 17820
 }

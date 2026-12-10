@@ -41311,6 +41311,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3789/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -41453,6 +41454,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2361/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -41522,6 +41524,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2218/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -41641,6 +41644,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2363/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -41710,6 +41714,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2219/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -41853,6 +41858,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2365/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -41964,6 +41970,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2367/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42040,6 +42047,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2220/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42164,6 +42172,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2368/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42310,6 +42319,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2369/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42451,6 +42461,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2372/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42624,6 +42635,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2374/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42679,6 +42691,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2221/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42819,6 +42832,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2377/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -42958,6 +42972,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2379/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43027,6 +43042,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2222/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43119,6 +43135,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2383/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43223,6 +43240,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3606/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43313,6 +43331,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2223/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43413,6 +43432,7 @@
    "charge_cost": 1,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2224/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43562,6 +43582,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2384/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43615,6 +43636,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2226/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43691,6 +43713,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2227/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43800,6 +43823,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2228/icon_3.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -43915,19 +43939,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2230/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "brimstone-plate-tier-ii",
    "name_en": "Brimstone Plate",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/brimstone-plate-tier-ii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_BrimstonePlate",
+   "item_id": 3451,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -43959,13 +43986,24 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "healthRegen": [
+     14
+    ],
+    "armor": [
+     10
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3451/icon.webp",
+   "tier": "II",
    "listed": true
   },
   {
@@ -44035,6 +44073,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2233/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -44147,19 +44186,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2388/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "burning-temper-tier-iv",
    "name_en": "Burning Temper",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/burning-temper-tier-iv",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_BurningTemper",
+   "item_id": 3453,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -44195,26 +44237,42 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "strength": [
+     25
+    ],
+    "maxHealth": [
+     625
+    ],
+    "attackSpeed": [
+     0.7
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3453/icon.webp",
+   "tier": "IV",
    "listed": true
   },
   {
    "slug": "chaosbrand-tier-iv",
    "name_en": "Chaosbrand",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/chaosbrand-tier-iv",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_Chaosbrand",
+   "item_id": 3454,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -44259,13 +44317,55 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     0
+    ],
+    "manaCost": [
+     0
+    ],
+    "cooldownTime": [
+     120000
+    ],
+    "frontQueue": [
+     true
+    ],
+    "inheritMovement": [
+     true
+    ],
+    "cooldownType": [
+     "chaosbrand"
+    ],
+    "nonInterrupting": [
+     true
+    ],
+    "strength": [
+     40
+    ],
+    "agility": [
+     40
+    ],
+    "intelligence": [
+     40
+    ]
+   },
+   "action_type": 7,
+   "cooldown": [
+    120000
+   ],
+   "mana_cost": [
+    0
+   ],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3454/starting.webp",
+   "tier": "IV",
    "listed": true
   },
   {
@@ -44457,6 +44557,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2392/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -44568,19 +44669,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2393/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "crimson-guard-tier-iii",
    "name_en": "Crimson Guard",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/crimson-guard-tier-iii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_CrimsonGuard",
+   "item_id": 3459,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -44621,13 +44725,29 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "cooldownTime": [
+     90000
+    ],
+    "healthRegen": [
+     15
+    ],
+    "damage": [
+     55
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [
+    90000
+   ],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3459/icon.webp",
+   "tier": "III",
    "listed": true
   },
   {
@@ -44792,6 +44912,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3607/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -44847,6 +44968,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2235/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -44991,6 +45113,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2395/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45053,6 +45176,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2236/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45185,6 +45309,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2400/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45335,6 +45460,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3612/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45451,6 +45577,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3616/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45557,6 +45684,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2403/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45736,6 +45864,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2405/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45798,6 +45927,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2237/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -45927,6 +46057,7 @@
    "charge_cost": 1,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2241/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -46072,19 +46203,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2409/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "emberstone-bracers-tier-ii",
    "name_en": "Emberstone Bracers",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/emberstone-bracers-tier-ii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_EmberstoneBracers",
+   "item_id": 3461,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Ability Cooldown Reduction Modifier bonus which does not stack with other Ability Cooldown Reduction Modifier items.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -46129,13 +46263,32 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "cooldownTime": [
+     2000
+    ],
+    "strength": [
+     10
+    ],
+    "agility": [
+     10
+    ],
+    "intelligence": [
+     10
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [
+    2000
+   ],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3461/icon.webp",
+   "tier": "II",
    "listed": true
   },
   {
@@ -46297,6 +46450,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2411/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -46350,6 +46504,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2244/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -46464,6 +46619,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2414/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -46573,6 +46729,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2415/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -46721,19 +46878,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3618/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "flamekeepers-oath-tier-ii",
    "name_en": "Flamekeeper's Oath",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/flamekeepers-oath-tier-ii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_FlamekeeperOath",
+   "item_id": 3464,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -46782,13 +46942,58 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     0
+    ],
+    "manaCost": [
+     50
+    ],
+    "cooldownTime": [
+     60000
+    ],
+    "range": [
+     600
+    ],
+    "castEffectType": [
+     "SuperiorMagic"
+    ],
+    "targetScheme": [
+     "ally_units"
+    ],
+    "doubleActivate": [
+     true
+    ],
+    "intelligence": [
+     17
+    ],
+    "healthRegen": [
+     9
+    ],
+    "manaRegenMultiplier": [
+     2.25
+    ],
+    "totalHealMultiplier": [
+     0.1
+    ]
+   },
+   "action_type": 5,
+   "cooldown": [
+    60000
+   ],
+   "mana_cost": [
+    50
+   ],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3464/icon.webp",
+   "tier": "II",
    "listed": true
   },
   {
@@ -46852,6 +47057,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2416/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -46907,19 +47113,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2245/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "fluffys-fleeting-feather-tier-i",
    "name_en": "Fluffy's Fleeting Feather",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/fluffys-fleeting-feather-tier-i",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_FluffyFleetingFeather",
+   "item_id": 3465,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -46956,26 +47165,64 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "showAreaCast": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     250
+    ],
+    "manaCost": [
+     50
+    ],
+    "cooldownTime": [
+     30000
+    ],
+    "range": [
+     750
+    ],
+    "areaCastMaterial": [
+     "/shared/materials/area_cast_indicator_spokes.material"
+    ],
+    "targetScheme": [
+     "other_ally_units"
+    ],
+    "moveSpeed": [
+     30
+    ]
+   },
+   "action_type": 5,
+   "cooldown": [
+    30000
+   ],
+   "mana_cost": [
+    50
+   ],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3465/icon.webp",
+   "tier": "I",
    "listed": true
   },
   {
    "slug": "fluffys-fletching-arrows-tier-iii",
    "name_en": "Fluffy's Fletching Arrows",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/fluffys-fletching-arrows-tier-iii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_FluffyFletchingArrows",
+   "item_id": 3467,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -47016,13 +47263,44 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     0
+    ],
+    "cooldownTime": [
+     30000
+    ],
+    "frontQueue": [
+     true
+    ],
+    "inheritMovement": [
+     true
+    ],
+    "nonAggressive": [
+     true
+    ],
+    "damage": [
+     40
+    ],
+    "attackRange": [
+     100
+    ]
+   },
+   "action_type": 9,
+   "cooldown": [
+    30000
+   ],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3467/icon.webp",
+   "tier": "III",
    "listed": true
   },
   {
@@ -47130,6 +47408,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2417/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -47236,6 +47515,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2418/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -47411,6 +47691,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2424/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -47565,6 +47846,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2427/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -47682,6 +47964,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2436/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -47842,6 +48125,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2440/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -47975,6 +48259,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2443/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48108,6 +48393,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2445/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48177,6 +48463,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2246/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48246,6 +48533,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2247/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48375,19 +48663,22 @@
    "charge_cost": 1,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2248/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "golden-reach-tier-i",
    "name_en": "Golden Reach",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/golden-reach-tier-i",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_GoldenReach",
+   "item_id": 3469,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -48428,13 +48719,29 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "cooldownTime": [
+     5000
+    ],
+    "attackSpeed": [
+     0.2
+    ],
+    "damage": [
+     20
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [
+    5000
+   ],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3469/icon.webp",
+   "tier": "I",
    "listed": true
   },
   {
@@ -48606,6 +48913,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2450/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48675,6 +48983,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2249/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48730,6 +49039,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2250/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48872,6 +49182,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2454/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -48989,19 +49300,22 @@
    "charge_cost": 1,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2251/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "heart-of-fire-tier-i",
    "name_en": "Heart of Fire",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/heart-of-fire-tier-i",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_HeartOfFire",
+   "item_id": 3470,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -49029,13 +49343,24 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "healthRegen": [
+     6
+    ],
+    "manaRegenMultiplier": [
+     1.5
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3470/icon.webp",
+   "tier": "I",
    "listed": true
   },
   {
@@ -49186,6 +49511,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2458/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -49293,19 +49619,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2460/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "helm-of-the-firelands-tier-iv",
    "name_en": "Helm of the Firelands",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/helm-of-the-firelands-tier-iv",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_HelmOfTheFirelands",
+   "item_id": 3472,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -49345,13 +49674,33 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "strength": [
+     15
+    ],
+    "agility": [
+     50
+    ],
+    "intelligence": [
+     15
+    ],
+    "attackSpeed": [
+     0.45
+    ],
+    "maxCharges": [
+     5
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3472/icon.webp",
+   "tier": "IV",
    "listed": true
   },
   {
@@ -49421,19 +49770,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2253/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "holy-hand-grenade-tier-iii",
    "name_en": "Holy Hand Grenade",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/holy-hand-grenade-tier-iii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_HolyHandGrenade",
+   "item_id": 3474,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -49474,13 +49826,58 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "showAreaCast": [
+     true
+    ],
+    "manaCost": [
+     0
+    ],
+    "cooldownTime": [
+     60000
+    ],
+    "range": [
+     1000
+    ],
+    "targetRadius": [
+     500
+    ],
+    "targetMaterial": [
+     "/shared/materials/area_cast_indicator_pointed.material"
+    ],
+    "areaCastMaterial": [
+     "/shared/materials/area_cast_indicator_spokes.material"
+    ],
+    "castEffectType": [
+     "Magic"
+    ],
+    "targetScheme": [
+     "enemy_units"
+    ],
+    "showRangeAndRadiusInTooltip": [
+     true
+    ],
+    "maxMana": [
+     500
+    ],
+    "manaRegenMultiplier": [
+     3
+    ]
+   },
+   "action_type": 4,
+   "cooldown": [
+    60000
+   ],
+   "mana_cost": [
+    0
+   ],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3474/icon.webp",
+   "tier": "III",
    "listed": true
   },
   {
@@ -49548,6 +49945,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2254/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -49686,6 +50084,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2464/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -49808,6 +50207,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2466/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -49920,6 +50320,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2469/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50069,6 +50470,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3619/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50178,6 +50580,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3621/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50335,6 +50738,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2472/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50461,6 +50865,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2256/icon_empty.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50532,6 +50937,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2264/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50599,6 +51005,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2475/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50694,6 +51101,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2476/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -50827,19 +51235,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2477/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "laguna-orb-tier-iii",
    "name_en": "Laguna Orb",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/laguna-orb-tier-iii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_LagunaOrb",
+   "item_id": 3477,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -50875,26 +51286,45 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "attackSpeed": [
+     0.55
+    ],
+    "damage": [
+     45
+    ],
+    "lifeSteal": [
+     0.12
+    ],
+    "maxCharges": [
+     6
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3477/icon.webp",
+   "tier": "III",
    "listed": true
   },
   {
    "slug": "last-wail-tier-ii",
    "name_en": "Last Wail",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/last-wail-tier-ii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_LastWail",
+   "item_id": 3479,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -50943,13 +51373,38 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "cooldownTime": [
+     90000
+    ],
+    "strength": [
+     15
+    ],
+    "agility": [
+     10
+    ],
+    "intelligence": [
+     10
+    ],
+    "slowResistance": [
+     0.2
+    ],
+    "unkillable": [
+     true
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [
+    90000
+   ],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3479/icon.webp",
+   "tier": "II",
    "listed": true
   },
   {
@@ -51108,7 +51563,8 @@
    ],
    "charge_cost": null,
    "stock": null,
-   "icon": "",
+   "icon": "https://gamestorage.juvio.com/cdn-cgi/image/width=160,format=auto,quality=85/items/2480/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -51174,6 +51630,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2265/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -51299,6 +51756,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2485/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -51403,6 +51861,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2266/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -51463,6 +51922,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2268/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -51592,6 +52052,7 @@
    "charge_cost": 1,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2269/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -51712,19 +52173,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2487/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "magma-gauntlet-tier-iii",
    "name_en": "Magma Gauntlet",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/magma-gauntlet-tier-iii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_MagmaGauntlet",
+   "item_id": 3483,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -51773,13 +52237,67 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "showAreaCast": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     0
+    ],
+    "manaCost": [
+     75
+    ],
+    "cooldownTime": [
+     15000
+    ],
+    "range": [
+     1100
+    ],
+    "targetRadius": [
+     600
+    ],
+    "areaCastMaterial": [
+     "/shared/materials/area_cast_indicator_spokes.material"
+    ],
+    "allowOutOfRangeCast": [
+     true
+    ],
+    "cooldownType": [
+     "portalkey"
+    ],
+    "activateScheme": [
+     "movement"
+    ],
+    "strength": [
+     14
+    ],
+    "maxHealth": [
+     350
+    ],
+    "healthRegen": [
+     8
+    ],
+    "armor": [
+     12
+    ]
+   },
+   "action_type": 4,
+   "cooldown": [
+    15000
+   ],
+   "mana_cost": [
+    75
+   ],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3483/icon.webp",
+   "tier": "III",
    "listed": true
   },
   {
@@ -51863,6 +52381,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2270/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -51974,6 +52493,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2273/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52084,6 +52604,7 @@
    "charge_cost": 1,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2274/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52156,6 +52677,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2271/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52231,6 +52753,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2276/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52293,6 +52816,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2277/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52433,6 +52957,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2488/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52495,6 +53020,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2278/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52580,6 +53106,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2279/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52714,6 +53241,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2490/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52774,6 +53302,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2284/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52850,6 +53379,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2285/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -52934,6 +53464,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2286/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -53037,6 +53568,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2492/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -53187,6 +53719,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2497/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -53364,6 +53897,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2495/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -53517,6 +54051,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2499/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -53614,19 +54149,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3623/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "obsidian-spear-tier-ii",
    "name_en": "Obsidian Spear",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/obsidian-spear-tier-ii",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_ObsidianSpear",
+   "item_id": 3486,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -53662,13 +54200,27 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "intelligence": [
+     15
+    ],
+    "damage": [
+     35
+    ],
+    "moveSpeed": [
+     20
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3486/icon.webp",
+   "tier": "II",
    "listed": true
   },
   {
@@ -53748,6 +54300,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2289/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -53811,6 +54364,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2510/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -53874,6 +54428,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2293/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54013,19 +54568,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3624/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "phoenixs-talon-tier-iv",
    "name_en": "Phoenix's Talon",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/phoenixs-talon-tier-iv",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_PhoenixTalon",
+   "item_id": 3488,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -54066,26 +54624,76 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "showAreaCast": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     0
+    ],
+    "manaCost": [
+     75
+    ],
+    "cooldownTime": [
+     10000
+    ],
+    "range": [
+     1100
+    ],
+    "areaCastMaterial": [
+     "/shared/materials/area_cast_indicator_spokes.material"
+    ],
+    "allowOutOfRangeCast": [
+     true
+    ],
+    "cooldownType": [
+     "portalkey"
+    ],
+    "activateScheme": [
+     "movement"
+    ],
+    "doubleActivate": [
+     true
+    ],
+    "castSpeed": [
+     1
+    ],
+    "moveSpeed": [
+     60
+    ]
+   },
+   "action_type": 4,
+   "cooldown": [
+    10000
+   ],
+   "mana_cost": [
+    75
+   ],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3488/icon.webp",
+   "tier": "IV",
    "listed": true
   },
   {
    "slug": "phoenixs-veil-tier-i",
    "name_en": "Phoenix's Veil",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/phoenixs-veil-tier-i",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_PhoenixVeil",
+   "item_id": 3491,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -54130,13 +54738,67 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     0
+    ],
+    "manaCost": [
+     50
+    ],
+    "cooldownTime": [
+     90000
+    ],
+    "targetRadius": [
+     600
+    ],
+    "castEffectType": [
+     "Magic"
+    ],
+    "targetScheme": [
+     "enemy_units"
+    ],
+    "frontQueue": [
+     true
+    ],
+    "inheritMovement": [
+     true
+    ],
+    "nonInterrupting": [
+     true
+    ],
+    "nonAggressive": [
+     true
+    ],
+    "noBreakChannel": [
+     true
+    ],
+    "maxHealth": [
+     150
+    ],
+    "maxMana": [
+     150
+    ],
+    "maxCharges": [
+     450
+    ]
+   },
+   "action_type": 9,
+   "cooldown": [
+    90000
+   ],
+   "mana_cost": [
+    50
+   ],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3491/icon.webp",
+   "tier": "I",
    "listed": true
   },
   {
@@ -54199,6 +54861,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2298/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54376,6 +55039,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2512/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54431,6 +55095,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2299/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54520,6 +55185,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2300/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54591,6 +55257,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2520/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54759,6 +55426,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2528/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54842,6 +55510,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2301/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -54948,6 +55617,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2530/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55059,6 +55729,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3626/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55135,6 +55806,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2302/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55313,6 +55985,7 @@
     "restock_delay": 600000
    },
    "icon": "https://gamestorage.juvio.com/items/2531/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55375,6 +56048,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2303/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55524,6 +56198,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2541/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55696,6 +56371,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2543/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55793,6 +56469,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2544/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -55956,6 +56633,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2545/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56111,6 +56789,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2546/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56166,6 +56845,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2304/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56300,6 +56980,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3085/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56450,6 +57131,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2549/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56574,6 +57256,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2550/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56684,6 +57367,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2554/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56763,6 +57447,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2305/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -56860,6 +57545,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2555/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57005,6 +57691,7 @@
     "restock_delay": 600000
    },
    "icon": "https://gamestorage.juvio.com/items/2307/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57098,19 +57785,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2557/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "shield-of-honor-tier-i",
    "name_en": "Shield of Honor",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/shield-of-honor-tier-i",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_ShieldOfHonor",
+   "item_id": 3492,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -57146,13 +57836,27 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "maxHealth": [
+     200
+    ],
+    "healthRegen": [
+     5
+    ],
+    "armor": [
+     6
+    ]
+   },
+   "action_type": 1,
+   "cooldown": [],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3492/icon.webp",
+   "tier": "I",
    "listed": true
   },
   {
@@ -57330,6 +58034,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2561/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57413,6 +58118,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2558/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57546,6 +58252,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2564/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57702,6 +58409,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3395/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57764,6 +58472,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2309/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57822,6 +58531,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2310/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -57952,6 +58662,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2566/icon_2.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -58115,6 +58826,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2569/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -58215,6 +58927,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2572/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -58381,6 +59094,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2573/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -58470,6 +59184,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2578/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -58575,6 +59290,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2577/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -58716,6 +59432,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2582/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -58844,6 +59561,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2586/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59011,6 +59729,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2587/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59145,6 +59864,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2590/icon_int.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59214,6 +59934,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2311/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59326,6 +60047,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3627/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59488,6 +60210,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2592/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59585,6 +60308,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2596/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59681,6 +60405,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2599/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59743,6 +60468,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2312/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -59890,6 +60616,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2600/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -60041,6 +60768,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2605/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -60145,6 +60873,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3628/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -60259,6 +60988,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2609/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -60389,6 +61119,7 @@
     "restock_delay": 720000
    },
    "icon": "https://gamestorage.juvio.com/items/2322/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -60454,6 +61185,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2323/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -60526,6 +61258,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2325/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -60650,19 +61383,22 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2610/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
    "slug": "twin-tiki-mask-tier-iv",
    "name_en": "Twin Tiki Mask",
    "url": "https://heroesofnewerth.com/ru/learnatorium/items/twin-tiki-mask-tier-iv",
-   "game_name": null,
-   "item_id": null,
+   "game_name": "Item_TwinTikiMask",
+   "item_id": 3494,
    "cost": null,
    "cost_text": "",
    "shop_categories": [],
-   "categories": [],
-   "description_en": "",
+   "categories": [
+    "phoenix"
+   ],
+   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
    "flavor_en": "",
    "tooltip_sections": [
     {
@@ -60715,13 +61451,62 @@
    ],
    "components": [],
    "upgrades": [],
-   "bonuses": {},
-   "action_type": null,
-   "cooldown": null,
-   "mana_cost": null,
+   "bonuses": {
+    "allowSharing": [
+     true
+    ],
+    "castTime": [
+     0
+    ],
+    "castActionTime": [
+     0
+    ],
+    "cooldownTime": [
+     3000
+    ],
+    "toggleOffCooldownTime": [
+     0
+    ],
+    "frontQueue": [
+     true
+    ],
+    "inheritMovement": [
+     true
+    ],
+    "nonInterrupting": [
+     true
+    ],
+    "noResponse": [
+     true
+    ],
+    "noBreakChannel": [
+     true
+    ],
+    "strength": [
+     20
+    ],
+    "agility": [
+     20
+    ],
+    "intelligence": [
+     20
+    ],
+    "maxHealth": [
+     450
+    ],
+    "maxMana": [
+     450
+    ]
+   },
+   "action_type": 2,
+   "cooldown": [
+    3000
+   ],
+   "mana_cost": [],
    "charge_cost": null,
    "stock": null,
-   "icon": null,
+   "icon": "https://gamestorage.juvio.com/items/3494/icon.webp",
+   "tier": "IV",
    "listed": true
   },
   {
@@ -60898,6 +61683,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2614/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61039,6 +61825,7 @@
     "restock_delay": 180000
    },
    "icon": "https://gamestorage.juvio.com/items/2327/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61175,6 +61962,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2617/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61246,6 +62034,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2331/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61376,6 +62165,7 @@
     "restock_delay": 60000
    },
    "icon": "https://gamestorage.juvio.com/items/2333/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61509,6 +62299,7 @@
     "restock_delay": 150000
    },
    "icon": "https://gamestorage.juvio.com/items/2337/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61571,6 +62362,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2340/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61626,6 +62418,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2341/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61780,6 +62573,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3629/icon_int.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61911,6 +62705,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2619/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -61994,6 +62789,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2342/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -62144,6 +62940,7 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/2623/icon.webp",
+   "tier": null,
    "listed": true
   },
   {
@@ -62911,671 +63708,6 @@
   },
   {
    "slug": null,
-   "name_en": "Emberstone Bracers\\n^vTier II^*",
-   "url": null,
-   "game_name": "Item_EmberstoneBracers",
-   "item_id": 3461,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Ability Cooldown Reduction Modifier bonus which does not stack with other Ability Cooldown Reduction Modifier items.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "cooldownTime": [
-     2000
-    ],
-    "strength": [
-     10
-    ],
-    "agility": [
-     10
-    ],
-    "intelligence": [
-     10
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [
-    2000
-   ],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3461/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Holy Hand Grenade\\n^vTier III^*",
-   "url": null,
-   "game_name": "Item_HolyHandGrenade",
-   "item_id": 3474,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "showAreaCast": [
-     true
-    ],
-    "manaCost": [
-     0
-    ],
-    "cooldownTime": [
-     60000
-    ],
-    "range": [
-     1000
-    ],
-    "targetRadius": [
-     500
-    ],
-    "targetMaterial": [
-     "/shared/materials/area_cast_indicator_pointed.material"
-    ],
-    "areaCastMaterial": [
-     "/shared/materials/area_cast_indicator_spokes.material"
-    ],
-    "castEffectType": [
-     "Magic"
-    ],
-    "targetScheme": [
-     "enemy_units"
-    ],
-    "showRangeAndRadiusInTooltip": [
-     true
-    ],
-    "maxMana": [
-     500
-    ],
-    "manaRegenMultiplier": [
-     3
-    ]
-   },
-   "action_type": 4,
-   "cooldown": [
-    60000
-   ],
-   "mana_cost": [
-    0
-   ],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3474/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Burning Temper\\n^vTier IV^*",
-   "url": null,
-   "game_name": "Item_BurningTemper",
-   "item_id": 3453,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "strength": [
-     25
-    ],
-    "maxHealth": [
-     625
-    ],
-    "attackSpeed": [
-     0.7
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3453/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Helm of the Firelands\\n^vTier IV^*",
-   "url": null,
-   "game_name": "Item_HelmOfTheFirelands",
-   "item_id": 3472,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "strength": [
-     15
-    ],
-    "agility": [
-     50
-    ],
-    "intelligence": [
-     15
-    ],
-    "attackSpeed": [
-     0.45
-    ],
-    "maxCharges": [
-     5
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3472/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Twin Tiki Mask\\n^vTier IV^*",
-   "url": null,
-   "game_name": "Item_TwinTikiMask",
-   "item_id": 3494,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     0
-    ],
-    "cooldownTime": [
-     3000
-    ],
-    "toggleOffCooldownTime": [
-     0
-    ],
-    "frontQueue": [
-     true
-    ],
-    "inheritMovement": [
-     true
-    ],
-    "nonInterrupting": [
-     true
-    ],
-    "noResponse": [
-     true
-    ],
-    "noBreakChannel": [
-     true
-    ],
-    "strength": [
-     20
-    ],
-    "agility": [
-     20
-    ],
-    "intelligence": [
-     20
-    ],
-    "maxHealth": [
-     450
-    ],
-    "maxMana": [
-     450
-    ]
-   },
-   "action_type": 2,
-   "cooldown": [
-    3000
-   ],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3494/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Phoenix's Talon\\n^vTier IV^*",
-   "url": null,
-   "game_name": "Item_PhoenixTalon",
-   "item_id": 3488,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "showAreaCast": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     0
-    ],
-    "manaCost": [
-     75
-    ],
-    "cooldownTime": [
-     10000
-    ],
-    "range": [
-     1100
-    ],
-    "areaCastMaterial": [
-     "/shared/materials/area_cast_indicator_spokes.material"
-    ],
-    "allowOutOfRangeCast": [
-     true
-    ],
-    "cooldownType": [
-     "portalkey"
-    ],
-    "activateScheme": [
-     "movement"
-    ],
-    "doubleActivate": [
-     true
-    ],
-    "castSpeed": [
-     1
-    ],
-    "moveSpeed": [
-     60
-    ]
-   },
-   "action_type": 4,
-   "cooldown": [
-    10000
-   ],
-   "mana_cost": [
-    75
-   ],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3488/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Fluffy's Fleeting Feather\\n^vTier I^*",
-   "url": null,
-   "game_name": "Item_FluffyFleetingFeather",
-   "item_id": 3465,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "showAreaCast": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     250
-    ],
-    "manaCost": [
-     50
-    ],
-    "cooldownTime": [
-     30000
-    ],
-    "range": [
-     750
-    ],
-    "areaCastMaterial": [
-     "/shared/materials/area_cast_indicator_spokes.material"
-    ],
-    "targetScheme": [
-     "other_ally_units"
-    ],
-    "moveSpeed": [
-     30
-    ]
-   },
-   "action_type": 5,
-   "cooldown": [
-    30000
-   ],
-   "mana_cost": [
-    50
-   ],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3465/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Flamekeeper's Oath\\n^vTier II^*",
-   "url": null,
-   "game_name": "Item_FlamekeeperOath",
-   "item_id": 3464,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     0
-    ],
-    "manaCost": [
-     50
-    ],
-    "cooldownTime": [
-     60000
-    ],
-    "range": [
-     600
-    ],
-    "castEffectType": [
-     "SuperiorMagic"
-    ],
-    "targetScheme": [
-     "ally_units"
-    ],
-    "doubleActivate": [
-     true
-    ],
-    "intelligence": [
-     17
-    ],
-    "healthRegen": [
-     9
-    ],
-    "manaRegenMultiplier": [
-     2.25
-    ],
-    "totalHealMultiplier": [
-     0.1
-    ]
-   },
-   "action_type": 5,
-   "cooldown": [
-    60000
-   ],
-   "mana_cost": [
-    50
-   ],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3464/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Crimson Guard\\n^vTier III^*",
-   "url": null,
-   "game_name": "Item_CrimsonGuard",
-   "item_id": 3459,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "cooldownTime": [
-     90000
-    ],
-    "healthRegen": [
-     15
-    ],
-    "damage": [
-     55
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [
-    90000
-   ],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3459/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Obsidian Spear\\n^vTier II^*",
-   "url": null,
-   "game_name": "Item_ObsidianSpear",
-   "item_id": 3486,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "intelligence": [
-     15
-    ],
-    "damage": [
-     35
-    ],
-    "moveSpeed": [
-     20
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3486/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Chaosbrand\\n^vTier IV^*",
-   "url": null,
-   "game_name": "Item_Chaosbrand",
-   "item_id": 3454,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     0
-    ],
-    "manaCost": [
-     0
-    ],
-    "cooldownTime": [
-     120000
-    ],
-    "frontQueue": [
-     true
-    ],
-    "inheritMovement": [
-     true
-    ],
-    "cooldownType": [
-     "chaosbrand"
-    ],
-    "nonInterrupting": [
-     true
-    ],
-    "strength": [
-     40
-    ],
-    "agility": [
-     40
-    ],
-    "intelligence": [
-     40
-    ]
-   },
-   "action_type": 7,
-   "cooldown": [
-    120000
-   ],
-   "mana_cost": [
-    0
-   ],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3454/starting.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Laguna Orb\\n^vTier III^*",
-   "url": null,
-   "game_name": "Item_LagunaOrb",
-   "item_id": 3477,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "attackSpeed": [
-     0.55
-    ],
-    "damage": [
-     45
-    ],
-    "lifeSteal": [
-     0.12
-    ],
-    "maxCharges": [
-     6
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3477/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
    "name_en": "Phoenix Item Token",
    "url": null,
    "game_name": "Item_Phoenix_ItemToken",
@@ -63643,42 +63775,6 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3495/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Heart of Fire\\n^vTier I^*",
-   "url": null,
-   "game_name": "Item_HeartOfFire",
-   "item_id": 3470,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "healthRegen": [
-     6
-    ],
-    "manaRegenMultiplier": [
-     1.5
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3470/icon.webp",
    "listed": false
   },
   {
@@ -63753,386 +63849,6 @@
    "charge_cost": null,
    "stock": null,
    "icon": "https://gamestorage.juvio.com/items/3527/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Brimstone Plate\\n^vTier II^*",
-   "url": null,
-   "game_name": "Item_BrimstonePlate",
-   "item_id": 3451,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "healthRegen": [
-     14
-    ],
-    "armor": [
-     10
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3451/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Magma Gauntlet\\n^vTier III^*",
-   "url": null,
-   "game_name": "Item_MagmaGauntlet",
-   "item_id": 3483,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "showAreaCast": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     0
-    ],
-    "manaCost": [
-     75
-    ],
-    "cooldownTime": [
-     15000
-    ],
-    "range": [
-     1100
-    ],
-    "targetRadius": [
-     600
-    ],
-    "areaCastMaterial": [
-     "/shared/materials/area_cast_indicator_spokes.material"
-    ],
-    "allowOutOfRangeCast": [
-     true
-    ],
-    "cooldownType": [
-     "portalkey"
-    ],
-    "activateScheme": [
-     "movement"
-    ],
-    "strength": [
-     14
-    ],
-    "maxHealth": [
-     350
-    ],
-    "healthRegen": [
-     8
-    ],
-    "armor": [
-     12
-    ]
-   },
-   "action_type": 4,
-   "cooldown": [
-    15000
-   ],
-   "mana_cost": [
-    75
-   ],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3483/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Shield of Honor\\n^vTier I^*",
-   "url": null,
-   "game_name": "Item_ShieldOfHonor",
-   "item_id": 3492,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "maxHealth": [
-     200
-    ],
-    "healthRegen": [
-     5
-    ],
-    "armor": [
-     6
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3492/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Golden Reach\\n^vTier I^*",
-   "url": null,
-   "game_name": "Item_GoldenReach",
-   "item_id": 3469,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "cooldownTime": [
-     5000
-    ],
-    "attackSpeed": [
-     0.2
-    ],
-    "damage": [
-     20
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [
-    5000
-   ],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3469/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Fluffy's Fletching Arrows\\n^vTier III^*",
-   "url": null,
-   "game_name": "Item_FluffyFletchingArrows",
-   "item_id": 3467,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     0
-    ],
-    "cooldownTime": [
-     30000
-    ],
-    "frontQueue": [
-     true
-    ],
-    "inheritMovement": [
-     true
-    ],
-    "nonAggressive": [
-     true
-    ],
-    "damage": [
-     40
-    ],
-    "attackRange": [
-     100
-    ]
-   },
-   "action_type": 9,
-   "cooldown": [
-    30000
-   ],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3467/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Last Wail\\n^vTier II^*",
-   "url": null,
-   "game_name": "Item_LastWail",
-   "item_id": 3479,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "cooldownTime": [
-     90000
-    ],
-    "strength": [
-     15
-    ],
-    "agility": [
-     10
-    ],
-    "intelligence": [
-     10
-    ],
-    "slowResistance": [
-     0.2
-    ],
-    "unkillable": [
-     true
-    ]
-   },
-   "action_type": 1,
-   "cooldown": [
-    90000
-   ],
-   "mana_cost": [],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3479/icon.webp",
-   "listed": false
-  },
-  {
-   "slug": null,
-   "name_en": "Phoenix's Veil\\n^vTier I^*",
-   "url": null,
-   "game_name": "Item_PhoenixVeil",
-   "item_id": 3491,
-   "cost": null,
-   "cost_text": "",
-   "shop_categories": [],
-   "categories": [
-    "phoenix"
-   ],
-   "description_en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items.",
-   "flavor_en": "",
-   "tooltip_sections": [],
-   "components": [],
-   "upgrades": [],
-   "bonuses": {
-    "allowSharing": [
-     true
-    ],
-    "castTime": [
-     0
-    ],
-    "castActionTime": [
-     0
-    ],
-    "manaCost": [
-     50
-    ],
-    "cooldownTime": [
-     90000
-    ],
-    "targetRadius": [
-     600
-    ],
-    "castEffectType": [
-     "Magic"
-    ],
-    "targetScheme": [
-     "enemy_units"
-    ],
-    "frontQueue": [
-     true
-    ],
-    "inheritMovement": [
-     true
-    ],
-    "nonInterrupting": [
-     true
-    ],
-    "nonAggressive": [
-     true
-    ],
-    "noBreakChannel": [
-     true
-    ],
-    "maxHealth": [
-     150
-    ],
-    "maxMana": [
-     150
-    ],
-    "maxCharges": [
-     450
-    ]
-   },
-   "action_type": 9,
-   "cooldown": [
-    90000
-   ],
-   "mana_cost": [
-    50
-   ],
-   "charge_cost": null,
-   "stock": null,
-   "icon": "https://gamestorage.juvio.com/items/3491/icon.webp",
    "listed": false
   }
  ],

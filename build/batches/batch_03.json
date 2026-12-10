@@ -2,86 +2,6 @@
  "batch": 3,
  "segments": [
   {
-   "id": "hero:electrician:lore",
-   "en": "The finest Legion spies learned mere months ago of a mad archaeologist whose unnatural thirst for knowledge led him into a forbidden pact with the Hellbourne. His discoveries have been used to forge Shocktroopers, men fused with Ancient technology, pulsing with violent energy. These horrifying hybrids bear a tank of liquid lightning upon their backs, and they wield its contents as both sword and shield."
-  },
-  {
-   "id": "hero:electrician:name",
-   "en": "Electrician"
-  },
-  {
-   "id": "ability:Ability_Magebane1:desc",
-   "en": "Burn the enemy's mana with each attack for 10 / 16 / 23 / 30 + 2.4 / 3.6 / 4.8 / 6% of the target's Max Mana and deals Physical Damage equal to 60% of the Mana burned.\n\nIllusions only apply 33% of the mana burn. Attacking Magic-Immune enemies will also apply 33% of the mana burn."
-  },
-  {
-   "id": "ability:Ability_Magebane1:name",
-   "en": "Mana Combustion"
-  },
-  {
-   "id": "ability:Ability_Magebane2:desc",
-   "en": "Blink to target location, dealing 15 / 35 / 55 / 75 Magic Damage and applying a 17 / 23 / 29 / 35% Movement Speed Slow for 2.5 seconds to enemies within radius.\n\nIf an enemy hero is within radius upon teleporting, the cooldown of this ability is reduced by 4 seconds, and you gain a 40 / 70 / 100 / 130 post-damage-mitigation shield that absorbs 50% of incoming Magic Damage for 7 seconds. Master of the Mantra's Attack Speed and ally Magic Damage Reduction effects are also triggered."
-  },
-  {
-   "id": "ability:Ability_Magebane2:name",
-   "en": "Flash of Anti-Magic"
-  },
-  {
-   "id": "ability:Ability_Magebane3:desc",
-   "en": "Grants you 10 / 15 / 20 / 25% Magic Damage reduction. Attacking an enemy hero increases your Attack Speed by 20 / 30 / 40 / 50 for 7 seconds, and provides 6 / 9 / 12 / 15% Magic Damage reduction to other ally player-controlled units within 1200 radius.\n\nActivate to apply Mantra of Anti-Magic on you for 10 seconds that shoots a Mana Flare at any enemy hero that uses an ability within 1200 radius of you, dealing Magic Damage equal to 30 / 50 / 70 / 90% of an ability's Mana Cost to them."
-  },
-  {
-   "id": "ability:Ability_Magebane3:name",
-   "en": "Master of the Mantra"
-  },
-  {
-   "id": "ability:Ability_Magebane4:desc",
-   "en": "Tear a rift in an enemy's mind, stunning them for 0.1 / 0.2 / 0.3 seconds and applying a 1 second Silence and 90% Movement Speed Slow, and dealing 90 / 120 / 150% of the target's missing Mana as Magic Damage to it and enemies around it.\n\nStaff of the Master effect: 60% of the Damage dealt to the main target now propagates to 1 other enemy hero outside of the initial radius & within 800 radius."
-  },
-  {
-   "id": "ability:Ability_Magebane4:name",
-   "en": "Mana Rift"
-  },
-  {
-   "id": "hero:magebane:lore",
-   "en": "A keeper of lost lore and a priest to forgotten gods, Magebane invokes unholy rituals to drain the energy of his enemies and turn it back against them. In less desperate times, heretics such as Magebane would have been burned at the stake, but this is not the first unexpected clemency brought about by the war against the Hellbourne."
-  },
-  {
-   "id": "hero:magebane:name",
-   "en": "Magebane"
-  },
-  {
-   "id": "ability:Ability_Kinesis1:desc",
-   "en": "Places the target in a stasis for up to 1.25 / 1.5 / 1.75 / 2 seconds. The target is Stunned while in stasis, and allies gain 50% damage reduction for the duration. Activate again to end stasis early.\n\nWhen stasis expires, it takes 100 / 160 / 220 / 280 Magic Damage if it's an enemy. Enemies around the target take up to 100 / 160 / 220 / 280 Magic Damage and are Stunned for up to 1 / 1.25 / 1.5 / 1.75 seconds. AoE damage and Stun scales with how long the target was placed in stasis."
-  },
-  {
-   "id": "ability:Ability_Kinesis1:name",
-   "en": "Stasis Smash"
-  },
-  {
-   "id": "ability:Ability_Kinesis2:desc",
-   "en": "Lift the closest tree or creep into the air, making them invulnerable for 8 seconds, if no valid unit is available, lift a piece of ground instead.\n\nYou may throw them by targeting an enemy, dealing 85 / 90 / 95 / 100 Magic Damage per object and applying a 10 / 15 / 20 / 25% Movement Speed Slow for 2 Seconds.\n\nThis ability holds up to 1 / 2 / 3 / 4 charges, which refresh at a pace of one per 4 / 3.3 / 2.6 / 2 seconds.\n\nStaff of the Master Effect: Now bounces twice to enemies within 400 radius."
-  },
-  {
-   "id": "ability:Ability_Kinesis2:name",
-   "en": "Telekinetic Control"
-  },
-  {
-   "id": "ability:Ability_Kinesis3:desc",
-   "en": "Provides a Shield that absorbs Damage equal to 20 / 30 / 40 / 50% of non-DoT Magic Damage attempted to heroes, up to a maximum of 500.\n\nWhile the Shield holds, you gain (10 + Shield/4) Movement Speed."
-  },
-  {
-   "id": "ability:Ability_Kinesis3:name",
-   "en": "Inherent Defense"
-  },
-  {
-   "id": "ability:Ability_Kinesis4:desc",
-   "en": "Lifts the closest 4 / 6 / 8 trees or creeps for up to 8 seconds, if not enough are present, pieces of ground are lifted instead.\n\nCreeps are invulnerable while Lifted. All currently Lifted objects will follow you at Max Movement Speed.\n\nActivate again to throw all Lifted objects at target position, dealing 100 Magic Damage per lifted object in a 300 radius. Must be within 1200 units to throw a Lifted object."
-  },
-  {
-   "id": "ability:Ability_Kinesis4:name",
-   "en": "Mass Control"
-  },
-  {
    "id": "hero:kinesis:lore",
    "en": "The Prophet teaches that energy flows through all things, we must only harness it for ourselves. The mages invoke incantations, the priests call upon gods wicked and just, but for the truly powerful, the power is harnessed from within. These are the Disciples of the Way and among them there is one known for his mastery over all - Kinesis. Let the Hellbourne beware the power of his mind."
   },
@@ -352,8 +272,96 @@
   {
    "id": "ability:Ability_Cthulhuphant3:name",
    "en": "Maddening Revenge"
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant4:desc",
+   "en": "Channel for up to 2 seconds, taunting all enemies within 375 / 425 / 475 radius.\n\nWhen the channel finishes or is interrupted, deal 120 / 185 / 250 Magic damage to enemies within radius, increased by 1% per 0.5% of Health lost during the channel, up to 240 / 370 / 500 Magic damage. While channeling, you receive 40 / 45 / 50% less damage from all sources."
+  },
+  {
+   "id": "ability:Ability_Cthulhuphant4:name",
+   "en": "Dreams of Madness"
+  },
+  {
+   "id": "hero:cthulhuphant:lore",
+   "en": "Lost beneath the depths of the darkest sea, a dead behemoth dreamt a nightmare of unfathomable evil. Infused by the primal energies of the earth, his dream took to reality as a living omen to insanity, trodding out of the ocean floor and onto land."
+  },
+  {
+   "id": "hero:cthulhuphant:name",
+   "en": "Cthulhuphant"
+  },
+  {
+   "id": "ability:Ability_Klanx1:desc",
+   "en": "Throw a flashbang to target location, exploding after a short delay.\n\nEnemies facing the flash will receive 70 / 100 / 130 / 160 Magic Damage and a tapering 90% Movement Speed Slow and 15 / 20 / 25 / 30% Miss Chance for 2 seconds. Enemies not facing the flash take 35 / 50 / 65 / 80 Magic Damage instead with no additional effects.\n\nThis ability has 2 charges that refresh once every 6 seconds."
+  },
+  {
+   "id": "ability:Ability_Klanx1:name",
+   "en": "B.A.N.G."
+  },
+  {
+   "id": "ability:Ability_Klanx2:desc",
+   "en": "Gain all terrain walking and +5 / 10 / 15 / 20% Movement Speed for 10 / 20 / 30 / 40 seconds.\n\nIf you take 3 hits from enemy heroes while H.A.W.K. is active, you will be grounded.\n\nRight-click to autocast.\n\nStaff of the Master: Number of hits to ground increased to 5 and duration increased to 30 / 60 / 90 / 120 seconds. Now spawns an additional Lackey for the duration."
+  },
+  {
+   "id": "ability:Ability_Klanx2:name",
+   "en": "H.A.W.K."
+  },
+  {
+   "id": "ability:Ability_Klanx3:desc",
+   "en": "Whenever you attack, your Lackey fires a rocket at the same target dealing 30 / 40 / 50 / 60 Magic Damage and 0.33x the damage to other enemies around it.\n\nStaff of the Master: Changes damage type of Lackeys to Superior Magic."
+  },
+  {
+   "id": "ability:Ability_Klanx3:name",
+   "en": "Lackey"
+  },
+  {
+   "id": "ability:Ability_Klanx4:desc",
+   "en": "Activate to spawn 1 / 2 / 3 Drones that attack with you for 20 seconds.\n\nFirst Drone: Deals 30 Magic Damage that hits 3 targets.\nSecond Drone: Deals 20 Magic Damage and applies a 20% Movement Speed Slow for 2 seconds.\nThird Drone: Deals 20% of Klanx's Base Damage as Superior Magic Damage."
+  },
+  {
+   "id": "ability:Ability_Klanx4:name",
+   "en": "A.T.K. Drones"
+  },
+  {
+   "id": "hero:klanx:lore",
+   "en": "All rejoice! Klanx is here, the most diabolical villain to ever grace the world of Newerth! No other minds can comprehend his genius, and even heroic eyes can barely gaze upon his rugged visage without collapsing in admiration. Forget Tork the Engineer and his inferior intellect and supposed ingenuity. Klanx swaggers across the battlefield equipped with the latest and greatest weaponryâwhich he built, of courseâas well as a full supply of faithful lackeys and goons. Victories are his for the taking, and they should feel lucky to belong to such a stunning force of brilliant destruction."
+  },
+  {
+   "id": "hero:klanx:name",
+   "en": "Klanx"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden1:desc",
+   "en": "Fire a powerful arrow at an enemy, dealing 60 + 100 / 120 / 140 / 160% of your Attack Damage as Magic Damage and silencing for 1.5 / 2 / 2.5 / 3 seconds."
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden1:name",
+   "en": "Silencing Shot"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden2:desc",
+   "en": "Summon up to 2 uncontrollable wolves that seek out the nearest 2 enemy heroes in range, including those in fog.\n\nThe wolf will collide with its target, revealing them, dealing 90 / 155 / 220 / 285 Magic Damage (0.75x if target is not visible) and slowing by 20% Movement Speed for 4 seconds."
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden2:name",
+   "en": "Hunter's Command"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden3:desc",
+   "en": "Grow an invisible root at target location. If an enemy walks over it, the root causes an overgrowth, immobilizing nearby enemies and dealing 60 / 70 / 80 / 90 Magic Damage per second (1.5x against non-hero units) for 1.5 / 2 / 2.5 / 3 seconds.\n\nThe overgrowth lasts for 5 minutes and may be destroyed by attacking the root 2 times. Maximum of 2 / 3 / 4 / 5 Overgrowths."
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden3:name",
+   "en": "Overgrowth"
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden4:desc",
+   "en": "Summon your familiar Gawain. It is uncontrollable, grants 600 Clearvision and learns new abilities each time he is leveled.\n\nLevel 1: Diving Strike: Gawain deals 100 / 200 / 300 Physical Damage to a nearby enemy hero\n\nLevel 2: Forest's Touch: When you are below 40% Health, Gawain heals you for 200 Health and grants 40 Attack Speed and Movement Speed for 5 seconds\n\nLevel 3: Emerald Storm: Gawain channels a storm that damages 2 or more heroes for up to 4 seconds. The storm deals 50 Magic Damage per second and slows Movement Speed by 30%\n\nStaff of the Master allows you to summon another Gawain on an ally hero, and also buffs Gawain's abilities: 1- Adds a 0.3 second stun. 2- Also heals nearby allies. 3- Also reveals enemies for 8 seconds."
+  },
+  {
+   "id": "ability:Ability_EmeraldWarden4:name",
+   "en": "Summon Gawain"
   }
  ],
- "count": 88,
- "chars": 17826
+ "count": 90,
+ "chars": 17858
 }

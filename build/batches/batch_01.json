@@ -2,230 +2,6 @@
  "batch": 1,
  "segments": [
   {
-   "id": "itemtip:None:1258",
-   "en": "A relic scorched into existence by the death of the eternal Firebird."
-  },
-  {
-   "id": "itemtip:None:1259",
-   "en": "When Attacked, fire a projectile at the attacker, dealing Magic Damage equal to 30 + 2% of your Max HP and have their Healing Received reduced by 25% for 2 seconds."
-  },
-  {
-   "id": "itemtip:None:1260",
-   "en": "+10 Armor"
-  },
-  {
-   "id": "itemtip:None:1261",
-   "en": "+14 Health/s"
-  },
-  {
-   "id": "itemtip:None:1270",
-   "en": "Your attacks deal additional Physical Damage equal to 2% of your Max Health."
-  },
-  {
-   "id": "itemtip:None:1271",
-   "en": "+70 Attack Speed"
-  },
-  {
-   "id": "itemtip:None:1272",
-   "en": "+625 Max Health"
-  },
-  {
-   "id": "itemtip:None:1274",
-   "en": "Randomly cycles between four elemental modes. Every second and every time you attack, thereâs a 5% chance to change element, each granting different bonuses:\n\nEmberfrost: Attacks slow Movement Speed by 40% for 2 seconds.\nStarborn: Non-DOT damage deals 75 bonus Magic Damage over 2 seconds.\nDuskwrath: 27% of non-DOT damage is also dealt to the enemy's Mana (dealt to Health instead if no Mana remains).\nIronroot: Attacks slow Attack Speed by 25% for 2 seconds.\n\nActivate to temporarily gain all effects at once for 10 seconds."
-  },
-  {
-   "id": "itemtip:None:1275",
-   "en": "+40 Strength"
-  },
-  {
-   "id": "itemtip:None:1276",
-   "en": "+40 Agility"
-  },
-  {
-   "id": "itemtip:None:1277",
-   "en": "+40 Intelligence"
-  },
-  {
-   "id": "itemtip:None:1291",
-   "en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items."
-  },
-  {
-   "id": "itemtip:None:1292",
-   "en": "If you get damaged and your health goes or is below 30% of your Max Health, you gain a protective shield that absorbs 1000 Damage for 5 seconds."
-  },
-  {
-   "id": "itemtip:None:1293",
-   "en": "+55 Attack Damage"
-  },
-  {
-   "id": "itemtip:None:1294",
-   "en": "+15 Health/s"
-  },
-  {
-   "id": "itemtip:None:1359",
-   "en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Ability Cooldown Reduction Modifier bonus which does not stack with other Ability Cooldown Reduction Modifier items."
-  },
-  {
-   "id": "itemtip:None:1360",
-   "en": "Whenever you deal non-DOT damage, apply a debuff that reduces Movement Speed by 40% tapering over 0,5 seconds. Can proc once per 2 seconds on a given target."
-  },
-  {
-   "id": "itemtip:None:1386",
-   "en": "Target an ally thatâs within 600 range, healing them for 300. All units within 400 range of the target are pushed to a point 400 units away."
-  },
-  {
-   "id": "itemtip:None:1387",
-   "en": "+17 Intelligence"
-  },
-  {
-   "id": "itemtip:None:1388",
-   "en": "+9 Health/s"
-  },
-  {
-   "id": "itemtip:None:1389",
-   "en": "+125% Mana Regeneration"
-  },
-  {
-   "id": "itemtip:None:1390",
-   "en": "+-90% Healing Amplification"
-  },
-  {
-   "id": "itemtip:None:1399",
-   "en": "Teleport to target ally, granting them and yourself 10% Movement Speed for 2 seconds."
-  },
-  {
-   "id": "itemtip:None:1400",
-   "en": "+30 Movement Speed"
-  },
-  {
-   "id": "itemtip:None:1402",
-   "en": "+100 Attack Range\n\nActivate to gain +500/250 Attack Range for 4 seconds while losing 50% Movement Speed for that duration."
-  },
-  {
-   "id": "itemtip:None:1403",
-   "en": "+40 Attack Damage"
-  },
-  {
-   "id": "itemtip:None:1404",
-   "en": "+100 Attack Range"
-  },
-  {
-   "id": "itemtip:None:1459",
-   "en": "Taking damage from any source removes the Movement Speed bonus for 5 seconds.\n\nGain an extra 5 gold when killing an enemy unit."
-  },
-  {
-   "id": "itemtip:None:1460",
-   "en": "+20 Attack Damage"
-  },
-  {
-   "id": "itemtip:None:1481",
-   "en": "+6 Health/s"
-  },
-  {
-   "id": "itemtip:None:1482",
-   "en": "+50% Mana Regeneration"
-  },
-  {
-   "id": "itemtip:None:1494",
-   "en": "Every 5th attack spawns an illusion for 5 seconds. The illusion deals 35% damage, receives 300% damage and cannot proc this item."
-  },
-  {
-   "id": "itemtip:None:1495",
-   "en": "+45 Attack Speed"
-  },
-  {
-   "id": "itemtip:None:1496",
-   "en": "+15 Strength"
-  },
-  {
-   "id": "itemtip:None:1497",
-   "en": "+50 Agility"
-  },
-  {
-   "id": "itemtip:None:1498",
-   "en": "+15 Intelligence"
-  },
-  {
-   "id": "itemtip:None:1503",
-   "en": "Spend half of your current Mana to throw a bomb at target location. After 2.5 seconds, the bomb explodes, dealing Magic Damage equal to 100% of mana spent to throw it to all enemies within 500 range of the point."
-  },
-  {
-   "id": "itemtip:None:1504",
-   "en": "+200% Mana Regeneration"
-  },
-  {
-   "id": "itemtip:None:1505",
-   "en": "+500 Max Mana"
-  },
-  {
-   "id": "itemtip:None:1564",
-   "en": "Every 6th attack deals an extra 100 True Damage, removes all buffs and reduces the targetâs Movement Speed by 100% tapering over 1 second."
-  },
-  {
-   "id": "itemtip:None:1565",
-   "en": "+45 Attack Damage"
-  },
-  {
-   "id": "itemtip:None:1566",
-   "en": "+55 Attack Speed"
-  },
-  {
-   "id": "itemtip:None:1567",
-   "en": "+12% Lifesteal"
-  },
-  {
-   "id": "itemtip:None:1569",
-   "en": "If killed by an enemy hero, blast them by dealing True Damage equal to 250+10% of their Max Health. If this effect kills, you revive with 250+10% Health."
-  },
-  {
-   "id": "itemtip:None:1570",
-   "en": "+20% Slow Resistance"
-  },
-  {
-   "id": "itemtip:None:1602",
-   "en": "Teleport to target location, slowing enemies upon landing within 600 range of you by 50% for 2 seconds. You take 50% less damage for 3 seconds after landing.\n\nGoes on a 3 seconds cooldown if damaged by an enemy player."
-  },
-  {
-   "id": "itemtip:None:1603",
-   "en": "+14 Strength"
-  },
-  {
-   "id": "itemtip:None:1604",
-   "en": "+12 Armor"
-  },
-  {
-   "id": "itemtip:None:1673",
-   "en": "On Hero Kill/Assist: Reduce remaining cooldowns of your basic abilities by 4 seconds."
-  },
-  {
-   "id": "itemtip:None:1690",
-   "en": "Teleport to target location, enemies within 1000 radius take 20% more damage from sources you control. After 4 seconds, return to the casting point."
-  },
-  {
-   "id": "itemtip:None:1691",
-   "en": "+100 Cast Speed"
-  },
-  {
-   "id": "itemtip:None:1693",
-   "en": "Store 12% of damage received, up to 360 damage can be stored this way."
-  },
-  {
-   "id": "itemtip:None:1694",
-   "en": "Deal Magic Damage equal to 90 + damage stored to all enemies within 600 units. All stored damage is lost."
-  },
-  {
-   "id": "itemtip:None:1792",
-   "en": "When Attacked, gain a bonus of 3 Attack Damage & Attack Speed for 5 seconds. This effect stacks up to 10 times."
-  },
-  {
-   "id": "itemtip:None:1898",
-   "en": "When toggled off: Deal and take 15% less damage from all sources (10% for ranged heroes).\n\nWhen toggled on: Deal and take 15% more damage from all sources (10% for ranged heroes)."
-  },
-  {
-   "id": "itemtip:None:1899",
-   "en": "+450 Max Mana"
-  },
-  {
    "id": "ability:Ability_Riptide1:desc",
    "en": "Drench an enemy unit with a blast of water, dealing 100 / 175 / 250 / 325 Magic Damage and Slowing their Movement Speed by 50% and Attack Speed by 20% for 2 / 2.5 / 3 / 3.5 seconds.\n\nStaff of the Master: Bounces 2 times."
   },
@@ -456,8 +232,72 @@
   {
    "id": "ability:Ability_Geomancer4:name",
    "en": "Crystal Field"
+  },
+  {
+   "id": "hero:geomancer:lore",
+   "en": "As the murder, atrocity, and sin intensified during Man's Fall from Light, the primordial Geomancers began to stir deep beneath the surface of the Hivelands. They tunneled toward the suffering with scores of daemons crowding behind, anxious to harvest and feed. \"Across the world, great ruptures arose, like sores upon the land. Those left to quiver in the darkness called them gates to Hell. And Hell, from them, emerged.\" Rithe the Geomancer burst through a sacrificial shrine and was the first to taste the flesh of Moon Queen's brood, and he was the last to return to the depths of the underworld when food and souls became scarce and the agony had quelled. For many years he feasted on the blood and pain of those who had been taken during the First Corruption. When Maliken Grimm, King of Newerth, fled into the wilderness and began his descent into madness, Rithe and the Geomancers stirred once again."
+  },
+  {
+   "id": "hero:geomancer:name",
+   "en": "Geomancer"
+  },
+  {
+   "id": "ability:Ability_Pearl1:desc",
+   "en": "Launch a bubble at a unit. If the target is an ally, it removes all Debuffs from it. If the target is an enemy, it removes Buffs, deals 40 Magic Damage and applies an 80% Movement Speed slow for 0.6 seconds.\n\nAfter 1.5 seconds, it explodes and removes all Buffs again, dealing 80 / 120 / 160 / 200 Magic Damage and applying an 80% Movement Speed slow to all enemy units within 400 radius for 0.6 / 0.9 / 1.2 / 1.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Pearl1:name",
+   "en": "Asphyxiate"
+  },
+  {
+   "id": "ability:Ability_Pearl2:desc",
+   "en": "Throw a bubble in target direction, dragging all enemy heroes with it. The bubble explodes at the end dealing 90 / 150 / 210 / 270 Magic Damage in a 275 radius."
+  },
+  {
+   "id": "ability:Ability_Pearl2:name",
+   "en": "Whirlbubble"
+  },
+  {
+   "id": "ability:Ability_Pearl3:desc",
+   "en": "Provides 1.2 / 1.6 / 2.0 / 2.4 Health Regeneration to nearby allied heroes for each nearby allied hero.\n\nActivate to immediately heal all nearby allies for 100 / 150 / 200 / 250 Health, but lose the passive effect for the duration of the cooldown."
+  },
+  {
+   "id": "ability:Ability_Pearl3:name",
+   "en": "Soothing Presence"
+  },
+  {
+   "id": "ability:Ability_Pearl4:desc",
+   "en": "Push nearby enemies away, stunning them over 1 second. Create an area for your allies that reduces all incoming damage from enemies on the other side by 45 / 60 / 75%. The damage reduction also applies if your ally is outside and enemy hero is inside the bubble.\n\nHeals allies for 150 / 250 / 350 Health upon cast. Lasts for 7 / 8.5 / 10 seconds.\n\nStaff of the Master: allows Pearl to reposition the bubble once after the initial cast, applying all of its effects (with a lesser healing amount of 50%)."
+  },
+  {
+   "id": "ability:Ability_Pearl4:name",
+   "en": "Preservation"
+  },
+  {
+   "id": "hero:pearl:lore",
+   "en": "For eons, the Bubble Magi were the greatest defense the Legion had against the Beasts and Demons. Their protective magic circled the Legion cities in domes that kept the enemy assaults at bay. When Maliken betrayed the Legion, his agents simultaneously assassinated every Bubble Mage known to the Legion and burned their monasteries to the ground. All of them... save for one lone apprentice who was mistaken for a mere servant and one pet turtle who had watched his master from afar. Searching among the ruins of her home, she discovered her master's staff still clutched in his charred hands. As she took up his weapon, she finally allowed her tears to flow and her determination became clear. She has spent years honing her craft and now Pearl, the last known Bubble Mage, has taken to the battlefields to bring vengeance down upon Maliken and his demon horde."
+  },
+  {
+   "id": "hero:pearl:name",
+   "en": "Pearl"
+  },
+  {
+   "id": "ability:Ability_Kane1:desc",
+   "en": "Throw your sword out at target location, dealing 110 / 185 / 260 / 335 Physical Damage, applying a 20% Movement Speed Slow for 4 seconds and pulling enemies hit to you."
+  },
+  {
+   "id": "ability:Ability_Kane1:name",
+   "en": "Waylay"
+  },
+  {
+   "id": "ability:Ability_Kane2:desc",
+   "en": "Toggle between auras with a 2 second delay:\n\nOffensive Force: grants Kane and nearby allies a 15 / 20 / 25 / 30% chance to critically strike for 1.5x damage, 6 / 8 / 10 / 12 Attack Damage, 1% missing Mana per second during combat, increased to 1 / 1.5 / 2 / 2.5% of missing mana per second while out of combat (8s).\n\nDefensive Might: grants Kane and nearby allies 1 / 2 / 3 / 4 Armor, 0.5 / 1 / 1.5 / 2 Magic Armor and 0.6 / 0.65 / 0.7 / 0.75% missing health per second during combat, increased to 1 / 1.5 / 2 / 2.5% missing health per second while out of combat (8s).\n\nStaff of the Master effect: awakens Kane's fighting spirit granting at the same time both Offensive Force and Defensive Might."
+  },
+  {
+   "id": "ability:Ability_Kane2:name",
+   "en": "Balance of Power"
   }
  ],
- "count": 114,
- "chars": 17768
+ "count": 74,
+ "chars": 17767
 }

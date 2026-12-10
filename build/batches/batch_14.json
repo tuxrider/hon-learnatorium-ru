@@ -2,148 +2,32 @@
  "batch": 14,
  "segments": [
   {
-   "id": "item:Item_LoggersHatchet:desc",
-   "en": "Contains a Creep Damage Modifier which does not stack.\n\nDoes not refund any gold when sold.\n\nDoes not increase the damage from splash/cleave."
-  },
-  {
-   "id": "item:Item_LoggersHatchet:flavor",
-   "en": "Grants bonus damage against creeps. Can be thrown at creeps and trees."
-  },
-  {
-   "id": "item:Item_LoggersHatchet:name",
-   "en": "Logger's Hatchet"
-  },
-  {
-   "id": "itemtip:Item_LoggersHatchet:1588",
-   "en": "Destroys target tree or deals your Attack Damage to an enemy creep, gadget or ward.\n\nCooldown is reduced to 20 seconds if targeting a tree, gadget or ward."
-  },
-  {
-   "id": "item:Item_MysticVestments:flavor",
-   "en": "Spun with infinite patience by the deft fingers of Beast weavers, Mystic Vestments are as much a symbol of faith as they are a practical defense. Nevertheless, because each thread is blessed with prayers for protection-and coated with special oils known only to Beast shamans-these thin shirts are often prized by warriors seeking magical defense."
-  },
-  {
-   "id": "item:Item_MysticVestments:name",
-   "en": "Mystic Vestments"
-  },
-  {
-   "id": "itemtip:Item_MysticVestments:1642",
-   "en": "+5 Magic Armor"
-  },
-  {
-   "id": "item:Item_Genjuro:desc",
-   "en": "Consumes a charge on use. Gains a charge every 16 seconds unless in use, up to 2 charges.\n\nCannot be dropped (but can be sold)."
-  },
-  {
-   "id": "item:Item_Genjuro:flavor",
-   "en": "This mystical blade was crafted by a master assassin. It seems to whisper at you."
-  },
-  {
-   "id": "item:Item_Genjuro:name",
-   "en": "Genjuro"
-  },
-  {
-   "id": "itemtip:Item_Genjuro:1435",
-   "en": "Use to grant stealth. Holds 2 charges. Attacking out of stealth grants bonus damage and slow."
-  },
-  {
-   "id": "itemtip:Item_Genjuro:1436",
-   "en": "Applies Master Assassin's Stealth to self for 11 seconds."
-  },
-  {
-   "id": "itemtip:Item_Genjuro:1437",
-   "en": "+30 Agility"
-  },
-  {
-   "id": "item:Item_HelmOfTheVictim:flavor",
-   "en": "Legend tells of a circle of Hell where heroes are subjected to the cruelest of tortures. These victims are fitted with helmets that protect them from fatal injury and restore their bodies to Health so that their torment can continue without the release of death. Such is the explanation for Helms of the Victim, brought to Newerth by the Hellbourne."
-  },
-  {
-   "id": "item:Item_HelmOfTheVictim:name",
-   "en": "Helm of the Victim"
-  },
-  {
-   "id": "itemtip:Item_HelmOfTheVictim:1501",
-   "en": "+5 Armor"
-  },
-  {
-   "id": "item:Item_MarkOfTheNovice:flavor",
-   "en": "For decades, wandering hedge-wizards and conjurers would leave a Mark of the Novice in the crib of a child whose star-signs portended a life spent in the study of &#34;magic&#34;--those natural forces incomprehensible to common folk. Of little practical worth, these trinkets nevertheless help sharpen the intellect and prepare one for the paths of power."
-  },
-  {
-   "id": "item:Item_MarkOfTheNovice:name",
-   "en": "Mark of the Novice"
-  },
-  {
-   "id": "item:Item_SpikedBola:flavor",
-   "en": "Cast to Disarm an enemy."
-  },
-  {
-   "id": "item:Item_SpikedBola:name",
-   "en": "Spiked Bola"
-  },
-  {
-   "id": "itemtip:Item_SpikedBola:1835",
-   "en": "On use, deals 200 Physical Damage and Disarms the target for 3.5 seconds.\n\nSpiked Bola's active effect bypasses Magic Immunity. Purging Spiked Bola's debuff will result in reducing its current duration by 50% and making that state unpurgeable.\n\nCannot be used on a target that has been affected by Spiked Bola within the last 9 seconds."
-  },
-  {
-   "id": "item:Item_Firebrand:flavor",
-   "en": "Slash is an assassin's dagger that gives one the agility and attacking speed to inflict quick, accurate blows, and the Movement Speed to escape afterwards. Despite these helpful traits, the weapon itself inflicts little damage, and is perhaps most effective as a charm."
-  },
-  {
-   "id": "item:Item_Firebrand:name",
-   "en": "Firebrand"
-  },
-  {
-   "id": "itemtip:Item_Firebrand:1377",
-   "en": "Firebrand Modifier\nBoosts your agility, movement speed, and attack speed."
-  },
-  {
-   "id": "itemtip:Item_Firebrand:1378",
-   "en": "+16 Agility"
-  },
-  {
-   "id": "item:Item_Soultrap:desc",
-   "en": "When an enemy hero dies within 1000 radius of you, Soultrap gains a charge.\n\nEach use consumes 1 charge. This item does not get negated by Null Stone."
-  },
-  {
-   "id": "item:Item_Soultrap:name",
-   "en": "Soultrap"
-  },
-  {
-   "id": "itemtip:Item_Soultrap:1824",
-   "en": "Target an ally (or self) to heal them for 400 Health over 10 seconds. Taking damage from enemies except for Lane Creeps dispels the effect.\n\nTarget an enemy to deal 200 Magic Damage over 10 seconds."
-  },
-  {
-   "id": "item:Item_BehemothsHeart:desc",
-   "en": "This item's Health Regeneration bonus does not stack with itself."
-  },
-  {
-   "id": "item:Item_BehemothsHeart:flavor",
-   "en": "Torn from a Behemoth moments before its death, a Behemoth's Heart provides some of the incredible strength, Health, and recovery of the creature of which it was once a part."
-  },
-  {
-   "id": "item:Item_BehemothsHeart:name",
-   "en": "Behemoth's Heart"
-  },
-  {
-   "id": "itemtip:Item_BehemothsHeart:1220",
-   "en": "Adds high Health and Strength. Adds Health regen based on your max Health."
-  },
-  {
-   "id": "itemtip:Item_BehemothsHeart:1221",
-   "en": "+35 Strength"
-  },
-  {
-   "id": "itemtip:Item_BehemothsHeart:1222",
-   "en": "+350 Max Health"
-  },
-  {
    "id": "item:Item_SoulscreamRing:flavor",
    "en": "Forged from spirits torn untimely from their bodies, Soulscream Rings are both a blessing and curse. Anyone depraved enough to wear one gains some portion of the abilities and powers of the souls bound within, but must endure the endless shrieking of those victims. Of course, such howling leaves one especially alert and quick on his feet."
   },
   {
    "id": "item:Item_SoulscreamRing:name",
    "en": "Soulscream Ring"
+  },
+  {
+   "id": "item:Item_CrimsonGuard:desc",
+   "en": "A relic scorched into existence by the death of the eternal Firebird.\n\nThis item contains a passive Magic Armor bonus which does not stack with other Magic Armor items."
+  },
+  {
+   "id": "item:Item_CrimsonGuard:name",
+   "en": "Crimson Guard"
+  },
+  {
+   "id": "itemtip:Item_CrimsonGuard:0.1",
+   "en": "If you get damaged and your health goes or is below 30% of your Max Health, you gain a protective shield that absorbs 1000 Damage for 5 seconds."
+  },
+  {
+   "id": "itemtip:Item_CrimsonGuard:2.0",
+   "en": "+55 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_CrimsonGuard:2.1",
+   "en": "+15 Health/s"
   },
   {
    "id": "item:Item_ProtectiveTalisman:flavor",
@@ -154,11 +38,11 @@
    "en": "Protective Talisman"
   },
   {
-   "id": "itemtip:Item_ProtectiveTalisman:1722",
+   "id": "itemtip:Item_ProtectiveTalisman:0.0",
    "en": "80% chance to block hero damage.Sustain Spell damage taken. 0.5 Mana Regen"
   },
   {
-   "id": "itemtip:Item_ProtectiveTalisman:1723",
+   "id": "itemtip:Item_ProtectiveTalisman:0.1",
    "en": "Gives a 80% chance to block 20 Damage when attacked by a hero if wielder is a Melee Hero. Only 10 damage is blocked for Ranged Heroes.\n\nThe chance to block damage is 50% when attacked by non-hero targets."
   },
   {
@@ -170,11 +54,11 @@
    "en": "Shrunken Head"
   },
   {
-   "id": "itemtip:Item_ShrunkenHead:1804",
+   "id": "itemtip:Item_ShrunkenHead:0.0",
    "en": "Activation Modifier Activate to temporarily grant complete immunity to Magic."
   },
   {
-   "id": "itemtip:Item_ShrunkenHead:1805",
+   "id": "itemtip:Item_ShrunkenHead:1.0",
    "en": "Dispels debuffs and grants Magic Immunity to self for 7 seconds."
   },
   {
@@ -198,11 +82,11 @@
    "en": "Lightbrand"
   },
   {
-   "id": "itemtip:Item_Lightbrand:1583",
+   "id": "itemtip:Item_Lightbrand:0.1",
    "en": "6% non-DoT Magic Lifesteal (2% vs. non-hero units)"
   },
   {
-   "id": "itemtip:Item_Lightbrand:1584",
+   "id": "itemtip:Item_Lightbrand:2.1",
    "en": "+1.5 Mana/s"
   },
   {
@@ -214,7 +98,7 @@
    "en": "Tablet of Command"
   },
   {
-   "id": "itemtip:Item_TabletOfCommand:1873",
+   "id": "itemtip:Item_TabletOfCommand:1.0",
    "en": "Pushes target player-controlled unit 500 units in the direction it is facing. Interrupts channeling.\n\nCannot be cast on immobilized or restrained targets. Destroys trees within 100 radius of the target while it is being pushed."
   },
   {
@@ -226,15 +110,15 @@
    "en": "Pretender's Crown"
   },
   {
-   "id": "itemtip:Item_PretendersCrown:1717",
+   "id": "itemtip:Item_PretendersCrown:0.0",
    "en": "+2 Strength"
   },
   {
-   "id": "itemtip:Item_PretendersCrown:1718",
+   "id": "itemtip:Item_PretendersCrown:0.1",
    "en": "+2 Agility"
   },
   {
-   "id": "itemtip:Item_PretendersCrown:1719",
+   "id": "itemtip:Item_PretendersCrown:0.2",
    "en": "+2 Intelligence"
   },
   {
@@ -246,15 +130,15 @@
    "en": "Barrier Idol"
   },
   {
-   "id": "itemtip:Item_BarrierIdol:1211",
+   "id": "itemtip:Item_BarrierIdol:1.0",
    "en": "Applies Barrier to targets in radius for 10 seconds. Non-hero units receive a shield with 2x the duration and magnitude.\n\nBarrier cannot affect a unit more than once every 50 seconds."
   },
   {
-   "id": "itemtip:Item_BarrierIdol:1212",
+   "id": "itemtip:Item_BarrierIdol:2.0",
    "en": "+12 Health/s"
   },
   {
-   "id": "itemtip:Item_BarrierIdol:1213",
+   "id": "itemtip:Item_BarrierIdol:2.1",
    "en": "+200 Max Health"
   },
   {
@@ -270,11 +154,11 @@
    "en": "Bottle (3/3)"
   },
   {
-   "id": "itemtip:Item_Bottle:1249",
+   "id": "itemtip:Item_Bottle:1.0",
    "en": "Restores Health and Mana over 3 seconds. Recharges at the Well and holds Runes."
   },
   {
-   "id": "itemtip:Item_Bottle:1250",
+   "id": "itemtip:Item_Bottle:2.0",
    "en": "Restores 135 Health and 80 Mana on self over 3 seconds. Dispels upon taking damage."
   },
   {
@@ -294,11 +178,11 @@
    "en": "Iron Buckler"
   },
   {
-   "id": "itemtip:Item_IronBuckler:1548",
+   "id": "itemtip:Item_IronBuckler:0.0",
    "en": "+20 Deflection"
   },
   {
-   "id": "itemtip:Item_IronBuckler:1549",
+   "id": "itemtip:Item_IronBuckler:0.1",
    "en": "+50% Deflection Chance"
   },
   {
@@ -314,11 +198,11 @@
    "en": "Plated Greaves"
   },
   {
-   "id": "itemtip:Item_PlatedGreaves:1701",
+   "id": "itemtip:Item_PlatedGreaves:2.0",
    "en": "Grants +1 Armor to allied heroes/structures and applies Plated to allied non-hero units in radius for 30 seconds.\n\nDoes not stack with Shield of the Five or Ultor's Heavy Helm."
   },
   {
-   "id": "itemtip:Item_PlatedGreaves:1702",
+   "id": "itemtip:Item_PlatedGreaves:3.4",
    "en": "+55 Movement Speed"
   },
   {
@@ -334,7 +218,7 @@
    "en": "Tome of Elements"
   },
   {
-   "id": "itemtip:Item_TomeOfElements:1884",
+   "id": "itemtip:Item_TomeOfElements:2.0",
    "en": "Activate to grant you 300 Experience, plus 60% of the difference between your Experience and your team's average Experience if your Experience is the lower value."
   },
   {
@@ -346,7 +230,7 @@
    "en": "Refreshing Ornament"
   },
   {
-   "id": "itemtip:Item_RefreshingOrnament:1741",
+   "id": "itemtip:Item_RefreshingOrnament:1.0",
    "en": "Grants a Health Regeneration aura."
   },
   {
@@ -358,15 +242,15 @@
    "en": "Blessed Orb"
   },
   {
-   "id": "itemtip:Item_BlessedOrb:1229",
+   "id": "itemtip:Item_BlessedOrb:0.0",
    "en": "+10 Strength"
   },
   {
-   "id": "itemtip:Item_BlessedOrb:1230",
+   "id": "itemtip:Item_BlessedOrb:0.1",
    "en": "+10 Agility"
   },
   {
-   "id": "itemtip:Item_BlessedOrb:1231",
+   "id": "itemtip:Item_BlessedOrb:0.2",
    "en": "+10 Intelligence"
   },
   {
@@ -378,11 +262,11 @@
    "en": "Brutalizer"
   },
   {
-   "id": "itemtip:Item_Brutalizer:1267",
+   "id": "itemtip:Item_Brutalizer:0.0",
    "en": "Bash Modifier\nGrants a chance to Stun your target on attack."
   },
   {
-   "id": "itemtip:Item_Brutalizer:1268",
+   "id": "itemtip:Item_Brutalizer:2.0",
    "en": "+35 Attack Damage"
   },
   {
@@ -394,15 +278,15 @@
    "en": "Arcana"
   },
   {
-   "id": "itemtip:Item_Arcana:1177",
+   "id": "itemtip:Item_Arcana:0.0",
    "en": "+12 Attack Damage"
   },
   {
-   "id": "itemtip:Item_Arcana:1178",
+   "id": "itemtip:Item_Arcana:0.1",
    "en": "+10 Attack Speed"
   },
   {
-   "id": "itemtip:Item_Arcana:1179",
+   "id": "itemtip:Item_Arcana:0.3",
    "en": "+-50% Mana Regeneration"
   },
   {
@@ -418,7 +302,7 @@
    "en": "Restoration Stone"
   },
   {
-   "id": "itemtip:Item_RestorationStone:1745",
+   "id": "itemtip:Item_RestorationStone:2.0",
    "en": "Resets the cooldown of all abilities and items of your owned units.\n\nThe cooldown of Restoration Stone is based on the amount of cooldown reset + 30 seconds and a maximum of 210 seconds."
   },
   {
@@ -430,7 +314,7 @@
    "en": "Dancing Blade"
   },
   {
-   "id": "itemtip:Item_DancingBlade:1310",
+   "id": "itemtip:Item_DancingBlade:0.0",
    "en": "+25 Agility"
   },
   {
@@ -454,11 +338,11 @@
    "en": "Madfred's Brass Knuckles"
   },
   {
-   "id": "itemtip:Item_Madfreds_BrassKnuckles:1599",
+   "id": "itemtip:Item_Madfreds_BrassKnuckles:2.1",
    "en": "+5 Attack Speed"
   },
   {
-   "id": "itemtip:Item_Madfreds_BrassKnuckles:1600",
+   "id": "itemtip:Item_Madfreds_BrassKnuckles:2.5",
    "en": "+4 Movement Speed"
   },
   {
@@ -470,19 +354,19 @@
    "en": "Warsteam Boots"
   },
   {
-   "id": "itemtip:Item_WarsteamBoots:1931",
+   "id": "itemtip:Item_WarsteamBoots:0.0",
    "en": "Movement Modifier\n75 Movement Speed. Can cycle between stat bonuses."
   },
   {
-   "id": "itemtip:Item_WarsteamBoots:1932",
+   "id": "itemtip:Item_WarsteamBoots:0.1",
    "en": "+20% Strength|Agility|Intelligence when changed"
   },
   {
-   "id": "itemtip:Item_WarsteamBoots:1933",
+   "id": "itemtip:Item_WarsteamBoots:2.2",
    "en": "+12 Agility"
   },
   {
-   "id": "itemtip:Item_WarsteamBoots:1934",
+   "id": "itemtip:Item_WarsteamBoots:2.4",
    "en": "+75 Movement Speed"
   },
   {
@@ -502,7 +386,7 @@
    "en": "Axe of the Malphai"
   },
   {
-   "id": "itemtip:Item_AxeOfTheMalphai:1203",
+   "id": "itemtip:Item_AxeOfTheMalphai:0.0",
    "en": "+25 Strength"
   },
   {
@@ -514,11 +398,11 @@
    "en": "Hungry Spirit"
   },
   {
-   "id": "itemtip:Item_HungrySpirit:1508",
+   "id": "itemtip:Item_HungrySpirit:0.0",
    "en": "Lifesteal Modifier\n10% Lifesteal"
   },
   {
-   "id": "itemtip:Item_HungrySpirit:1509",
+   "id": "itemtip:Item_HungrySpirit:1.0",
    "en": "+10% Lifesteal"
   },
   {
@@ -534,7 +418,7 @@
    "en": "Twin Blades"
   },
   {
-   "id": "itemtip:Item_TwinBlades:1896",
+   "id": "itemtip:Item_TwinBlades:3.4",
    "en": "+100% Movement Speed"
   },
   {
@@ -554,7 +438,7 @@
    "en": "Marchers"
   },
   {
-   "id": "itemtip:Item_Marchers:1619",
+   "id": "itemtip:Item_Marchers:0.0",
    "en": "+45 Movement Speed"
   },
   {
@@ -566,6 +450,26 @@
    "en": "Sustainer"
   },
   {
+   "id": "item:Item_BrimstonePlate:desc",
+   "en": "A relic scorched into existence by the death of the eternal Firebird."
+  },
+  {
+   "id": "item:Item_BrimstonePlate:name",
+   "en": "Brimstone Plate"
+  },
+  {
+   "id": "itemtip:Item_BrimstonePlate:0.1",
+   "en": "When Attacked, fire a projectile at the attacker, dealing Magic Damage equal to 30 + 2% of your Max HP and have their Healing Received reduced by 25% for 2 seconds."
+  },
+  {
+   "id": "itemtip:Item_BrimstonePlate:1.0",
+   "en": "+10 Armor"
+  },
+  {
+   "id": "itemtip:Item_BrimstonePlate:1.1",
+   "en": "+14 Health/s"
+  },
+  {
    "id": "item:Item_HealthPotion:flavor",
    "en": "A basic concoction of healing herbs that, over time, will help a wounded warrior recuperate."
   },
@@ -574,11 +478,11 @@
    "en": "Health Potion"
   },
   {
-   "id": "itemtip:Item_HealthPotion:1478",
+   "id": "itemtip:Item_HealthPotion:1.0",
    "en": "Use to heal target 400 Health over 10 seconds."
   },
   {
-   "id": "itemtip:Item_HealthPotion:1479",
+   "id": "itemtip:Item_HealthPotion:2.0",
    "en": "Has no cooldown in Mid Wars.\n\nApplies Health Potion to target for 10 seconds, regenerating 400 Health over duration."
   },
   {
@@ -600,6 +504,22 @@
   {
    "id": "item:Item_SolsBulwark:name",
    "en": "Sol's Bulwark"
+  },
+  {
+   "id": "item:Item_HolyHandGrenade:name",
+   "en": "Holy Hand Grenade"
+  },
+  {
+   "id": "itemtip:Item_HolyHandGrenade:1.0",
+   "en": "Spend half of your current Mana to throw a bomb at target location. After 2.5 seconds, the bomb explodes, dealing Magic Damage equal to 100% of mana spent to throw it to all enemies within 500 range of the point."
+  },
+  {
+   "id": "itemtip:Item_HolyHandGrenade:2.0",
+   "en": "+200% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:Item_HolyHandGrenade:2.1",
+   "en": "+500 Max Mana"
   },
   {
    "id": "item:Item_GuardianRing:flavor",
@@ -658,7 +578,7 @@
    "en": "Mana Battery"
   },
   {
-   "id": "itemtip:Item_ManaBattery:1610",
+   "id": "itemtip:Item_ManaBattery:2.0",
    "en": "Restores 10 Health and 15 mana per charge. Maximum of 10 charges."
   },
   {
@@ -670,16 +590,32 @@
    "en": "Lunar Tear"
   },
   {
-   "id": "itemtip:Item_LunarTear:1593",
+   "id": "itemtip:Item_LunarTear:1.0",
    "en": "Restores 100 Mana to ally/self\n+0.5 Health Regeneration\nNon-stackable & non-shareable"
   },
   {
-   "id": "itemtip:Item_LunarTear:1594",
+   "id": "itemtip:Item_LunarTear:2.0",
    "en": "Instantly restores 100 Mana to target ally. Can be double-activated to use on self."
   },
   {
-   "id": "itemtip:Item_LunarTear:1595",
+   "id": "itemtip:Item_LunarTear:3.0",
    "en": "+0.5 Health/s"
+  },
+  {
+   "id": "item:Item_MagmaGauntlet:name",
+   "en": "Magma Gauntlet"
+  },
+  {
+   "id": "itemtip:Item_MagmaGauntlet:1.0",
+   "en": "Teleport to target location, slowing enemies upon landing within 600 range of you by 50% for 2 seconds. You take 50% less damage for 3 seconds after landing.\n\nGoes on a 3 seconds cooldown if damaged by an enemy player."
+  },
+  {
+   "id": "itemtip:Item_MagmaGauntlet:2.0",
+   "en": "+14 Strength"
+  },
+  {
+   "id": "itemtip:Item_MagmaGauntlet:2.1",
+   "en": "+12 Armor"
   },
   {
    "id": "item:Item_CrushingClaws:flavor",
@@ -698,11 +634,11 @@
    "en": "Geometer's Bane"
   },
   {
-   "id": "itemtip:Item_GeometersBane:1440",
+   "id": "itemtip:Item_GeometersBane:1.0",
    "en": "Dispels debuffs, disjoints projectiles, and spawns 2 illusions of yourself.\n\nIllusions deal 33% damage, take 350% damage, and last 15 seconds."
   },
   {
-   "id": "itemtip:Item_GeometersBane:1441",
+   "id": "itemtip:Item_GeometersBane:2.2",
    "en": "+26 Agility"
   },
   {
@@ -714,15 +650,15 @@
    "en": "Immortal Pride"
   },
   {
-   "id": "itemtip:Item_ImmortalPride:1527",
+   "id": "itemtip:Item_ImmortalPride:1.0",
    "en": "Instantly replenishes 525 Health when toggled on and applies Immortal Pride to self until toggled off."
   },
   {
-   "id": "itemtip:Item_ImmortalPride:1528",
+   "id": "itemtip:Item_ImmortalPride:2.2",
    "en": "+6 Armor"
   },
   {
-   "id": "itemtip:Item_ImmortalPride:1529",
+   "id": "itemtip:Item_ImmortalPride:2.3",
    "en": "+10 Health/s"
   },
   {
@@ -738,11 +674,11 @@
    "en": "Abyssal Skull"
   },
   {
-   "id": "itemtip:Item_AbyssalSkull:1147",
+   "id": "itemtip:Item_AbyssalSkull:2.0",
    "en": "Changes aura target scheme to Ally Heroes."
   },
   {
-   "id": "itemtip:Item_AbyssalSkull:1148",
+   "id": "itemtip:Item_AbyssalSkull:3.0",
    "en": "+2 Armor"
   },
   {
@@ -758,11 +694,11 @@
    "en": "Jade Spire"
   },
   {
-   "id": "itemtip:Item_JadeSpire:1556",
+   "id": "itemtip:Item_JadeSpire:2.0",
    "en": "+15% Mana Regeneration"
   },
   {
-   "id": "itemtip:Item_JadeSpire:1557",
+   "id": "itemtip:Item_JadeSpire:2.1",
    "en": "+300 Max Mana"
   },
   {
@@ -786,7 +722,7 @@
    "en": "Icebrand"
   },
   {
-   "id": "itemtip:Item_Icebrand:1518",
+   "id": "itemtip:Item_Icebrand:2.2",
    "en": "+20% Movement Speed"
   },
   {
@@ -798,6 +734,30 @@
    "en": "Slam"
   },
   {
+   "id": "item:Item_FlamekeeperOath:name",
+   "en": "Flamekeeper's Oath"
+  },
+  {
+   "id": "itemtip:Item_FlamekeeperOath:1.0",
+   "en": "Target an ally thatâs within 600 range, healing them for 300. All units within 400 range of the target are pushed to a point 400 units away."
+  },
+  {
+   "id": "itemtip:Item_FlamekeeperOath:2.0",
+   "en": "+17 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_FlamekeeperOath:2.1",
+   "en": "+9 Health/s"
+  },
+  {
+   "id": "itemtip:Item_FlamekeeperOath:2.2",
+   "en": "+125% Mana Regeneration"
+  },
+  {
+   "id": "itemtip:Item_FlamekeeperOath:2.3",
+   "en": "+-90% Healing Amplification"
+  },
+  {
    "id": "item:Item_MinorTotem:flavor",
    "en": "A simple homage to one of the lesser woodland spirits worshipped by the beasts, Minor Totems provide a sort of general confidence that manifests itself in a slight boost to all attributes."
   },
@@ -806,15 +766,15 @@
    "en": "Minor Totem"
   },
   {
-   "id": "itemtip:Item_MinorTotem:1631",
+   "id": "itemtip:Item_MinorTotem:0.0",
    "en": "+1 Strength"
   },
   {
-   "id": "itemtip:Item_MinorTotem:1632",
+   "id": "itemtip:Item_MinorTotem:0.1",
    "en": "+1 Agility"
   },
   {
-   "id": "itemtip:Item_MinorTotem:1633",
+   "id": "itemtip:Item_MinorTotem:0.2",
    "en": "+1 Intelligence"
   },
   {
@@ -826,11 +786,11 @@
    "en": "Inquisitor's Flail"
   },
   {
-   "id": "itemtip:Item_InquisitorsFlail:1532",
+   "id": "itemtip:Item_InquisitorsFlail:0.1",
    "en": "Upon taking an instance of a 60+ Spell Damage from an enemy: if the target is not Magic Immune, smite them to deal 150 Magic Damage and Silence them for 1.5 seconds."
   },
   {
-   "id": "itemtip:Item_InquisitorsFlail:1533",
+   "id": "itemtip:Item_InquisitorsFlail:2.2",
    "en": "+7 Magic Armor"
   },
   {
@@ -846,19 +806,19 @@
    "en": "Armor of the Mad Mage"
   },
   {
-   "id": "itemtip:Item_ArmorOfTheMadMage:1183",
+   "id": "itemtip:Item_ArmorOfTheMadMage:2.0",
    "en": "Activate to dispel Debuffs on self and gain 20 Armor that tapers off over 6 seconds."
   },
   {
-   "id": "itemtip:Item_ArmorOfTheMadMage:1184",
+   "id": "itemtip:Item_ArmorOfTheMadMage:3.0",
    "en": "+20 Intelligence"
   },
   {
-   "id": "itemtip:Item_ArmorOfTheMadMage:1185",
+   "id": "itemtip:Item_ArmorOfTheMadMage:3.1",
    "en": "+8 Armor"
   },
   {
-   "id": "itemtip:Item_ArmorOfTheMadMage:1186",
+   "id": "itemtip:Item_ArmorOfTheMadMage:3.2",
    "en": "+8 Health/s"
   },
   {
@@ -870,11 +830,11 @@
    "en": "Mana Potion"
   },
   {
-   "id": "itemtip:Item_ManaPotion:1613",
+   "id": "itemtip:Item_ManaPotion:1.0",
    "en": "Use to regenerate target's Mana by 125 over 20 seconds."
   },
   {
-   "id": "itemtip:Item_ManaPotion:1614",
+   "id": "itemtip:Item_ManaPotion:2.0",
    "en": "Applies Mana Potion to target for 20 seconds, restoring 125 Mana over duration."
   },
   {
@@ -884,8 +844,116 @@
   {
    "id": "item:Item_SandScepter:name",
    "en": "Sand Scepter"
+  },
+  {
+   "id": "itemtip:Item_SandScepter:1.0",
+   "en": "Ally target (or self): dispels debuffs and grants +40% Movement Speed for 1.5 seconds.\n\nEnemy target: dispels buffs and Immobilizes for 1.5 seconds. Target is also Revealed and Sighted."
+  },
+  {
+   "id": "item:Item_NihilCrystal:desc",
+   "en": "Upon taking an instance of a 60+ Spell Damage from an enemy, regenerate 40 Health and 20 Mana over 10 seconds."
+  },
+  {
+   "id": "item:Item_NihilCrystal:flavor",
+   "en": "A crystal that seemingly resists spell damage."
+  },
+  {
+   "id": "item:Item_NihilCrystal:name",
+   "en": "Nihil Crystal"
+  },
+  {
+   "id": "itemtip:Item_NihilCrystal:1.0",
+   "en": "Sustain upon taking Spell Damage.\n+0.5 Mana Regeneration"
+  },
+  {
+   "id": "item:Item_Glowstone:flavor",
+   "en": "The product of a failed attempt to control and stabilize its energies, a Glowstone gives greater Health and magical power to anyone who holds one. &quot;May all failures be so fruitful,&quot; as the alchemist says."
+  },
+  {
+   "id": "item:Item_Glowstone:name",
+   "en": "Glowstone"
+  },
+  {
+   "id": "item:Item_BolsteringArmband:flavor",
+   "en": "Bestowed by King Maliken--before he was corrupted--to his most trusted captains, Bolstering Armbands bestow strength to any who wears them, and a confidence in the righteousness of one's cause."
+  },
+  {
+   "id": "item:Item_BolsteringArmband:name",
+   "en": "Bolstering Armband"
+  },
+  {
+   "id": "itemtip:Item_BolsteringArmband:0.0",
+   "en": "+6 Strength"
+  },
+  {
+   "id": "item:Item_Ringmail:flavor",
+   "en": "Ringmail was for years the standard armor issued to soldiers in the Legion of Man. So much of it abounds in Newerth that it can be found in sizes large enough to accommodate even massive beasts and daemons."
+  },
+  {
+   "id": "item:Item_Ringmail:name",
+   "en": "Ringmail"
+  },
+  {
+   "id": "itemtip:Item_Ringmail:0.0",
+   "en": "+4 Armor"
+  },
+  {
+   "id": "item:Item_Punchdagger:flavor",
+   "en": "An old mercenary saying warns that one can bring a Punchdagger to a bar, but not to a battlefield. Though they inflict more damage than bare fists, they are hardly the most dangerous of weapons."
+  },
+  {
+   "id": "item:Item_Punchdagger:name",
+   "en": "Punchdagger"
+  },
+  {
+   "id": "itemtip:Item_Punchdagger:0.0",
+   "en": "+9 Attack Damage"
+  },
+  {
+   "id": "item:Item_Slayer:flavor",
+   "en": "These double-bladed Axes favored by Hellbourne warriors have been given the common name Charred, an ugly old word for an ugly old weapon. All the same, Slayers are quite powerful and can make short work of an enemy."
+  },
+  {
+   "id": "item:Item_Slayer:name",
+   "en": "Slayer"
+  },
+  {
+   "id": "item:Item_HarkonsBlade:desc",
+   "en": "While active: changes Attack Damage type to Magic at the cost of 50 mana per attack. Attacks also apply Harkon's Blade to the target for 5 seconds."
+  },
+  {
+   "id": "item:Item_HarkonsBlade:flavor",
+   "en": "When active, transforms your attacks into Magic Damage."
+  },
+  {
+   "id": "item:Item_HarkonsBlade:name",
+   "en": "Harkon's Blade"
+  },
+  {
+   "id": "item:Item_Lifetube:flavor",
+   "en": "A specialized device for restoring the Health of its host, the Lifetube accelerates its wearer's metabolic processes, drastically increasing the rate at which one's wounds close and bones mend."
+  },
+  {
+   "id": "item:Item_Lifetube:name",
+   "en": "Lifetube"
+  },
+  {
+   "id": "itemtip:Item_Lifetube:0.0",
+   "en": "+4.5 Health/s"
+  },
+  {
+   "id": "item:Item_GoldenApple:desc",
+   "en": "Consumable."
+  },
+  {
+   "id": "item:Item_GoldenApple:flavor",
+   "en": "A perfectly preserved golden apple from ancient times."
+  },
+  {
+   "id": "item:Item_GoldenApple:name",
+   "en": "Golden Apple"
   }
  ],
- "count": 221,
- "chars": 17842
+ "count": 238,
+ "chars": 17919
 }

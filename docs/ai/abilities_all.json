@@ -1343,12 +1343,12 @@
  {
   "key": "Ability_AttributeBoost",
   "slot": "",
-  "name_ru": "Проглатывание",
+  "name_ru": "Яростный прыжок",
   "name_en": "Enraged Leap*",
   "hero": "behemoth",
   "hero_game_name": "Hero_Behemoth",
   "kind": "passive",
-  "desc_ru": "Проглотите врага целиком на 3 сек. Пока враг проглочен таким образом, он не может действовать, теряет 55 / 95 / 135 здоровья в секунду, а вы исцеляетесь на 55 / 95 / 135 здоровья в секунду, но вы также обездвижены на это время. Смерть или телепортация заставят вас выплюнуть врага обратно.",
+  "desc_ru": "Совершите прыжок в указанную точку, уклонившись от летящих в вас снарядов противников. Ваша следующая атака в течение 14 секунд нанесёт дополнительно 125 / 200 / 275 / 350% базового урона с гарантированным попаданием (True Strike).",
   "desc_en": "Leap to target position, disjointing enemy projectiles and empowering your next attack within 14 seconds to deal an additional 125 / 200 / 275 / 350% Base Damage with true strike.",
   "mana_cost": [],
   "cooldown": [],
@@ -7770,7 +7770,7 @@
    "Castable"
   ],
   "icon_url": "https://gamestorage.juvio.com/abilities/3123/pet_normal/icon.webp",
-  "icon_file": "images/abilities/3123_pet_normal.webp",
+  "icon_file": "images/ui/icon.webp",
   "translated": true
  },
  {
@@ -19460,7 +19460,7 @@
  {
   "key": "Ability_LoggersHatchet",
   "slot": null,
-  "name_ru": "Logger's Hatchet",
+  "name_ru": "Топор лесоруба",
   "name_en": "Logger's Hatchet",
   "hero": null,
   "hero_game_name": null,
@@ -19537,7 +19537,7 @@
  {
   "key": "Ability_Crazy_Alchemist1",
   "slot": null,
-  "name_ru": "Transmute",
+  "name_ru": "Превращение",
   "name_en": "Transmute",
   "hero": null,
   "hero_game_name": null,
@@ -19621,7 +19621,7 @@
  {
   "key": "Ability_Firecat3",
   "slot": null,
-  "name_ru": "Together in Spirit",
+  "name_ru": "Вместе в духе",
   "name_en": "Together in Spirit",
   "hero": null,
   "hero_game_name": null,
@@ -19650,7 +19650,7 @@
  {
   "key": "Ability_Soulstealer1b",
   "slot": null,
-  "name_ru": "Demon Hand",
+  "name_ru": "Рука демона",
   "name_en": "Demon Hand",
   "hero": null,
   "hero_game_name": null,
@@ -19812,7 +19812,7 @@
  {
   "key": "Ability_Soulstealer1c",
   "slot": null,
-  "name_ru": "Demon Hand",
+  "name_ru": "Рука демона",
   "name_en": "Demon Hand",
   "hero": null,
   "hero_game_name": null,
@@ -19978,7 +19978,7 @@
  {
   "key": "Ability_Nomad2b",
   "slot": null,
-  "name_ru": "Mirage Strike",
+  "name_ru": "Миражный удар",
   "name_en": "Mirage Strike",
   "hero": null,
   "hero_game_name": null,
@@ -20265,12 +20265,12 @@
  {
   "key": "Ability_Behemoth2_Sub",
   "slot": null,
-  "name_ru": "^gEnraged Leap*^*",
+  "name_ru": "Яростный прыжок",
   "name_en": "^gEnraged Leap*^*",
   "hero": null,
   "hero_game_name": null,
   "kind": "passive",
-  "desc_ru": "Leap to target position, disjointing enemy projectiles and empowering your next attack within 14 seconds to deal an additional 125 / 200 / 275 / 350% Base Damage with true strike.",
+  "desc_ru": "Совершите прыжок в указанную точку, уклонившись от летящих в вас снарядов противников. Ваша следующая атака в течение 14 секунд нанесёт дополнительно 125 / 200 / 275 / 350% базового урона с гарантированным попаданием (True Strike).",
   "desc_en": "Leap to target position, disjointing enemy projectiles and empowering your next attack within 14 seconds to deal an additional 125 / 200 / 275 / 350% Base Damage with true strike.",
   "mana_cost": [
    50
@@ -20292,7 +20292,7 @@
   "badges": [],
   "icon_url": "https://gamestorage.juvio.com/abilities/453/icon.webp",
   "icon_file": "images/abilities/453.webp",
-  "translated": false
+  "translated": true
  },
  {
   "key": "Ability_Tundra3_Pet",
@@ -20326,7 +20326,7 @@
  {
   "key": "Ability_Gadget_Monarch3",
   "slot": null,
-  "name_ru": "Detonate",
+  "name_ru": "Подрыв",
   "name_en": "Detonate",
   "hero": null,
   "hero_game_name": null,
@@ -20488,7 +20488,7 @@
  {
   "key": "Ability_NecroRanged_2",
   "slot": null,
-  "name_ru": "Haste Aura",
+  "name_ru": "Аура спешки",
   "name_en": "Haste Aura",
   "hero": null,
   "hero_game_name": null,
@@ -20646,7 +20646,7 @@
  {
   "key": "Ability_Taunt",
   "slot": null,
-  "name_ru": "Taunt",
+  "name_ru": "Провокация",
   "name_en": "Taunt",
   "hero": null,
   "hero_game_name": null,
@@ -20928,7 +20928,7 @@
  {
   "key": "Ability_Icecat3b",
   "slot": null,
-  "name_ru": "Together in Bright Spirit",
+  "name_ru": "Вместе в светлом духе",
   "name_en": "Together in Bright Spirit",
   "hero": null,
   "hero_game_name": null,
@@ -21015,7 +21015,7 @@
  {
   "key": "Ability_Firecat4",
   "slot": null,
-  "name_ru": "Rebirth",
+  "name_ru": "Возрождение",
   "name_en": "Rebirth",
   "hero": null,
   "hero_game_name": null,
@@ -21069,7 +21069,7 @@
  {
   "key": "Ability_Soulstealer1a",
   "slot": null,
-  "name_ru": "Demon Hand",
+  "name_ru": "Рука демона",
   "name_en": "Demon Hand",
   "hero": null,
   "hero_game_name": null,
@@ -21351,7 +21351,7 @@
   "status_effects": [],
   "badges": [],
   "icon_url": "https://gamestorage.juvio.com/abilities/2043/pet_flying/icon.webp",
-  "icon_file": "images/abilities/2043_pet_flying.webp",
+  "icon_file": "images/ui/icon.webp",
   "translated": false
  },
  {
@@ -21669,7 +21669,7 @@
  {
   "key": "Ability_WarBeast_Ability1_Pet_Ability2",
   "slot": null,
-  "name_ru": "Invisibility",
+  "name_ru": "Невидимость",
   "name_en": "Invisibility",
   "hero": null,
   "hero_game_name": null,
@@ -22331,7 +22331,7 @@
  {
   "key": "Ability_Scout2_Detonate",
   "slot": null,
-  "name_ru": "Detonate",
+  "name_ru": "Подрыв",
   "name_en": "Detonate",
   "hero": null,
   "hero_game_name": null,
@@ -22354,18 +22354,18 @@
   "status_effects": [],
   "badges": [],
   "icon_url": "https://gamestorage.juvio.com/abilities/1784/gadget/icon.webp",
-  "icon_file": "images/abilities/1784_gadget.webp",
+  "icon_file": "images/ui/icon.webp",
   "translated": false
  },
  {
   "key": "Ability_Devourer4_Staff",
   "slot": null,
-  "name_ru": "^gGorge^*",
+  "name_ru": "Проглатывание",
   "name_en": "^gGorge^*",
   "hero": null,
   "hero_game_name": null,
   "kind": "passive",
-  "desc_ru": "Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it cannot act, loses 55 / 95 / 135 Health per second and you heal 55 / 95 / 135 Health per second, but you are also Restrained for the duration. Dying or Teleporting causes you to spit the enemy back out.",
+  "desc_ru": "Проглотите врага целиком на 3 сек. Пока враг проглочен таким образом, он не может действовать, теряет 55 / 95 / 135 здоровья в секунду, а вы исцеляетесь на 55 / 95 / 135 здоровья в секунду, но вы также обездвижены на это время. Смерть или телепортация заставят вас выплюнуть врага обратно.",
   "desc_en": "Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it cannot act, loses 55 / 95 / 135 Health per second and you heal 55 / 95 / 135 Health per second, but you are also Restrained for the duration. Dying or Teleporting causes you to spit the enemy back out.",
   "mana_cost": [
    100,
@@ -22386,7 +22386,7 @@
   "badges": [],
   "icon_url": "https://gamestorage.juvio.com/abilities/3553/icon_1.webp",
   "icon_file": "images/abilities/3553.webp",
-  "translated": false
+  "translated": true
  },
  {
   "key": "Ability_Engineer2b",
@@ -22580,7 +22580,7 @@
   "status_effects": [],
   "badges": [],
   "icon_url": "https://gamestorage.juvio.com/abilities/3906/pet/ability_01/icon.webp",
-  "icon_file": "images/abilities/pet_ability_01.webp",
+  "icon_file": "images/ui/icon.webp",
   "translated": false
  },
  {
@@ -22636,7 +22636,7 @@
   "status_effects": [],
   "badges": [],
   "icon_url": "https://gamestorage.juvio.com/abilities/3907/pet/ability_03/icon.webp",
-  "icon_file": "images/abilities/pet_ability_03.webp",
+  "icon_file": "images/ui/icon.webp",
   "translated": false
  },
  {
@@ -22769,7 +22769,7 @@
  {
   "key": "Ability_Parasite2_Target",
   "slot": null,
-  "name_ru": "Consume",
+  "name_ru": "Поглощение",
   "name_en": "Consume",
   "hero": null,
   "hero_game_name": null,

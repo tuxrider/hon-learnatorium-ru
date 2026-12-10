@@ -41,13 +41,14 @@ def ability_record(c, a, hero=None):
     key = a.get("string_key") or a.get("game_name") or a.get("name_en")
     en_name = a.get("name_en")
     desc_en = a.get("description_extended_en") or a.get("description_en")
-    desc_ru = c.ru(f"ability:{key}:desc_full", None) or c.ru(f"ability:{key}:desc", desc_en)
+    desc_ru = (c.field("ability", key, "desc_full", a.get("description_extended_en") or "")
+               or c.field("ability", key, "desc", desc_en))
     cooldown = a.get("cooldown") or []
     cast_time = [v / 1000 if isinstance(v, (int, float)) else v for v in (a.get("cast_time") or [])]
     return {
         "key": key,
         "slot": a.get("slot"),
-        "name_ru": c.ru(f"ability:{key}:name", en_name),
+        "name_ru": c.field("ability", key, "name", en_name),
         "name_en": en_name,
         "hero": (hero or {}).get("slug"),
         "hero_game_name": (hero or {}).get("game_name"),
@@ -84,7 +85,7 @@ def hero_record(c, h):
         "team": h.get("team"),
         "roles": [c.ru(f"role:{r}", r) for r in h.get("roles", [])],
         "roles_en": h.get("roles", []),
-        "tags": [c.ru(f"tag:{t}", t) for t in h.get("category_tags", [])],
+        "tags": [c.tag(t) for t in h.get("category_tags", [])],
         "tags_en": h.get("category_tags", []),
         "difficulty": h.get("difficulty"),
         "difficulty_max": h.get("difficulty_max"),
@@ -148,15 +149,17 @@ def item_record(c, it):
     cost_text = repair(it.get("cost_text") or "")
     return {
         "slug": it["slug"],
-        "name_ru": c.ru(f"item:{g}:name", it["name_en"]),
-        "name_en": it["name_en"],
+        "name_ru": c.field("item", g, "name", it["name_en"])
+        + ("" if not it.get("tier") or it["tier"] in c.field("item", g, "name", it["name_en"]) else " " + it["tier"]),
+        "name_en": it["name_en"] + (" " + it["tier"] if it.get("tier") else ""),
         "game_name": it.get("game_name"),
         "id": it.get("item_id"),
+        "tier": it.get("tier"),
         "cost": it.get("cost") or 0,
         "cost_text": cost_text,
         "shop_categories": c.shop_cats(it.get("shop_categories")),
         "shop_categories_en": it.get("shop_categories") or [],
-        "tags": [c.ru(f"tag:{t}", t) for t in (it.get("categories") or [])],
+        "tags": [c.tag(t) for t in (it.get("categories") or [])],
         "tags_en": it.get("categories") or [],
         "desc_ru": desc_ru,
         "desc_en": desc_en,

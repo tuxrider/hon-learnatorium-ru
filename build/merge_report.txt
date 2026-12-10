@@ -52,7 +52,7 @@ ITEM DIFF Item_TrinketOfRestoration: html='+2 Health/s' str='' flavor=''
 ITEM DIFF Item_Warhammer: html='+24 Attack Damage' str='' flavor='Blunt, brute damage is the goal of Warhammers, and though they are hardly fine in their craftsmanship, they have done well in the '
 ITEM DIFF Item_Warpcleft: html='+45 Attack Speed' str='' flavor='A fissure in reality itself, the Warpcleft distorts time around whoever holds one, allowing him to attack at incredible speeds.'
 
-heroes 112 | items 230 | abilities(hero) 450 | other abilities 128
+heroes 112 | items 210 | abilities(hero) 450 | other abilities 128
 ability html/strings: ok=449 diff=1
-item html/strings:    ok=124 diff=72
-segments: 2106, {'names': 11125, 'lore': 44596, 'desc': 203982, 'total': 259817}
+item html/strings:    ok=144 diff=52
+segments: 2088, {'names': 10567, 'lore': 44596, 'desc': 204161, 'total': 259443}

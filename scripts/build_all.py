@@ -9,9 +9,13 @@
     expand.py         -> raw/strings_expanded.json (подстановка <InvalidSprite> и т.п.)
     fetch_images.py   -> images/** + build/image_map.json
     merge.py          -> build/entities.json, build/segments.json
-    make_batches.py   -> build/batches/batch_NN.json
+    relink_translations.py -> build/translations/relink.json (переводы привязываются
+                       к новым id по ТЕКСТУ сегмента; нужно после каждого merge,
+                       потому что служебные имена в игре повторяются)
     translate.workflow.js (субагенты) -> build/translations/batch_NN.json
     check_translations.py -> build/check_report.txt
+    audit_fields.py   -> проверка, что перевод поля относится к тексту этой же
+                       записи (ловит подмену чужой способности)
     gen_docs.py       -> docs/**  (markdown для человека)
     gen_ai.py         -> docs/ai/** (json для ИИ-агентов)
     gen_site.py       -> site/**   (статический сайт)
@@ -37,8 +41,10 @@ FETCH_STEPS = [
 ]
 BUILD_STEPS = [
     ("merge.py", "сборка сущностей и сегментов"),
+    ("relink_translations.py", "привязка переводов к актуальным id"),
     ("make_batches.py", "пакеты для перевода"),
     ("check_translations.py", "проверка переводов"),
+    ("audit_fields.py", "перевод <-> текст каждой записи"),
     ("gen_docs.py", "markdown для человека"),
     ("gen_ai.py", "json для агентов"),
     ("gen_site.py", "статический сайт"),
@@ -64,10 +70,10 @@ def main():
         for s, n in FETCH_STEPS:
             run(s, n)
     print("[2/3] сборка данных")
-    for s, n in BUILD_STEPS[:3]:
+    for s, n in BUILD_STEPS[:5]:
         run(s, n)
     print("[3/3] генерация вывода")
-    for s, n in BUILD_STEPS[3:]:
+    for s, n in BUILD_STEPS[5:]:
         run(s, n)
 
     root = os.path.dirname(HERE)

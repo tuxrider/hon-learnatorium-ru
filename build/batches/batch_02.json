@@ -2,70 +2,6 @@
  "batch": 2,
  "segments": [
   {
-   "id": "hero:geomancer:lore",
-   "en": "As the murder, atrocity, and sin intensified during Man's Fall from Light, the primordial Geomancers began to stir deep beneath the surface of the Hivelands. They tunneled toward the suffering with scores of daemons crowding behind, anxious to harvest and feed. \"Across the world, great ruptures arose, like sores upon the land. Those left to quiver in the darkness called them gates to Hell. And Hell, from them, emerged.\" Rithe the Geomancer burst through a sacrificial shrine and was the first to taste the flesh of Moon Queen's brood, and he was the last to return to the depths of the underworld when food and souls became scarce and the agony had quelled. For many years he feasted on the blood and pain of those who had been taken during the First Corruption. When Maliken Grimm, King of Newerth, fled into the wilderness and began his descent into madness, Rithe and the Geomancers stirred once again."
-  },
-  {
-   "id": "hero:geomancer:name",
-   "en": "Geomancer"
-  },
-  {
-   "id": "ability:Ability_Pearl1:desc",
-   "en": "Launch a bubble at a unit. If the target is an ally, it removes all Debuffs from it. If the target is an enemy, it removes Buffs, deals 40 Magic Damage and applies an 80% Movement Speed slow for 0.6 seconds.\n\nAfter 1.5 seconds, it explodes and removes all Buffs again, dealing 80 / 120 / 160 / 200 Magic Damage and applying an 80% Movement Speed slow to all enemy units within 400 radius for 0.6 / 0.9 / 1.2 / 1.5 seconds."
-  },
-  {
-   "id": "ability:Ability_Pearl1:name",
-   "en": "Asphyxiate"
-  },
-  {
-   "id": "ability:Ability_Pearl2:desc",
-   "en": "Throw a bubble in target direction, dragging all enemy heroes with it. The bubble explodes at the end dealing 90 / 150 / 210 / 270 Magic Damage in a 275 radius."
-  },
-  {
-   "id": "ability:Ability_Pearl2:name",
-   "en": "Whirlbubble"
-  },
-  {
-   "id": "ability:Ability_Pearl3:desc",
-   "en": "Provides 1.2 / 1.6 / 2.0 / 2.4 Health Regeneration to nearby allied heroes for each nearby allied hero.\n\nActivate to immediately heal all nearby allies for 100 / 150 / 200 / 250 Health, but lose the passive effect for the duration of the cooldown."
-  },
-  {
-   "id": "ability:Ability_Pearl3:name",
-   "en": "Soothing Presence"
-  },
-  {
-   "id": "ability:Ability_Pearl4:desc",
-   "en": "Push nearby enemies away, stunning them over 1 second. Create an area for your allies that reduces all incoming damage from enemies on the other side by 45 / 60 / 75%. The damage reduction also applies if your ally is outside and enemy hero is inside the bubble.\n\nHeals allies for 150 / 250 / 350 Health upon cast. Lasts for 7 / 8.5 / 10 seconds.\n\nStaff of the Master: allows Pearl to reposition the bubble once after the initial cast, applying all of its effects (with a lesser healing amount of 50%)."
-  },
-  {
-   "id": "ability:Ability_Pearl4:name",
-   "en": "Preservation"
-  },
-  {
-   "id": "hero:pearl:lore",
-   "en": "For eons, the Bubble Magi were the greatest defense the Legion had against the Beasts and Demons. Their protective magic circled the Legion cities in domes that kept the enemy assaults at bay. When Maliken betrayed the Legion, his agents simultaneously assassinated every Bubble Mage known to the Legion and burned their monasteries to the ground. All of them... save for one lone apprentice who was mistaken for a mere servant and one pet turtle who had watched his master from afar. Searching among the ruins of her home, she discovered her master's staff still clutched in his charred hands. As she took up his weapon, she finally allowed her tears to flow and her determination became clear. She has spent years honing her craft and now Pearl, the last known Bubble Mage, has taken to the battlefields to bring vengeance down upon Maliken and his demon horde."
-  },
-  {
-   "id": "hero:pearl:name",
-   "en": "Pearl"
-  },
-  {
-   "id": "ability:Ability_Kane1:desc",
-   "en": "Throw your sword out at target location, dealing 110 / 185 / 260 / 335 Physical Damage, applying a 20% Movement Speed Slow for 4 seconds and pulling enemies hit to you."
-  },
-  {
-   "id": "ability:Ability_Kane1:name",
-   "en": "Waylay"
-  },
-  {
-   "id": "ability:Ability_Kane2:desc",
-   "en": "Toggle between auras with a 2 second delay:\n\nOffensive Force: grants Kane and nearby allies a 15 / 20 / 25 / 30% chance to critically strike for 1.5x damage, 6 / 8 / 10 / 12 Attack Damage, 1% missing Mana per second during combat, increased to 1 / 1.5 / 2 / 2.5% of missing mana per second while out of combat (8s).\n\nDefensive Might: grants Kane and nearby allies 1 / 2 / 3 / 4 Armor, 0.5 / 1 / 1.5 / 2 Magic Armor and 0.6 / 0.65 / 0.7 / 0.75% missing health per second during combat, increased to 1 / 1.5 / 2 / 2.5% missing health per second while out of combat (8s).\n\nStaff of the Master effect: awakens Kane's fighting spirit granting at the same time both Offensive Force and Defensive Might."
-  },
-  {
-   "id": "ability:Ability_Kane2:name",
-   "en": "Balance of Power"
-  },
-  {
    "id": "ability:Ability_Kane3:desc",
    "en": "Applies a charge of Kane's Anguish for 4 seconds to enemies or towers you attack or that you hit with Waylay.\n\nKane's Anguish causes targets to deal 10% less Attack Damage per charge, and also receive damage equal to 7.5% of their Attack Damage per charge when you attack them. Max of 1 / 2 / 3 / 4 charges.\n\nApplies 1 charge of Kane's Anguish to the target when you use Face Off on them."
   },
@@ -320,8 +256,88 @@
   {
    "id": "ability:Ability_Electrician4:name",
    "en": "Cleansing Shock"
+  },
+  {
+   "id": "hero:electrician:lore",
+   "en": "The finest Legion spies learned mere months ago of a mad archaeologist whose unnatural thirst for knowledge led him into a forbidden pact with the Hellbourne. His discoveries have been used to forge Shocktroopers, men fused with Ancient technology, pulsing with violent energy. These horrifying hybrids bear a tank of liquid lightning upon their backs, and they wield its contents as both sword and shield."
+  },
+  {
+   "id": "hero:electrician:name",
+   "en": "Electrician"
+  },
+  {
+   "id": "ability:Ability_Magebane1:desc",
+   "en": "Burn the enemy's mana with each attack for 10 / 16 / 23 / 30 + 2.4 / 3.6 / 4.8 / 6% of the target's Max Mana and deals Physical Damage equal to 60% of the Mana burned.\n\nIllusions only apply 33% of the mana burn. Attacking Magic-Immune enemies will also apply 33% of the mana burn."
+  },
+  {
+   "id": "ability:Ability_Magebane1:name",
+   "en": "Mana Combustion"
+  },
+  {
+   "id": "ability:Ability_Magebane2:desc",
+   "en": "Blink to target location, dealing 15 / 35 / 55 / 75 Magic Damage and applying a 17 / 23 / 29 / 35% Movement Speed Slow for 2.5 seconds to enemies within radius.\n\nIf an enemy hero is within radius upon teleporting, the cooldown of this ability is reduced by 4 seconds, and you gain a 40 / 70 / 100 / 130 post-damage-mitigation shield that absorbs 50% of incoming Magic Damage for 7 seconds. Master of the Mantra's Attack Speed and ally Magic Damage Reduction effects are also triggered."
+  },
+  {
+   "id": "ability:Ability_Magebane2:name",
+   "en": "Flash of Anti-Magic"
+  },
+  {
+   "id": "ability:Ability_Magebane3:desc",
+   "en": "Grants you 10 / 15 / 20 / 25% Magic Damage reduction. Attacking an enemy hero increases your Attack Speed by 20 / 30 / 40 / 50 for 7 seconds, and provides 6 / 9 / 12 / 15% Magic Damage reduction to other ally player-controlled units within 1200 radius.\n\nActivate to apply Mantra of Anti-Magic on you for 10 seconds that shoots a Mana Flare at any enemy hero that uses an ability within 1200 radius of you, dealing Magic Damage equal to 30 / 50 / 70 / 90% of an ability's Mana Cost to them."
+  },
+  {
+   "id": "ability:Ability_Magebane3:name",
+   "en": "Master of the Mantra"
+  },
+  {
+   "id": "ability:Ability_Magebane4:desc",
+   "en": "Tear a rift in an enemy's mind, stunning them for 0.1 / 0.2 / 0.3 seconds and applying a 1 second Silence and 90% Movement Speed Slow, and dealing 90 / 120 / 150% of the target's missing Mana as Magic Damage to it and enemies around it.\n\nStaff of the Master effect: 60% of the Damage dealt to the main target now propagates to 1 other enemy hero outside of the initial radius & within 800 radius."
+  },
+  {
+   "id": "ability:Ability_Magebane4:name",
+   "en": "Mana Rift"
+  },
+  {
+   "id": "hero:magebane:lore",
+   "en": "A keeper of lost lore and a priest to forgotten gods, Magebane invokes unholy rituals to drain the energy of his enemies and turn it back against them. In less desperate times, heretics such as Magebane would have been burned at the stake, but this is not the first unexpected clemency brought about by the war against the Hellbourne."
+  },
+  {
+   "id": "hero:magebane:name",
+   "en": "Magebane"
+  },
+  {
+   "id": "ability:Ability_Kinesis1:desc",
+   "en": "Places the target in a stasis for up to 1.25 / 1.5 / 1.75 / 2 seconds. The target is Stunned while in stasis, and allies gain 50% damage reduction for the duration. Activate again to end stasis early.\n\nWhen stasis expires, it takes 100 / 160 / 220 / 280 Magic Damage if it's an enemy. Enemies around the target take up to 100 / 160 / 220 / 280 Magic Damage and are Stunned for up to 1 / 1.25 / 1.5 / 1.75 seconds. AoE damage and Stun scales with how long the target was placed in stasis."
+  },
+  {
+   "id": "ability:Ability_Kinesis1:name",
+   "en": "Stasis Smash"
+  },
+  {
+   "id": "ability:Ability_Kinesis2:desc",
+   "en": "Lift the closest tree or creep into the air, making them invulnerable for 8 seconds, if no valid unit is available, lift a piece of ground instead.\n\nYou may throw them by targeting an enemy, dealing 85 / 90 / 95 / 100 Magic Damage per object and applying a 10 / 15 / 20 / 25% Movement Speed Slow for 2 Seconds.\n\nThis ability holds up to 1 / 2 / 3 / 4 charges, which refresh at a pace of one per 4 / 3.3 / 2.6 / 2 seconds.\n\nStaff of the Master Effect: Now bounces twice to enemies within 400 radius."
+  },
+  {
+   "id": "ability:Ability_Kinesis2:name",
+   "en": "Telekinetic Control"
+  },
+  {
+   "id": "ability:Ability_Kinesis3:desc",
+   "en": "Provides a Shield that absorbs Damage equal to 20 / 30 / 40 / 50% of non-DoT Magic Damage attempted to heroes, up to a maximum of 500.\n\nWhile the Shield holds, you gain (10 + Shield/4) Movement Speed."
+  },
+  {
+   "id": "ability:Ability_Kinesis3:name",
+   "en": "Inherent Defense"
+  },
+  {
+   "id": "ability:Ability_Kinesis4:desc",
+   "en": "Lifts the closest 4 / 6 / 8 trees or creeps for up to 8 seconds, if not enough are present, pieces of ground are lifted instead.\n\nCreeps are invulnerable while Lifted. All currently Lifted objects will follow you at Max Movement Speed.\n\nActivate again to throw all Lifted objects at target position, dealing 100 Magic Damage per lifted object in a 300 radius. Must be within 1200 units to throw a Lifted object."
+  },
+  {
+   "id": "ability:Ability_Kinesis4:name",
+   "en": "Mass Control"
   }
  ],
- "count": 80,
- "chars": 17894
+ "count": 84,
+ "chars": 17968
 }

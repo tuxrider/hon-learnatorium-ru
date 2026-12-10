@@ -834,11 +834,11 @@ Slam the ground with all your might, dealing 200 / 275 / 350 Superior Magic Dama
 | Уровни изучения | 6 / 11 / 16 |
 | Максимальный уровень | 3 |
 
-### • — Проглатывание (Enraged Leap*)
+### • — Яростный прыжок (Enraged Leap*)
 
 <img src="../images/abilities/453.webp" alt="Enraged Leap*" loading="lazy" width="80">
 
-Проглотите врага целиком на 3 сек. Пока враг проглочен таким образом, он не может действовать, теряет 55 / 95 / 135 здоровья в секунду, а вы исцеляетесь на 55 / 95 / 135 здоровья в секунду, но вы также обездвижены на это время. Смерть или телепортация заставят вас выплюнуть врага обратно.
+Совершите прыжок в указанную точку, уклонившись от летящих в вас снарядов противников. Ваша следующая атака в течение 14 секунд нанесёт дополнительно 125 / 200 / 275 / 350% базового урона с гарантированным попаданием (True Strike).
 
 <details><summary>Оригинал (EN)</summary>
 
@@ -4764,7 +4764,7 @@ Activate again to throw all Lifted objects at target position, dealing 100 Magic
 
 ### Q — Бросок гоблина (Goblin Toss)
 
-<img src="../images/abilities/3123_pet_normal.webp" alt="Goblin Toss" loading="lazy" width="80">
+<img src="../images/ui/icon.webp" alt="Goblin Toss" loading="lazy" width="80">
 
 Получите до 7 прислужников, которые следуют за вами, получая по 1 каждые 6 секунд.
 
@@ -11881,7 +11881,7 @@ The Phoenix then rears its head after a short delay, swinging the chain back to 
 | Перезарядка | 30 сек |
 | Максимальный уровень | 3 |
 
-### • — Logger's Hatchet
+### • — Топор лесоруба (Logger's Hatchet)
 
 | Параметр | Значение |
 | --- | --- |
@@ -11915,7 +11915,7 @@ These tornadoes shoot outward from the Phoenix after a short delay, dissipating 
 
 </details>
 
-### • — Transmute
+### • — Превращение (Transmute)
 
 <img src="../images/abilities/2781.webp" alt="Transmute" loading="lazy" width="80">
 
@@ -11942,7 +11942,7 @@ These tornadoes shoot outward from the Phoenix after a short delay, dissipating 
 | Перезарядка | 1 сек |
 | Максимальный уровень | 4 |
 
-### • — Together in Spirit
+### • — Вместе в духе (Together in Spirit)
 
 <img src="../images/abilities/891.webp" alt="Together in Spirit" loading="lazy" width="80">
 
@@ -11952,7 +11952,7 @@ These tornadoes shoot outward from the Phoenix after a short delay, dissipating 
 | Перезарядка | 30 сек |
 | Максимальный уровень | 3 |
 
-### • — Demon Hand
+### • — Рука демона (Demon Hand)
 
 <img src="../images/abilities/1925.webp" alt="Demon Hand" loading="lazy" width="80">
 
@@ -12014,7 +12014,7 @@ Enemies attacking Kongor will lifesteal 50% less.
 
 <img src="../images/abilities/2534.webp" alt="Revealing Eye" loading="lazy" width="80">
 
-### • — Demon Hand
+### • — Рука демона (Demon Hand)
 
 <img src="../images/abilities/1926.webp" alt="Demon Hand" loading="lazy" width="80">
 
@@ -12082,7 +12082,7 @@ Deals 100 Magic Damage on impact and burning them for continuously increasing Ma
 | --- | --- |
 | Максимальный уровень | 4 |
 
-### • — Mirage Strike
+### • — Миражный удар (Mirage Strike)
 
 <img src="../images/abilities/3167.webp" alt="Mirage Strike" loading="lazy" width="80">
 
@@ -12184,11 +12184,17 @@ Enemies attacking Phoenix will lifesteal 50% less.
 | Расход маны | 500 |
 | Максимальный уровень | 1 |
 
-### • — ^gEnraged Leap*^*
+### • — Яростный прыжок (^gEnraged Leap*^*)
 
 <img src="../images/abilities/453.webp" alt="^gEnraged Leap*^*" loading="lazy" width="80">
 
+Совершите прыжок в указанную точку, уклонившись от летящих в вас снарядов противников. Ваша следующая атака в течение 14 секунд нанесёт дополнительно 125 / 200 / 275 / 350% базового урона с гарантированным попаданием (True Strike).
+
+<details><summary>Оригинал (EN)</summary>
+
 Leap to target position, disjointing enemy projectiles and empowering your next attack within 14 seconds to deal an additional 125 / 200 / 275 / 350% Base Damage with true strike.
+
+</details>
 
 | Параметр | Значение |
 | --- | --- |
@@ -12203,7 +12209,7 @@ Leap to target position, disjointing enemy projectiles and empowering your next 
 | Расход маны | 0 |
 | Перезарядка | 0 сек |
 
-### • — Detonate
+### • — Подрыв (Detonate)
 
 <img src="../images/abilities/1321.webp" alt="Detonate" loading="lazy" width="80">
 
@@ -12244,7 +12250,7 @@ Leap to target position, disjointing enemy projectiles and empowering your next 
 | Перезарядка | 1 сек |
 | Максимальный уровень | 4 |
 
-### • — Haste Aura
+### • — Аура спешки (Haste Aura)
 
 <img src="../images/abilities/2537.webp" alt="Haste Aura" loading="lazy" width="80">
 
@@ -12288,7 +12294,7 @@ Leap to target position, disjointing enemy projectiles and empowering your next 
 | --- | --- |
 | Максимальный уровень | 4 |
 
-### • — Taunt
+### • — Провокация (Taunt)
 
 | Параметр | Значение |
 | --- | --- |
@@ -12379,7 +12385,7 @@ When not on cooldown, blocks the next targeted spell and goes on cooldown.
 | --- | --- |
 | Перезарядка | 15 сек |
 
-### • — Together in Bright Spirit
+### • — Вместе в светлом духе (Together in Bright Spirit)
 
 <img src="../images/abilities/908.webp" alt="Together in Bright Spirit" loading="lazy" width="80">
 
@@ -12409,7 +12415,7 @@ When not on cooldown, blocks the next targeted spell and goes on cooldown.
 | Перезарядка | 16 сек |
 | Максимальный уровень | 4 |
 
-### • — Rebirth
+### • — Возрождение (Rebirth)
 
 <img src="../images/abilities/893.webp" alt="Rebirth" loading="lazy" width="80">
 
@@ -12427,7 +12433,7 @@ When not on cooldown, blocks the next targeted spell and goes on cooldown.
 | Перезарядка | 20 сек |
 | Максимальный уровень | 4 |
 
-### • — Demon Hand
+### • — Рука демона (Demon Hand)
 
 <img src="../images/abilities/1924.webp" alt="Demon Hand" loading="lazy" width="80">
 
@@ -12515,7 +12521,7 @@ When not on cooldown, blocks the next targeted spell and goes on cooldown.
 
 ### • — Приказать дрожать (Command Shiver)
 
-<img src="../images/abilities/2043_pet_flying.webp" alt="Command Shiver" loading="lazy" width="80">
+<img src="../images/ui/icon.webp" alt="Command Shiver" loading="lazy" width="80">
 
 | Параметр | Значение |
 | --- | --- |
@@ -12640,7 +12646,7 @@ Only used when 3 or more units are in melee range of Kongor.
 | --- | --- |
 | Максимальный уровень | 4 |
 
-### • — Invisibility
+### • — Невидимость (Invisibility)
 
 <img src="../images/abilities/2128.webp" alt="Invisibility" loading="lazy" width="80">
 
@@ -12845,9 +12851,9 @@ Only used when 3 or more units are in melee range of Kongor.
 | Перезарядка | 0 сек |
 | Максимальный уровень | 3 |
 
-### • — Detonate
+### • — Подрыв (Detonate)
 
-<img src="../images/abilities/1784_gadget.webp" alt="Detonate" loading="lazy" width="80">
+<img src="../images/ui/icon.webp" alt="Detonate" loading="lazy" width="80">
 
 | Параметр | Значение |
 | --- | --- |
@@ -12855,11 +12861,17 @@ Only used when 3 or more units are in melee range of Kongor.
 | Перезарядка | 10 сек |
 | Максимальный уровень | 4 |
 
-### • — ^gGorge^*
+### • — Проглатывание (^gGorge^*)
 
 <img src="../images/abilities/3553.webp" alt="^gGorge^*" loading="lazy" width="80">
 
+Проглотите врага целиком на 3 сек. Пока враг проглочен таким образом, он не может действовать, теряет 55 / 95 / 135 здоровья в секунду, а вы исцеляетесь на 55 / 95 / 135 здоровья в секунду, но вы также обездвижены на это время. Смерть или телепортация заставят вас выплюнуть врага обратно.
+
+<details><summary>Оригинал (EN)</summary>
+
 Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it cannot act, loses 55 / 95 / 135 Health per second and you heal 55 / 95 / 135 Health per second, but you are also Restrained for the duration. Dying or Teleporting causes you to spit the enemy back out.
+
+</details>
 
 | Параметр | Значение |
 | --- | --- |
@@ -12921,7 +12933,7 @@ Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it 
 
 ### • — Пикирующий удар (Diving Strike)
 
-<img src="../images/abilities/pet_ability_01.webp" alt="Diving Strike" loading="lazy" width="80">
+<img src="../images/ui/icon.webp" alt="Diving Strike" loading="lazy" width="80">
 
 | Параметр | Значение |
 | --- | --- |
@@ -12940,7 +12952,7 @@ Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it 
 
 ### • — Изумрудная буря (Emerald Storm)
 
-<img src="../images/abilities/pet_ability_03.webp" alt="Emerald Storm" loading="lazy" width="80">
+<img src="../images/ui/icon.webp" alt="Emerald Storm" loading="lazy" width="80">
 
 | Параметр | Значение |
 | --- | --- |
@@ -12978,7 +12990,7 @@ Swallow an enemy whole for 3 seconds. While the enemy is swallowed this way, it 
 | --- | --- |
 | Максимальный уровень | 3 |
 
-### • — Consume
+### • — Поглощение (Consume)
 
 <img src="../images/abilities/4150.webp" alt="Consume" loading="lazy" width="80">
 

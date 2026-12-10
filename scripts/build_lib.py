@@ -54,6 +54,7 @@ LABEL_RU = {
     "Movement": "Передвижение",
     "Melee": "ближний бой",
     "Ranged": "дальний бой",
+    "phoenix": "Жар-птица",
     "damage": "урон",
     "armor": "броня",
     "magic": "магия",
@@ -189,6 +190,24 @@ class Coverage:
         self.missing[sid] = self.missing.get(sid, 0) + 1
 
 
+def clean_name(s):
+    """Имя предмета/героя — одна строка.
+
+    Игровые имена реликвий Жар-птицы идут как «Brimstone Plate\\n^vTier II^*»,
+    перевод сохраняет вторую строку («Уровень II») — сворачиваем её в суффикс:
+    «Серная пластина II».
+    """
+    lines = [x.strip() for x in (s or "").split("\n") if x.strip()]
+    if not lines:
+        return ""
+    if len(lines) == 1:
+        return lines[0]
+    m = re.match(r"(?i)^(?:уровень|tier|ур)\.?\s+(IV|III|II|I|\d+)$", lines[1])
+    if m:
+        return f"{lines[0]} {m.group(1)}"
+    return " ".join(lines)
+
+
 class Corpus:
     def __init__(self, load_images=True):
         self.entities = json.load(open(os.path.join(BUILD, "entities.json"), encoding="utf-8"))
@@ -222,12 +241,38 @@ class Corpus:
         """Перевод по id сегмента; при отсутствии — оригинал (плюс запись в Coverage)."""
         if sid in self.tr:
             self.cov.used.add(sid)
-            return self.tr[sid]
+            v = self.tr[sid]
+            if v:                         # "" = перевод относился к другому тексту
+                return clean_name(v) if sid.endswith(":name") else v
         text = fallback_en if fallback_en is not None else self.en.get(sid)
         if text is None:
             return ""
         self.cov.miss(sid)
-        return repair(text)
+        v = repair(text)
+        return clean_name(v) if sid.endswith(":name") else v
+
+    def field(self, kind, key, fld, en_text):
+        """Перевод поля записи. Id сегмента используется только если он принадлежит тому
+        же тексту: в игре служебные имена вроде Ability_AttributeBoost встречаются у
+        нескольких способностей сразу, и слепой поиск по id отдаёт текст чужой способности.
+        Дальше — поиск по совпадению текста, и только потом оригинал."""
+        sid = f"{kind}:{key}:{fld}"
+        want = norm(en_text)
+        if not want:                       # пустого поля нет в корпусе — и пропуском не считаем
+            v = self.tr.get(sid)
+            return (clean_name(v) if sid.endswith(":name") else v) if v else ""
+        own = self.en.get(sid)
+        if own is not None:
+            have = norm(own)
+            if have == want or have.startswith(want) or want.startswith(have):
+                return self.ru(sid, en_text)
+        hit = self.by_norm.get(want)
+        if hit:
+            return self.ru(hit, en_text)
+        if own is None and sid in self.tr:   # перевод добавлен вручную под id записи
+            return self.ru(sid, en_text)
+        self.cov.miss(sid)
+        return repair(en_text)
 
     def ru_text(self, en_text, hint=None):
         """Перевод по тексту (для сегментов, собранных вне merge.py)."""
@@ -259,6 +304,10 @@ class Corpus:
                 if ru and ru not in out:
                     out.append(ru)
         return out
+
+    def tag(self, en_tag):
+        """Метка категории: перевод сегмента tag:*, иначе словарь LABEL_RU."""
+        return self.tr.get(f"tag:{en_tag}") or self.local(en_tag)
 
     def local(self, en_label):
         """Метки интерфейса/статов, которых нет в корпусе переводов."""

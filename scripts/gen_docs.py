@@ -14,10 +14,14 @@ from build_lib import (  # noqa: E402
 REL = "../../"
 
 
-def title_ru(c, kind, key, en):
-    """Заголовок вида «Русское имя (English)»."""
-    ru = c.ru(f"{kind}:{key}:name", en) or en
+def title_ru(c, kind, key, en, suffix=None):
+    """Заголовок вида «Русское имя (English)»; suffix — уровень реликвии."""
+    ru = c.field(kind, key, "name", en) or en
     ru = ru.strip()
+    if suffix:
+        if suffix not in ru:
+            ru = f"{ru} {suffix}"
+        en = f"{en} {suffix}"
     if not ru or ru == en:
         return en
     return f"{ru} ({en})"
@@ -62,7 +66,7 @@ def hero_md(c, h):
     L.append(f"# {title_ru(c, 'hero', slug, en)}")
     L.append("")
     roles = " · ".join(c.ru(f"role:{r}", r) for r in h.get("roles", []))
-    tags = " · ".join(c.ru(f"tag:{t}", t) for t in h.get("category_tags", []))
+    tags = " · ".join(c.tag(t) for t in h.get("category_tags", []))
     diff = h.get("difficulty")
     meta = []
     if roles:
@@ -170,7 +174,8 @@ def ability_md(c, a, hero=None, rel=None):
         L.append("")
     desc = a.get("description_extended_en") or a.get("description_en")
     if desc:
-        body = c.ru(f"ability:{key}:desc_full", None) or c.ru(f"ability:{key}:desc", desc)
+        body = (c.field("ability", key, "desc_full", a.get("description_extended_en") or "")
+                or c.field("ability", key, "desc", desc))
         L.append(md_paras(body))
         L.append("")
         if not same(body, desc):
@@ -215,7 +220,7 @@ def item_md(c, it):
     if it.get("item_id"):
         L.append(f'<img src="{REL}images/items/{it["item_id"]}.webp" alt="{esc_md(en)}" width="160">')
         L.append("")
-    L.append(f"# {title_ru(c, 'item', it['game_name'] or slug, en)}")
+    L.append(f"# {title_ru(c, 'item', it['game_name'] or slug, en, it.get('tier'))}")
     L.append("")
     meta = []
     cost = it.get("cost") or 0
@@ -224,12 +229,16 @@ def item_md(c, it):
         meta.append(f"**Цена:** {num(cost)} золота")
     elif cost_text:
         meta.append(f"**Цена:** {cost_text} золота")
+    elif not it.get("shop_categories"):
+        meta.append("**В магазине не продаётся**")
     cats = c.shop_cats(it.get("shop_categories"))
     if cats:
         meta.append("**В магазине:** " + " · ".join(c.local(x) for x in cats))
     tags = it.get("categories") or []
     if tags:
-        meta.append("**Классы:** " + " · ".join(c.ru(f"tag:{t}", c.local(t)) for t in tags))
+        meta.append("**Классы:** " + " · ".join(c.tag(t) for t in tags))
+    if it.get("tier"):
+        meta.append(f"**Уровень реликвии:** {it['tier']}")
     if meta:
         L.append("> " + " · ".join(meta))
         L.append("")
@@ -453,10 +462,13 @@ def main():
     L.append("| Предмет | Цена | В магазине | Файл |")
     L.append("| --- | --- | --- | --- |")
     for it in sorted(listed, key=lambda x: (-(x.get("cost") or 0), x["name_en"].lower())):
-        ru = c.ru(f"item:{it['game_name']}:name", it["name_en"])
-        cost = num(it.get("cost") or 0) or repair(it.get("cost_text") or "")
-        L.append(f"| {esc_md(ru)} ({esc_md(it['name_en'])}) | {cost} | "
-                 f"{esc_md(' · '.join(c.shop_cats(it.get('shop_categories'))))} | "
+        ru = title_ru(c, "item", it["game_name"] or it["slug"], it["name_en"], it.get("tier"))
+        raw = it.get("cost") or 0
+        cost = (num(raw) if raw else "") or repair(it.get("cost_text") or "")
+        if not cost.strip():
+            cost = "—"
+        L.append(f"| {esc_md(ru)} | {cost} | "
+                 f"{esc_md(' · '.join(c.shop_cats(it.get('shop_categories'))) or 'вне магазина')} | "
                  f"[{it['slug']}.md](items/{it['slug']}.md) |")
     write(os.path.join(DOCS, "items.md"), "\n".join(L) + "\n")
 
@@ -485,7 +497,7 @@ def main():
         L = ["# Служебные предметы (нет страницы в обучении)", ""]
         for it in sorted(hidden, key=lambda x: x["name_en"].lower()):
             gname = it.get('game_name')
-            iname = c.ru(f"item:{gname}:name", it["name_en"])
+            iname = c.field("item", gname, "name", it["name_en"])
             L.append(f"- {iname} — {it['name_en']} (`{gname}`, id {it.get('item_id')})")
         write(os.path.join(DOCS, "items-hidden.md"), "\n".join(L) + "\n")
 

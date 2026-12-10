@@ -166,7 +166,7 @@ def main():
     for it in listed:
         md = item_md(c, it)
         body = md_to_html(md)
-        ru = title_ru(c, "item", it["game_name"] or it["slug"], it["name_en"])
+        ru = title_ru(c, "item", it["game_name"] or it["slug"], it["name_en"], it.get("tier"))
         body = f'<p class="back"><a href="../index.html">Каталог</a> · <a href="../items.html">Предметы</a> · {html.escape(it["name_en"])}</p>\n' + body
         write(os.path.join(SITE, "items", it["slug"] + ".html"), page(ru, body, 1))
 
@@ -183,11 +183,17 @@ def main():
     def item_cards():
         out = []
         for it in sorted(listed, key=lambda x: x["name_en"].lower()):
-            ru = c.ru(f"item:{it['game_name']}:name", it["name_en"]) if it.get("game_name") else it["name_en"]
+            ru = c.field("item", it["game_name"], "name", it["name_en"]) if it.get("game_name") else it["name_en"]
+            en_i = it["name_en"] + (" " + it["tier"] if it.get("tier") else "")
             cats = " · ".join(c.local(x) for x in it.get("shop_categories") or [])
-            cost = (num(it.get("cost") or 0) or repair(it.get("cost_text") or "")) + " з."
+            if it.get("tier"):
+                cats = (cats + " · " if cats else "") + "реликвия, ур. " + it["tier"]
+            raw_c = it.get("cost") or 0
+            price = (num(raw_c) if raw_c else "") or repair(it.get("cost_text") or "")
+            cost = price + " з." if price.strip() else ""
+            cats = cats or "вне магазина"
             img = f"../images/items/{it['item_id']}.webp" if it.get("item_id") else ""
-            out.append(card(it["slug"], ru, it["name_en"], img, cats, cost, "", f"items/{it['slug']}.html"))
+            out.append(card(it["slug"], ru, en_i, img, cats, cost, "", f"items/{it['slug']}.html"))
         return "\n".join(out)
 
     done, total = c.coverage_line()
@@ -221,9 +227,9 @@ def main():
 <ul>
 <li>Источник — официальный раздел обучения heroesofnewerth.com/ru/learnatorium: страницы героев и предметов,
 а также файл игровых данных <code>gamedata-*.json</code> (числа, иконки, id).</li>
-<li>Все 2106 текстовых сегментов (названия и описания героев, способностей, предметов, эффекты
+<li>Все {len(c.en)} текстовых сегментов (названия и описания героев, способностей, предметов, эффекты
 списков покупки) переведены на русский по фиксированному словарю терминологии —
-<code>build/GLOSSARY.md</code>. Перевод сделан для этого справочника; официальная локализация игры
+<code>GLOSSARY.md</code>. Перевод сделан для этого справочника; официальная локализация игры
 может отличаться.</li>
 <li>Оригинал каждой строки сохранён в сворачиваемом блоке «Оригинал (EN)»; включите «показать оригиналы» в шапке.</li>
 <li>Числа соответствуют игре на дату выгрузки и меняются с патчами баланса.</li>
@@ -241,12 +247,14 @@ def main():
 <p><b>Всё это на GitHub</b><br>Репозиторий
 <a href="https://github.com/tuxrider/hon-learnatorium-ru">github.com/tuxrider/hon-learnatorium-ru</a>:
 код конвейера в <code>scripts/</code>, исходная выгрузка в <code>raw/</code> и <code>build/</code>,
-переводы по сегментам в <code>build/translations/batch_01..15.json</code>,
+переводы по сегментам в <code>build/translations/batch_01..15.json</code>
+(плюс <code>manual.json</code> и перепривязка по тексту в <code>relink.json</code>),
 словарь терминов <a href="https://github.com/tuxrider/hon-learnatorium-ru/blob/main/GLOSSARY.md">GLOSSARY.md</a>.
 Файлы отдаются по прямым ссылкам вида
 <code>/hon-learnatorium-ru/raw/gamedata.json</code> — удобно грузать агенту.</p>
-<p><b>Повторить выгрузку</b><br><code>python scripts/fetch_master.py</code>, <code>fetch_pages.py</code>,
-<code>fetch_images.py</code>, <code>merge.py</code>, затем <code>gen_docs.py</code>, <code>gen_ai.py</code>, <code>gen_site.py</code>.</p>
+<p><b>Пересобрать</b><br><code>python scripts/build_all.py</code> — весь конвейер из уже
+скачанных данных (merge → привязка перевода → проверки → docs/ai/site);
+<code>python scripts/build_all.py --fetch</code> — сначала заново скачать сайт.</p>
 </div>""", 0))
 
     print(f"site: pages heroes={len(heroes)} items={len(listed)} index+3 служебные")

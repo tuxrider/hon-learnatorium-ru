@@ -2,130 +2,6 @@
  "batch": 12,
  "segments": [
   {
-   "id": "itemtip:Item_IconOfTheGoddess:1522",
-   "en": "Grants bonus HP & Mana Regeneration per enemy hero death near you."
-  },
-  {
-   "id": "itemtip:Item_IconOfTheGoddess:1523",
-   "en": "+-70% Mana Regeneration"
-  },
-  {
-   "id": "itemtip:Item_IconOfTheGoddess:1524",
-   "en": "+450 Max Health"
-  },
-  {
-   "id": "item:Item_AdevesCloak:desc",
-   "en": "While off cooldown, taking damage from player-controlled enemy sources starts a 3 second timer on the item and starts accumulating damage. The timer is refreshed each time you take damage from player-controlled enemy sources.\n\nIf the accumulated post-mitigation damage exceeds 20% of your Max Health or 300 (whichever is higher) while the timer is active, the item is placed on cooldown and Adeve's Protection is applied for 3 seconds.\n\nAdeve's Protection grants 15 / 25 Health Regeneration and 10 / 20 Mana Regeneration, 20 / 50% Debuff and Stun Reduction, 20 / 50% Damage Reduction, and 85 / 60% Damage Output reduction."
-  },
-  {
-   "id": "item:Item_AdevesCloak:flavor",
-   "en": "A cloak from a mysterious mage focused on warding off unexpected lethal bursts of damage."
-  },
-  {
-   "id": "item:Item_AdevesCloak:name",
-   "en": "Adeve's Cloak"
-  },
-  {
-   "id": "itemtip:Item_AdevesCloak:1155",
-   "en": "Anti-burst passive\nCan be upgraded 1 time."
-  },
-  {
-   "id": "itemtip:Item_AdevesCloak:1156",
-   "en": "+150 Max Health"
-  },
-  {
-   "id": "itemtip:Item_AdevesCloak:1157",
-   "en": "+120 Max Mana"
-  },
-  {
-   "id": "item:Item_DaemonicBreastplate:desc",
-   "en": "Applies a positive armor aura to nearby allied units and structures and a negative armor aura to nearby enemy units and structures.\n\nPower of the aura can be swapped on use."
-  },
-  {
-   "id": "item:Item_DaemonicBreastplate:flavor",
-   "en": "Daemonic Breastplates carry within them damned souls shrieking out for blood sacrifices. These spirits help defend not only the wearer but his allies, but far more importantly weaken the defenses of foes and accelerate the attacks of the wearer and any nearby friends."
-  },
-  {
-   "id": "item:Item_DaemonicBreastplate:name",
-   "en": "Daemonic Breastplate"
-  },
-  {
-   "id": "itemtip:Item_DaemonicBreastplate:1306",
-   "en": "Grants an armor and attack speed aura to allies. Reduces armor of enemies."
-  },
-  {
-   "id": "itemtip:Item_DaemonicBreastplate:1307",
-   "en": "Currently in Enemy Mode\n\nOn use, swaps between Ally or Enemy mode.\n\nIn Ally mode, passively grants:\nAllies: +7 Armor/25 Attack Speed\nEnemies: -3 Armor\n\nIn Enemy mode, passively grants:\nAllies: +3 Armor/25 Attack Speed\nEnemies: -7 Armor"
-  },
-  {
-   "id": "item:Item_Riftshards:desc",
-   "en": "On attack, grants a 25% chance to deal a 1.25 / 1.5 / 1.75 / 2x critical strike and 2.5 / 5 / 7.5 / 10% of the target's Max Health as bonus damage (except vs. Bosses).\n\nAfter obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded 3 times."
-  },
-  {
-   "id": "item:Item_Riftshards:flavor",
-   "en": "When Hellbourne rifts are closed, they leave behind unhealed scars that taint the land for years. Daemon and mortal alike have discovered that Riftshards harvested from this unholy ground can be used as powerful enhancements to weapons, especially given their occasional tendency to explode for massive damage.\n\nAfter obtaining this item, the recipe may be re-purchased to upgrade it. Can be upgraded three times."
-  },
-  {
-   "id": "item:Item_Riftshards:name",
-   "en": "Riftshards"
-  },
-  {
-   "id": "itemtip:Item_Riftshards:1749",
-   "en": "Grants a chance to deal critical strikes on attack.\nCan be upgraded 3 times."
-  },
-  {
-   "id": "item:Item_FrostfieldPlate:desc",
-   "en": "Gain 3 mana per Enemy unit killed.\n\nGrants an aura to reduce enemy Attack Speed."
-  },
-  {
-   "id": "item:Item_FrostfieldPlate:flavor",
-   "en": "In the bitterly cold northern reaches of Newerth, enterprising scholars have found a means to forge armor from ice itself. The famous Frostfield Plate armor not only keeps its wearer's mind bracingly alert, it also chills and slows any nearby foe. Perhaps most remarkably, at the flip of a switch the armor can release the explosive cold stored within."
-  },
-  {
-   "id": "item:Item_FrostfieldPlate:name",
-   "en": "Frostfield Plate"
-  },
-  {
-   "id": "itemtip:Item_FrostfieldPlate:1415",
-   "en": "Grants an aura to reduce enemy Attack Speed. Activate to heavily Slow nearby enemies."
-  },
-  {
-   "id": "itemtip:Item_FrostfieldPlate:1416",
-   "en": "Releases an expanding ring of ice that deals 200 Magic Damage to enemies in radius and applies Frostfield for 4 seconds.\n\nGrants 800 day and night Clearvision around self on cast for 2 seconds."
-  },
-  {
-   "id": "itemtip:Item_FrostfieldPlate:1417",
-   "en": "+35 Intelligence"
-  },
-  {
-   "id": "itemtip:Item_FrostfieldPlate:1418",
-   "en": "+14 Armor"
-  },
-  {
-   "id": "item:Item_NullfireBlade:desc",
-   "en": "Burns the targets mana, dealing damage based on the mana burnt.\n\nCan be upgraded 2 times. Level 2+ activation dispels buffs on enemy targets, while Level 3 activation can target self to dispel debuffs."
-  },
-  {
-   "id": "item:Item_NullfireBlade:flavor",
-   "en": "Forged on a plane of Hell devoid of matter or energy, the Nullfire Blade seeks always to destroy magic around it, whether by burning it out of a foe or stripping him of enchantments. In addition, the vortex of emptiness it projects around itself bestows both speed and insight to one who wields it."
-  },
-  {
-   "id": "item:Item_NullfireBlade:name",
-   "en": "Nullfire Blade"
-  },
-  {
-   "id": "itemtip:Item_NullfireBlade:1660",
-   "en": "Mana Combustion Modifier\nBurns enemy mana and slows.\nCan be upgraded 2 times."
-  },
-  {
-   "id": "itemtip:Item_NullfireBlade:1661",
-   "en": "Target an enemy unit to apply a Tapering 60% Movement Speed Slow to them for 4 seconds. Deals 800 True Damage to summoned units and instantly kills illusions."
-  },
-  {
-   "id": "item:Item_DoomBringer:desc",
-   "en": "This item cannot be dropped, sold, moved to stash or destroyed, and cannot enter the Flying Courier's inventory.\n\nEach hero kill adds 1 charge to Doom Bringer, increasing its Bonus Attack Damage by 10 per charge, up to a maximum of 20 charges. Charges are not lost upon dropping the item."
-  },
-  {
    "id": "item:Item_DoomBringer:flavor",
    "en": "The ultimate craft work of Hellbourne smiths are Doom Bringer blades, so powerful that even the daemons themselves fear them. The swords, ensouled with the spirits of great but sinful warriors, are so proud that they will abandon a master who falls in battle rather than serve one they deem a failure."
   },
@@ -134,15 +10,15 @@
    "en": "Doom Bringer"
   },
   {
-   "id": "itemtip:Item_DoomBringer:1333",
+   "id": "itemtip:Item_DoomBringer:0.1",
    "en": "This item will drop on death if killed by an enemy player."
   },
   {
-   "id": "itemtip:Item_DoomBringer:1334",
+   "id": "itemtip:Item_DoomBringer:1.0",
    "en": "300 Damage.\nDrops upon wielder's death.\nCannot be destroyed."
   },
   {
-   "id": "itemtip:Item_DoomBringer:1335",
+   "id": "itemtip:Item_DoomBringer:2.0",
    "en": "+300 Attack Damage"
   },
   {
@@ -154,11 +30,11 @@
    "en": "Whispering Helm"
   },
   {
-   "id": "itemtip:Item_WhisperingHelm:1937",
+   "id": "itemtip:Item_WhisperingHelm:0.0",
    "en": "Lifesteal Modifier\nGrants lifesteal and the ability to mind control enemy units."
   },
   {
-   "id": "itemtip:Item_WhisperingHelm:1938",
+   "id": "itemtip:Item_WhisperingHelm:1.0",
    "en": "Dominates the target, taking control of it and switching its team permanently. You can only Dominate one unit at a time.\n\nThe unit gains a minimum Max Health of 700, 1 Mana Regeneration, bonus Damage equal to 15% of your own and bonus Movement Speed equal to 10% of your own."
   },
   {
@@ -170,7 +46,7 @@
    "en": "Alacrity Band"
   },
   {
-   "id": "itemtip:Item_AlacrityBand:1160",
+   "id": "itemtip:Item_AlacrityBand:0.0",
    "en": "+30 Attack Speed"
   },
   {
@@ -186,15 +62,15 @@
    "en": "Stormspirit"
   },
   {
-   "id": "itemtip:Item_Stormspirit:1858",
+   "id": "itemtip:Item_Stormspirit:1.0",
    "en": "Cast to envelop the target hero in an invulnerable cyclone for 2 seconds."
   },
   {
-   "id": "itemtip:Item_Stormspirit:1859",
+   "id": "itemtip:Item_Stormspirit:2.0",
    "en": "Applies Cycloned to target hero for 2 seconds.\n\nAfter it ends, applies Windswept to the target for 1 second. Cannot apply Stormspirit to a target who has already been affected within 3 seconds after the target has landed."
   },
   {
-   "id": "itemtip:Item_Stormspirit:1860",
+   "id": "itemtip:Item_Stormspirit:3.2",
    "en": "+25 Movement Speed"
   },
   {
@@ -210,23 +86,23 @@
    "en": "Codex"
   },
   {
-   "id": "itemtip:Item_Codex:1281",
+   "id": "itemtip:Item_Codex:1.0",
    "en": "Cast to deal massive Magic Damage to a target.\nCan be upgraded 4 times."
   },
   {
-   "id": "itemtip:Item_Codex:1282",
+   "id": "itemtip:Item_Codex:2.0",
    "en": "Deals 375 / 500 / 625 / 750 / 875 Magic Damage to target."
   },
   {
-   "id": "itemtip:Item_Codex:1283",
+   "id": "itemtip:Item_Codex:3.0",
    "en": "+4 Strength"
   },
   {
-   "id": "itemtip:Item_Codex:1284",
+   "id": "itemtip:Item_Codex:3.1",
    "en": "+4 Agility"
   },
   {
-   "id": "itemtip:Item_Codex:1285",
+   "id": "itemtip:Item_Codex:3.2",
    "en": "+14 Intelligence"
   },
   {
@@ -242,23 +118,23 @@
    "en": "Dreamcatcher"
   },
   {
-   "id": "itemtip:Item_Dreamcatcher:1339",
+   "id": "itemtip:Item_Dreamcatcher:1.0",
    "en": "Charge with hero deaths. Use charges to heal or damage."
   },
   {
-   "id": "itemtip:Item_Dreamcatcher:1340",
+   "id": "itemtip:Item_Dreamcatcher:2.0",
    "en": "Target an ally (or self) to heal them for 300 Health over 10 seconds and increase their healing and regeneration by 50% for the duration. Taking damage from enemies except for Lane Creeps reduces the effectiveness of the state by 60%.\n\nTarget an enemy to deal 300 Magic Damage over 10 seconds and reduce their healing by 75% for the duration."
   },
   {
-   "id": "itemtip:Item_Dreamcatcher:1341",
+   "id": "itemtip:Item_Dreamcatcher:3.0",
    "en": "+5 Strength"
   },
   {
-   "id": "itemtip:Item_Dreamcatcher:1342",
+   "id": "itemtip:Item_Dreamcatcher:3.3",
    "en": "+20 Movement Speed"
   },
   {
-   "id": "itemtip:Item_Dreamcatcher:1343",
+   "id": "itemtip:Item_Dreamcatcher:3.4",
    "en": "+250 Max Health"
   },
   {
@@ -274,11 +150,11 @@
    "en": "Ward of Sight"
   },
   {
-   "id": "itemtip:Item_WardOfSight:1923",
+   "id": "itemtip:Item_WardOfSight:1.0",
    "en": "Place to temporarily grant vision of the nearby area for 6 minutes."
   },
   {
-   "id": "itemtip:Item_WardOfSight:1924",
+   "id": "itemtip:Item_WardOfSight:2.0",
    "en": "Places a Ward of Sight at target location which lasts 6 minutes or until destroyed.\n\nThe Ward of Sight provides 1700 day and night vision and is Stealthed. Dies in 4 hits."
   },
   {
@@ -294,31 +170,31 @@
    "en": "Dawnbringer"
   },
   {
-   "id": "itemtip:Item_Dawnbringer:1314",
+   "id": "itemtip:Item_Dawnbringer:0.1",
    "en": "15% non-DoT Magic Lifesteal (5% vs. non-hero units)"
   },
   {
-   "id": "itemtip:Item_Dawnbringer:1315",
+   "id": "itemtip:Item_Dawnbringer:2.1",
    "en": "+25 Attack Speed"
   },
   {
-   "id": "itemtip:Item_Dawnbringer:1316",
+   "id": "itemtip:Item_Dawnbringer:2.2",
    "en": "+20 Strength"
   },
   {
-   "id": "itemtip:Item_Dawnbringer:1317",
+   "id": "itemtip:Item_Dawnbringer:2.3",
    "en": "+20 Agility"
   },
   {
-   "id": "itemtip:Item_Dawnbringer:1318",
+   "id": "itemtip:Item_Dawnbringer:2.5",
    "en": "+3 Mana/s"
   },
   {
-   "id": "itemtip:Item_Dawnbringer:1319",
+   "id": "itemtip:Item_Dawnbringer:2.6",
    "en": "+30% Movement Speed"
   },
   {
-   "id": "itemtip:Item_Dawnbringer:1320",
+   "id": "itemtip:Item_Dawnbringer:2.7",
    "en": "+15% Lifesteal"
   },
   {
@@ -330,15 +206,15 @@
    "en": "Kuldra's Sheepstick"
   },
   {
-   "id": "itemtip:Item_KuldrasSheepstick:1560",
+   "id": "itemtip:Item_KuldrasSheepstick:0.0",
    "en": "50 Intelligence\nCast to temporarily transfigure an enemy, disabling them."
   },
   {
-   "id": "itemtip:Item_KuldrasSheepstick:1561",
+   "id": "itemtip:Item_KuldrasSheepstick:1.0",
    "en": "Applies Transfigured to target for 3.5 seconds. Instantly kills enemy illusions and dispels stealth.\n\nPurging Kuldra's Sheepstick's debuff will result in reducing its current duration by 80% and making that state unpurgeable."
   },
   {
-   "id": "itemtip:Item_KuldrasSheepstick:1562",
+   "id": "itemtip:Item_KuldrasSheepstick:2.0",
    "en": "+50 Intelligence"
   },
   {
@@ -354,11 +230,11 @@
    "en": "Savage Mace"
   },
   {
-   "id": "itemtip:Item_SavageMace:1779",
+   "id": "itemtip:Item_SavageMace:1.0",
    "en": "Grants a chance to Mini-Stun on attack.\nGrants True Strike"
   },
   {
-   "id": "itemtip:Item_SavageMace:1780",
+   "id": "itemtip:Item_SavageMace:3.0",
    "en": "+60 Attack Damage"
   },
   {
@@ -374,15 +250,15 @@
    "en": "Bound Eye"
   },
   {
-   "id": "itemtip:Item_BoundEye:1254",
+   "id": "itemtip:Item_BoundEye:0.1",
    "en": "This item will drop on death."
   },
   {
-   "id": "itemtip:Item_BoundEye:1255",
+   "id": "itemtip:Item_BoundEye:1.0",
    "en": "Reveals stealth around the wielder.\nDrops upon wielder's death."
   },
   {
-   "id": "itemtip:Item_BoundEye:1256",
+   "id": "itemtip:Item_BoundEye:2.0",
    "en": "Reveals and gives sight of Wards and Ravens in radius for 10 seconds. Vision of wards linger for 4 seconds."
   },
   {
@@ -398,11 +274,11 @@
    "en": "Helm of the Black Legion"
   },
   {
-   "id": "itemtip:Item_HelmOfTheBlackLegion:1491",
+   "id": "itemtip:Item_HelmOfTheBlackLegion:1.0",
    "en": "Grants Health, Health regeneration, and a high chance to block Attack Damage."
   },
   {
-   "id": "itemtip:Item_HelmOfTheBlackLegion:1492",
+   "id": "itemtip:Item_HelmOfTheBlackLegion:2.0",
    "en": "+7 Health/s"
   },
   {
@@ -418,11 +294,11 @@
    "en": "Alchemist's Bones"
   },
   {
-   "id": "itemtip:Item_AlchemistsBones:1164",
+   "id": "itemtip:Item_AlchemistsBones:1.0",
    "en": "Kills the target creep and gives bonus gold."
   },
   {
-   "id": "itemtip:Item_AlchemistsBones:1165",
+   "id": "itemtip:Item_AlchemistsBones:2.0",
    "en": "Kills target enemy creep. Grants 190 Gold from the kill, while experience earned from the kill is multiplied by 2."
   },
   {
@@ -434,15 +310,15 @@
    "en": "Insanitarius"
   },
   {
-   "id": "itemtip:Item_Insanitarius:1536",
+   "id": "itemtip:Item_Insanitarius:0.0",
    "en": "Activate to greatly increase Strength and damage while draining your own Health."
   },
   {
-   "id": "itemtip:Item_Insanitarius:1537",
+   "id": "itemtip:Item_Insanitarius:1.0",
    "en": "Instantly replenishes 525 Health when toggled on and applies Insanitarius to self until toggled off."
   },
   {
-   "id": "itemtip:Item_Insanitarius:1538",
+   "id": "itemtip:Item_Insanitarius:2.3",
    "en": "+5 Health/s"
   },
   {
@@ -458,15 +334,15 @@
    "en": "Phantasmal Treads"
   },
   {
-   "id": "itemtip:Item_PhantasmalTreads:1686",
+   "id": "itemtip:Item_PhantasmalTreads:1.0",
    "en": "Movement Modifier\n85 Movement Speed. Use for unitwalking and more speed. Move to deal critical strike."
   },
   {
-   "id": "itemtip:Item_PhantasmalTreads:1687",
+   "id": "itemtip:Item_PhantasmalTreads:2.0",
    "en": "Applies Phased to self for 3.5 seconds, granting +25% Movement Speed for Melee units (+20% Movement Speed for Ranged units) and 75% Slow Resistance."
   },
   {
-   "id": "itemtip:Item_PhantasmalTreads:1688",
+   "id": "itemtip:Item_PhantasmalTreads:3.2",
    "en": "+1 Movement Speed"
   },
   {
@@ -478,15 +354,15 @@
    "en": "Energizer"
   },
   {
-   "id": "itemtip:Item_Energizer:1363",
+   "id": "itemtip:Item_Energizer:0.0",
    "en": "Activate to grant 50 Movement Speed and 25 Attack Speed to nearby allies for 6 seconds."
   },
   {
-   "id": "itemtip:Item_Energizer:1364",
+   "id": "itemtip:Item_Energizer:1.0",
    "en": "Activate to grant 50 Movement Speed and 25 Attack Speed to allies in radius for 6 seconds.\n\nNon-hero player controlled units gain Unitwalking."
   },
   {
-   "id": "itemtip:Item_Energizer:1365",
+   "id": "itemtip:Item_Energizer:2.3",
    "en": "+-25% Mana Regeneration"
   },
   {
@@ -502,7 +378,7 @@
    "en": "Sinner's Inscription"
   },
   {
-   "id": "itemtip:Item_SinnersInscription:1809",
+   "id": "itemtip:Item_SinnersInscription:2.0",
    "en": "Pushes target player-controlled unit 600 units in the direction it is facing destroying trees within 100 radius of the target while being pushed.\n\nIf it's an allied unit, increases movement speed of the target by 15% for 1.5 seconds.\nIf it's an enemy unit, reduces movement speed by 15% for 1.5 seconds.\n\nInterrupts channeling.\n\nCannot be cast on immobilized or restrained targets."
   },
   {
@@ -518,7 +394,7 @@
    "en": "Ring of the Teacher"
   },
   {
-   "id": "itemtip:Item_RingOfTheTeacher:1758",
+   "id": "itemtip:Item_RingOfTheTeacher:1.0",
    "en": "Grants a minor Armor and mana regeneration aura."
   },
   {
@@ -530,12 +406,32 @@
    "en": "Runed Cleaver"
   },
   {
-   "id": "itemtip:Item_RunedCleaver:1764",
+   "id": "itemtip:Item_RunedCleaver:0.0",
    "en": "Melee heroes gain splash damage on attack. Ranged heroes do not benefit."
   },
   {
-   "id": "itemtip:Item_RunedCleaver:1765",
+   "id": "itemtip:Item_RunedCleaver:1.0",
    "en": "Destroys target tree or deals your Attack Damage to an enemy creep, gadget or ward.\n\nCooldown is set to 5 seconds if targeting a tree, gadget or ward."
+  },
+  {
+   "id": "item:Item_Chaosbrand:name",
+   "en": "Chaosbrand"
+  },
+  {
+   "id": "itemtip:Item_Chaosbrand:0.1",
+   "en": "Randomly cycles between four elemental modes. Every second and every time you attack, thereâs a 5% chance to change element, each granting different bonuses:\n\nEmberfrost: Attacks slow Movement Speed by 40% for 2 seconds.\nStarborn: Non-DOT damage deals 75 bonus Magic Damage over 2 seconds.\nDuskwrath: 27% of non-DOT damage is also dealt to the enemy's Mana (dealt to Health instead if no Mana remains).\nIronroot: Attacks slow Attack Speed by 25% for 2 seconds.\n\nActivate to temporarily gain all effects at once for 10 seconds."
+  },
+  {
+   "id": "itemtip:Item_Chaosbrand:2.0",
+   "en": "+40 Strength"
+  },
+  {
+   "id": "itemtip:Item_Chaosbrand:2.1",
+   "en": "+40 Agility"
+  },
+  {
+   "id": "itemtip:Item_Chaosbrand:2.2",
+   "en": "+40 Intelligence"
   },
   {
    "id": "item:Item_StarscribeBoots:desc",
@@ -550,11 +446,11 @@
    "en": "Starscribe Boots"
   },
   {
-   "id": "itemtip:Item_StarscribeBoots:1842",
+   "id": "itemtip:Item_StarscribeBoots:2.0",
    "en": "Replenishes 250 Health & 200 Mana to self and allies in radius.\n\nIf an allied hero has less than 30% of Health, Star blessing is applied providing 12 Health Regeneration and 8 armor for 10s."
   },
   {
-   "id": "itemtip:Item_StarscribeBoots:1843",
+   "id": "itemtip:Item_StarscribeBoots:3.1",
    "en": "+11 Agility"
   },
   {
@@ -570,27 +466,27 @@
    "en": "Abyssal Flower"
   },
   {
-   "id": "itemtip:Item_AbyssalFlower:1138",
+   "id": "itemtip:Item_AbyssalFlower:1.0",
    "en": "Cast to Silence an enemy."
   },
   {
-   "id": "itemtip:Item_AbyssalFlower:1139",
+   "id": "itemtip:Item_AbyssalFlower:2.0",
    "en": "Applies Abyssal Flower to target for 3 seconds."
   },
   {
-   "id": "itemtip:Item_AbyssalFlower:1140",
+   "id": "itemtip:Item_AbyssalFlower:3.0",
    "en": "+24 Attack Damage"
   },
   {
-   "id": "itemtip:Item_AbyssalFlower:1141",
+   "id": "itemtip:Item_AbyssalFlower:3.1",
    "en": "+20 Attack Speed"
   },
   {
-   "id": "itemtip:Item_AbyssalFlower:1142",
+   "id": "itemtip:Item_AbyssalFlower:3.2",
    "en": "+12 Intelligence"
   },
   {
-   "id": "itemtip:Item_AbyssalFlower:1143",
+   "id": "itemtip:Item_AbyssalFlower:3.3",
    "en": "+0% Mana Regeneration"
   },
   {
@@ -606,14 +502,174 @@
    "en": "Shield of the Five"
   },
   {
-   "id": "itemtip:Item_ShieldOfTheFive:1796",
+   "id": "itemtip:Item_ShieldOfTheFive:1.0",
    "en": "Activate to grant nearby allies bonus Armor."
   },
   {
-   "id": "itemtip:Item_ShieldOfTheFive:1797",
+   "id": "itemtip:Item_ShieldOfTheFive:2.0",
    "en": "Applies Courage to allied units and structures in radius for 30 seconds.\n\nDoes not stack with Plated Greaves or Ultor's Heavy Helm."
+  },
+  {
+   "id": "item:Item_DustOfRevelation:desc",
+   "en": "Consumable. Contains 2 charges. Fits in the consumable slot."
+  },
+  {
+   "id": "item:Item_DustOfRevelation:flavor",
+   "en": "A mere sprinkle of the Dust of Revelation and any unseen enemy will shimmer with the glowing powder's sheen. Prepared according to a technique passed down orally for generations among a sect of reclusive holy sisters, it is now a critical war asset for both factions."
+  },
+  {
+   "id": "item:Item_DustOfRevelation:name",
+   "en": "Dust of Revelation"
+  },
+  {
+   "id": "itemtip:Item_DustOfRevelation:1.0",
+   "en": "On use, temporarily Reveals stealthed units * Ravens in a large radius.\n2 charges."
+  },
+  {
+   "id": "itemtip:Item_DustOfRevelation:2.0",
+   "en": "Enemy units and Ravens in radius are Revealed for 10 seconds, and grants Clearvision in a 1000 radius for 2 seconds."
+  },
+  {
+   "id": "item:Item_ElderParasite:desc",
+   "en": "This item contains a Lifesteal Modifier which does not stack."
+  },
+  {
+   "id": "item:Item_ElderParasite:flavor",
+   "en": "Once, Elder Parasites were borne upon a plaguewind that swept out from the lost cities of the Ancients, bringing a time of madness and butchery to mankind. Now they are quite rare, but ironically prized-the vampirism and Berzerker strength they impart are valuable to those fighting for dominance of Newerth."
+  },
+  {
+   "id": "item:Item_ElderParasite:name",
+   "en": "Elder Parasite"
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:1.0",
+   "en": "Lifesteal Modifier\nActivate to gain Attack Speed, Movement Speed and Lifesteal."
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:2.0",
+   "en": "Applies Crazed to self for 9 seconds."
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:3.0",
+   "en": "+5 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_ElderParasite:3.1",
+   "en": "+15 Attack Speed"
+  },
+  {
+   "id": "item:Item_Astrolabe:desc",
+   "en": "Applies a Health Regeneration aura to nearby allies. This aura does not stack with itself or items it builds into."
+  },
+  {
+   "id": "item:Item_Astrolabe:flavor",
+   "en": "Although not all of the secrets of these Ancient tools have been unlocked, Astrolabes enhance one's abilities, bestow protection and regeneration, and can be activated to give greater protection and even swifter healing."
+  },
+  {
+   "id": "item:Item_Astrolabe:name",
+   "en": "Astrolabe"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:1.0",
+   "en": "Activate to heal nearby allies."
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:2.0",
+   "en": "Heals allies in radius for 200 Health instantly. This effect can only be applied once every 25 seconds."
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:3.0",
+   "en": "+8 Strength"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:3.1",
+   "en": "+5 Agility"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:3.2",
+   "en": "+5 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_Astrolabe:3.3",
+   "en": "+1 Magic Armor"
+  },
+  {
+   "id": "item:Item_Frozenlight:desc",
+   "en": "Passively applies a 30% Movement Speed Slow on attack for 3 seconds. Only slows by 15% when wielded by ranged heroes.\n\nSearing: Non-DoT Damage dealt applies a stacking 13 Magic Damage per second for 3 seconds (max of 2 stacks).\n\nThis item contains a Freeze Modifier, Magic Lifesteal Modifier, and a Searing Modifier, none of which stack."
+  },
+  {
+   "id": "item:Item_Frozenlight:flavor",
+   "en": "Freeze, Searing, M.Lifesteal Modifier\nSlows on attack, applies stacking Magic DoT on attacks"
+  },
+  {
+   "id": "item:Item_Frozenlight:name",
+   "en": "Frozen Light"
+  },
+  {
+   "id": "itemtip:Item_Frozenlight:0.1",
+   "en": "10% non-DoT Magic Lifesteal (3% vs. non-hero units)"
+  },
+  {
+   "id": "itemtip:Item_Frozenlight:2.2",
+   "en": "+16 Intelligence"
+  },
+  {
+   "id": "itemtip:Item_Frozenlight:2.3",
+   "en": "+2.5 Mana/s"
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss3:desc",
+   "en": "Grants 5% Health Regeneration per second (disabled for 10 seconds upon being attacked).\n\nWhen Phoenix loses 40% of its Max Health, it knocks back nearby foes and spawns a tornado per nearby (max of 16 tornadoes). Larger tornadoes are spawned for nearby enemy heroes.\n\nThese tornadoes shoot outward from the Phoenix after a short delay, dissipating upon impact and dealing 100 Magic Damage (200 Magic Damage for large tornadoes) + 10% of target's max HP and applying a 40% Movement Speed Slow for 2 seconds."
+  },
+  {
+   "id": "ability:Ability_PhoenixBoss3:name",
+   "en": "Phoenix Fury"
+  },
+  {
+   "id": "item:Item_PsionicHood:desc",
+   "en": "Whenever you receive damage from an enemy, this item gains 1 charge, up to 50. Reduces incoming Magic Damage by 0.4% per charge. Charges are lost at a pace of 20 per second if you haven't taken damage in the last 1.5 seconds."
+  },
+  {
+   "id": "item:Item_PsionicHood:flavor",
+   "en": "Worn by the most powerful psykers and wizards, who need to concentrate on all difficult rituals and spells while in the middle of combat."
+  },
+  {
+   "id": "item:Item_PsionicHood:name",
+   "en": "Psionic Hood"
+  },
+  {
+   "id": "itemtip:Item_PsionicHood:1.0",
+   "en": "Magic Armor, Stun & Debuff Resistance Modifier\n10 Magic Armor\nGrants cooldown reduction and magic resistance from taking damage."
+  },
+  {
+   "id": "itemtip:Item_PsionicHood:2.2",
+   "en": "+20 Magic Armor"
+  },
+  {
+   "id": "item:Item_Wingbow:desc",
+   "en": "Grants 150 Attack Range and 20% Evasion to ranged heroes.\n\nGrants 75 Attack Range, 35% Evasion, unitwalking, and 25 Movespeed to melee heroes."
+  },
+  {
+   "id": "item:Item_Wingbow:flavor",
+   "en": "Wingbows are the finest bows the Beast Horde ever crafted. Imbued with the blessings of each of the New Gods and pungent with oils and herbal decoctions, these weapons bestow amazing agility to one who wields them, such that his attacks will almost always go true."
+  },
+  {
+   "id": "item:Item_Wingbow:name",
+   "en": "Wingbow"
+  },
+  {
+   "id": "itemtip:Item_Wingbow:1.0",
+   "en": "Grants high agility, Evasion, and a different effect if Melee or Ranged."
+  },
+  {
+   "id": "itemtip:Item_Wingbow:3.2",
+   "en": "+33 Agility"
+  },
+  {
+   "id": "itemtip:Item_Wingbow:3.3",
+   "en": "+20% Evasion"
   }
  ],
- "count": 153,
- "chars": 17968
+ "count": 167,
+ "chars": 17988
 }

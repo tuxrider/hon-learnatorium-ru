@@ -2,68 +2,20 @@
  "batch": 5,
  "segments": [
   {
-   "id": "ability:Ability_Artesia3:desc",
-   "en": "On spellcast, release 0 / 4 Arcane Bolts that seek out random enemy heroes within 800 distance and deal 0 / 15 / 20 / 25 / 30 Magic Damage each.\n\nActivate this ability to switch into Healing Mode. While in Healing Mode, Arcane Missile and Arcane Bolts will heal allies instead of damaging enemies. The cooldown and mana cost of Arcane Missile are also cut in half."
+   "id": "ability:Ability_Devourer4:desc",
+   "en": "Feast on an enemy's flesh for up to 3 seconds, dealing 75 / 125 / 175 Magic Damage per second and Healing you for that amount and stunning them. For each second that Devour is channeled, you temporarily gain increased radius on Decay.\n\nStaff of the Master: grants the Gorge subability, which you can use to swallow enemies whole, disabling them and causes them to lose 55 / 95 / 135 Health per second and healing you for 55 / 95 / 135 Health per second, but you are also Restrained for the duration."
   },
   {
-   "id": "ability:Ability_Artesia3:name",
-   "en": "Arcane Bolts"
+   "id": "ability:Ability_Devourer4:name",
+   "en": "Devour"
   },
   {
-   "id": "ability:Ability_Artesia4:desc",
-   "en": "Summon an Essence Projection for 20 seconds that grants nearby ally heroes 20 / 30 / 40 Health or Mana per second in Healing or Damage Mode, respectively.\n\nIn addition, it will mirror your Arcane Missile casts and gain charges of Arcane Bolts as you do.\n\nThe Projection can be moved on an 8 second cooldown.\n\nStaff of the Master increases cast range to Global, reduces cooldown to 60 seconds, and reduces the relocation cooldown to 4 seconds (+2 seconds if too close to enemy Well)."
+   "id": "hero:devourer:lore",
+   "en": "Consuming and destroying all in its path, the corpulent, putrid Devourer exists only to feed. No pain can match the agony of its hunger, and so it shrugs off all attacks, spreading its rot and disease across the battlefield like doom itself."
   },
   {
-   "id": "ability:Ability_Artesia4:name",
-   "en": "Essence Projection"
-  },
-  {
-   "id": "hero:artesia:lore",
-   "en": "There was once a sorcerer and sorceress, kindreds spirits that would not be separated by mortal means, and so the fates would dictate that the immortal hand of death would grasp for one and leave the other be. Her lover gone, she remains lost in reverie, forever haunted yet blessed with his presence, yearning to reach into the very depths of hell to retrieve his soul."
-  },
-  {
-   "id": "hero:artesia:name",
-   "en": "Artesia"
-  },
-  {
-   "id": "ability:Ability_Myrmidon1:desc",
-   "en": "Create a Weed Field in target direction. After a 1 second delay it will explode and stun for 1 / 1.33 / 1.66 / 2 seconds and deal 125 Magic Damage per second for the duration."
-  },
-  {
-   "id": "ability:Ability_Myrmidon1:name",
-   "en": "Weed Field"
-  },
-  {
-   "id": "ability:Ability_Myrmidon2:desc",
-   "en": "Throw a Magic Carp at every enemy hero at target location, dealing 100 / 150 / 200 / 250 Magic Damage on impact.\n\nIf the target is moving, they are stunned for 1 / 1.5 / 2 / 2.5 seconds as well. Otherwise, the target receives a 40% Movement Speed Slow for 0.6 seconds."
-  },
-  {
-   "id": "ability:Ability_Myrmidon2:name",
-   "en": "Magic Carp"
-  },
-  {
-   "id": "ability:Ability_Myrmidon3:desc",
-   "en": "Charge to target location, pathing around obstacles. Enemies passed through receive -1 / -2 / -3 / -4 Magic Armor for 6 seconds and a 15 / 25 / 35 / 45% Movement Speed Slow for 3 seconds."
-  },
-  {
-   "id": "ability:Ability_Myrmidon3:name",
-   "en": "Wave Form"
-  },
-  {
-   "id": "ability:Ability_Myrmidon4:desc",
-   "en": "Evolve into a terrifying monstrosity for 20 seconds, granting you 150 / 300 / 450 Max Health, 3 / 5 / 7 Magic Armor, reducing your Base Attack Time to 1.6 / 1.5 / 1.4, and becoming melee range with your attacks dealing 125 / 175 / 225 and 70 / 120 / 170 Splash Magic Damage, with 70% of excess attack damage above 125 / 175 / 225 added to them, and apply a 25 / 30 / 35% Movement Speed Slow for 3 seconds.\n\nStaff of the Master Increases Splash and main damage done to 140 / 190 / 240, and increases Magic Armor gain to 4 / 6 / 8. Skill becomes a toggle activation with a 4 second cooldown."
-  },
-  {
-   "id": "ability:Ability_Myrmidon4:name",
-   "en": "Forced Evolution"
-  },
-  {
-   "id": "hero:myrmidon:lore",
-   "en": "Myrmidon's allegiance to the Legion was always tenuous at best; the sharkman's joy in the carnage of combat left many suspicious. It was not until a Legion sorcerer uncovered that Myrmidon was himself a member of a shadowy race of deep-sea daemons that true panic set in, but by then it was too late. A trail of blood and devastation marked Myrmidon's escape to the ranks of the Hellbourne. Now, wielding the destructive might of a tsunami, he wreaks havoc among those who once claimed him as an ally."
-  },
-  {
-   "id": "hero:myrmidon:name",
-   "en": "Myrmidon"
+   "id": "hero:devourer:name",
+   "en": "Devourer"
   },
   {
    "id": "ability:Ability_Vindicator1:desc",
@@ -408,8 +360,72 @@
   {
    "id": "ability:Ability_Gemini3:name",
    "en": "Elemental Force"
+  },
+  {
+   "id": "ability:Ability_Gemini4:desc",
+   "en": "Split into your two essences, Fire and Ice. Each unit inherits your Movement Speed, 6 / 9 / 12 Magic Armor, and have Attributes equal to 100% of yours. Their Health and Mana percentages will equal yours. If either dies, you will perish. Fire and Ice may recombine into Gemini.\n\nStaff of the Master effect: Reduces cooldown to 20 seconds. Also spawns a third elemental entity, Light. Light has its own variants of the first and second abilities of the other elemental entities, can return to Fire & Ice after a channel, and has a scouting-based passive. Light deals 67% less damage if near both Fire and Ice."
+  },
+  {
+   "id": "ability:Ability_Gemini4:name",
+   "en": "Fire and Ice"
+  },
+  {
+   "id": "hero:gemini:lore",
+   "en": "While fire and ice are typically conflicting elements which negate each other, they are harnessed as one in Gemini. A powerful elemental creature bathed in frost and ember, Gemini confuses foes as contradiction incarnate. Few know - and yet fewer understand - Gemini's origins, but it has been rumored that he is actually a fusion of two separate entities."
+  },
+  {
+   "id": "hero:gemini:name",
+   "en": "Gemini"
+  },
+  {
+   "id": "ability:Ability_Gladiator1:desc",
+   "en": "Summon a Pitfall at target location. After a 1.5 second delay, tosses enemy units in the air for 1.5 seconds and applies a 30% Movement Speed Slow for 1 / 2 / 3 / 4 seconds while also dealing 75 / 150 / 225 / 300 Magic Damage.\n\nGrants temporary vision around the Pitfall after triggering."
+  },
+  {
+   "id": "ability:Ability_Gladiator1:name",
+   "en": "Pitfall"
+  },
+  {
+   "id": "ability:Ability_Gladiator2:desc",
+   "en": "Mark a unit for Showdown, returning it to its marked location after 4 seconds if it's an enemy, or 7 seconds if it's an ally. It can be activated again to return the unit earlier. Grants temporary vision around the Showdown mark."
+  },
+  {
+   "id": "ability:Ability_Gladiator2:name",
+   "en": "Showdown"
+  },
+  {
+   "id": "ability:Ability_Gladiator3:desc",
+   "en": "Empower your next attack with 20 / 40 / 60 / 80 Bonus Damage and 100% True Damage Cleave in a 380 / 420 / 460 / 500 AoE.\n\nOnly adds 0.5x Bonus Damage when attacking ally units."
+  },
+  {
+   "id": "ability:Ability_Gladiator3:name",
+   "en": "Flagellation"
+  },
+  {
+   "id": "ability:Ability_Gladiator4:desc",
+   "en": "Summon a Chariot that travels towards target location buffing allies in its path with 10% Movement Speed and -50% incoming damage for 6 seconds. The reduced damage is dealt as HP removal at the end of the buff.\n\nEnemies at the Chariot's final location receive 300 / 450 / 600 Magic Damage and are stunned for 1 second. The Chariot grants vision while in motion & temporary vision after impact.\n\nStaff of the Master: allows ally heroes to hop into the Chariot, increasing the damage by 10% and radius by 75 per ally hero, while no longer taking the delayed damage at the end of the buff."
+  },
+  {
+   "id": "ability:Ability_Gladiator4:name",
+   "en": "Call to Arms"
+  },
+  {
+   "id": "hero:the-gladiator:lore",
+   "en": "Although trial by combat was long ago outlawed in the Legion of Man, on the fringes of civilization there are several who still practice it. When the war between the Legion and the Hellbourne broke out The Gladiator ventured forth in search of worthy opponents, each crack of his mighty whip sounding the death knell for another daemon."
+  },
+  {
+   "id": "hero:the-gladiator:name",
+   "en": "The Gladiator"
+  },
+  {
+   "id": "ability:Ability_Moraxus1:desc",
+   "en": "Shake the ground beneath you, dealing 100 / 150 / 200 / 250 Magic Damage to nearby enemy units and stunning them for 1.75 / 2 / 2.25 / 2.5 seconds."
+  },
+  {
+   "id": "ability:Ability_Moraxus1:name",
+   "en": "Quake"
   }
  ],
- "count": 102,
- "chars": 17468
+ "count": 106,
+ "chars": 17996
 }

@@ -1,6 +1,6 @@
 # Предметы Heroes of Newerth — описания на русском
 
-Предметов с описанием: **196**, служебных (без страницы в обучении): **34**.
+Предметов с описанием: **196**, служебных (без страницы в обучении): **14**.
 
 | Предмет | Цена | В магазине | Файл |
 | --- | --- | --- | --- |
@@ -14,15 +14,15 @@
 | Благословенная сфера (Blessed Orb) | 2 100 | урон · броня · магия · подсобное | [blessed-orb.md](items/blessed-orb.md) |
 | Сапоги пегаса (Pegasus Boots) | 2 000 | ботинки | [pegasus-boots.md](items/pegasus-boots.md) |
 | Камень восстановления (Restoration Stone) | 1 875 | подсобное | [restoration-stone.md](items/restoration-stone.md) |
-| Фантомные сапоги (Phantasmal Treads) | 1 800 |  | [phantasmal-treads.md](items/phantasmal-treads.md) |
+| Фантомные сапоги (Phantasmal Treads) | 1 800 | вне магазина | [phantasmal-treads.md](items/phantasmal-treads.md) |
 | Расселина искажения (Warpcleft) | 1 800 | урон | [warpcleft.md](items/warpcleft.md) |
-| Коронные поножи (Crown Greaves) | 1 750 |  | [crown-greaves.md](items/crown-greaves.md) |
-| Сапоги боевого пара (Warsteam Boots) | 1 650 |  | [warsteam-boots.md](items/warsteam-boots.md) |
+| Коронные поножи (Crown Greaves) | 1 750 | вне магазина | [crown-greaves.md](items/crown-greaves.md) |
+| Сапоги боевого пара (Warsteam Boots) | 1 650 | вне магазина | [warsteam-boots.md](items/warsteam-boots.md) |
 | Боевой молот (Warhammer) | 1 600 | урон | [warhammer.md](items/warhammer.md) |
-| Светящаяся призма (Luminous Prism) | 1 500 |  | [luminous-prism.md](items/luminous-prism.md) |
+| Светящаяся призма (Luminous Prism) | 1 500 | вне магазина | [luminous-prism.md](items/luminous-prism.md) |
 | Латы (Platemail) | 1 400 | броня | [platemail.md](items/platemail.md) |
 | Бессмертная гордость (Immortal Pride) | 1 350 | урон · подсобное | [immortal-pride.md](items/immortal-pride.md) |
-| Вечное зубчатое колесо (Perpetual Cogwheel) | 1 325 |  | [perpetual-cogwheel.md](items/perpetual-cogwheel.md) |
+| Вечное зубчатое колесо (Perpetual Cogwheel) | 1 325 | вне магазина | [perpetual-cogwheel.md](items/perpetual-cogwheel.md) |
 | Поспешность (Post Haste) | 1 300 | ботинки | [post-haste.md](items/post-haste.md) |
 | Усушенная голова (Shrunken Head) | 1 300 | броня · подсобное | [shrunken-head.md](items/shrunken-head.md) |
 | Браслет проворства (Alacrity Band) | 1 200 | урон | [alacrity-band.md](items/alacrity-band.md) |
@@ -42,15 +42,15 @@
 | Ящик-головоломка (Puzzlebox) | 1 000 | подсобное | [puzzlebox.md](items/puzzlebox.md) |
 | Быстрый клинок (Quickblade) | 1 000 | урон · броня | [quickblade.md](items/quickblade.md) |
 | Крушитель щитов (Shieldbreaker) | 1 000 | урон | [shieldbreaker.md](items/shieldbreaker.md) |
-| Змеиный браслет (Snake Bracelet) | 1 000 |  | [snake-bracelet.md](items/snake-bracelet.md) |
+| Змеиный браслет (Snake Bracelet) | 1 000 | вне магазина | [snake-bracelet.md](items/snake-bracelet.md) |
 | Символ ярости (Symbol of Rage) | 1 000 | урон · броня | [symbol-of-rage.md](items/symbol-of-rage.md) |
 | Молот Забвения (Oblivion Hammer) | 975 | урон · броня | [oblivion-hammer.md](items/oblivion-hammer.md) |
 | Маринованный мозг (Pickled Brain) | 950 | магия · подсобное | [pickled-brain.md](items/pickled-brain.md) |
 | Осколки разломов (Riftshards) | 925 | магия | [riftshards.md](items/riftshards.md) |
-| Плащ Адевы (Adeve's Cloak) | 900 |  | [adeves-cloak.md](items/adeves-cloak.md) |
+| Плащ Адевы (Adeve's Cloak) | 900 | вне магазина | [adeves-cloak.md](items/adeves-cloak.md) |
 | Шипованная броня (Barbed Armor) | 900 | броня | [barbed-armor.md](items/barbed-armor.md) |
-| Крик пустыни (Desert Scream) | 900 |  | [desert-scream.md](items/desert-scream.md) |
-| Извергатель пламени (Flame Belcher) | 900 |  | [flame-belcher.md](items/flame-belcher.md) |
+| Крик пустыни (Desert Scream) | 900 | вне магазина | [desert-scream.md](items/desert-scream.md) |
+| Извергатель пламени (Flame Belcher) | 900 | вне магазина | [flame-belcher.md](items/flame-belcher.md) |
 | Шлем жертвы (Helm of the Victim) | 900 | броня | [helm-of-the-victim.md](items/helm-of-the-victim.md) |
 | Голодный дух (Hungry Spirit) | 900 | урон · подсобное | [hungry-spirit.md](items/hungry-spirit.md) |
 | Клинок Нулевого огня (Nullfire Blade) | 860 | урон · подсобное | [nullfire-blade.md](items/nullfire-blade.md) |
@@ -79,7 +79,7 @@
 | Мистические облачения (Mystic Vestments) | 600 | броня | [mystic-vestments.md](items/mystic-vestments.md) |
 | Дух бури (Stormspirit) | 600 | подсобное | [stormspirit.md](items/stormspirit.md) |
 | Ловушка душ (Soultrap) | 585 | подсобное | [soultrap.md](items/soultrap.md) |
-| Кровавый рубин (Blood Ruby) | 550 |  | [blood-ruby.md](items/blood-ruby.md) |
+| Кровавый рубин (Blood Ruby) | 550 | вне магазина | [blood-ruby.md](items/blood-ruby.md) |
 | Большой тотем (Major Totem) | 540 | урон · магия · подсобное · броня | [major-totem.md](items/major-totem.md) |
 | Бездонный череп (Abyssal Skull) | 525 | урон · броня | [abyssal-skull.md](items/abyssal-skull.md) |
 | Осколки заклинаний (Spellshards) | 525 | магия | [spellshards.md](items/spellshards.md) |
@@ -89,16 +89,16 @@
 | Инсанитариус (Insanitarius) | 500 | урон · подсобное | [insanitarius.md](items/insanitarius.md) |
 | Походные сапоги (Marchers) | 500 | ботинки | [marchers.md](items/marchers.md) |
 | Обсидиановый колокол (Obsidian Bell) | 500 | магия | [obsidian-bell.md](items/obsidian-bell.md) |
-| Псионический капюшон (Psionic Hood) | 500 |  | [psionic-hood.md](items/psionic-hood.md) |
+| Псионический капюшон (Psionic Hood) | 500 | вне магазина | [psionic-hood.md](items/psionic-hood.md) |
 | Ударный кинжал (Punchdagger) | 500 | урон | [punchdagger.md](items/punchdagger.md) |
-| Надпись грешника (Sinner's Inscription) | 500 |  | [sinners-inscription.md](items/sinners-inscription.md) |
+| Надпись грешника (Sinner's Inscription) | 500 | вне магазина | [sinners-inscription.md](items/sinners-inscription.md) |
 | Одеяние ученика (Apprentice's Robe) | 450 | урон · магия | [apprentices-robe.md](items/apprentices-robe.md) |
 | Укрепляющий наруч (Bolstering Armband) | 450 | броня | [bolstering-armband.md](items/bolstering-armband.md) |
-| Эфирный самоцвет (Ether Jewel) | 450 |  | [ether-jewel.md](items/ether-jewel.md) |
+| Эфирный самоцвет (Ether Jewel) | 450 | вне магазина | [ether-jewel.md](items/ether-jewel.md) |
 | Быстроногие (Fleetfeet) | 450 | урон · броня | [fleetfeet.md](items/fleetfeet.md) |
 | Цеп инквизитора (Inquisitor's Flail) | 450 | магия · броня · урон | [inquisitors-flail.md](items/inquisitors-flail.md) |
 | Кольчуга (Ringmail) | 450 | броня | [ringmail.md](items/ringmail.md) |
-| Сапоги звездочёта (Starscribe Boots) | 435 |  | [starscribe-boots.md](items/starscribe-boots.md) |
+| Сапоги звездочёта (Starscribe Boots) | 435 | вне магазина | [starscribe-boots.md](items/starscribe-boots.md) |
 | Лекс Талионис (Lex Talionis) | 425 | урон · магия · подсобное | [lex-talionis.md](items/lex-talionis.md) |
 | Жертвенный камень (Sacrificial Stone) | 420 | подсобное | [sacrificial-stone.md](items/sacrificial-stone.md) |
 | Насмешка Сияния (Mock of Brilliance) | 400 | урон | [mock-of-brilliance.md](items/mock-of-brilliance.md) |
@@ -106,7 +106,7 @@
 | Громокоготь (Thunderclaw) | 400 | урон | [thunderclaw.md](items/thunderclaw.md) |
 | Дробитель (Brutalizer) | 350 | урон | [brutalizer.md](items/brutalizer.md) |
 | Рукавица пожирателя (Devourer's Gauntlet) | 350 | урон · подсобное · магия · броня | [devourers-gauntlet.md](items/devourers-gauntlet.md) |
-| Рунический тесак (Runed Cleaver) | 350 |  | [runed-cleaver.md](items/runed-cleaver.md) |
+| Рунический тесак (Runed Cleaver) | 350 | вне магазина | [runed-cleaver.md](items/runed-cleaver.md) |
 | Безделушка восстановления (Trinket of Restoration) | 350 | броня | [trinket-of-restoration.md](items/trinket-of-restoration.md) |
 | Энерджайзер (Energizer) | 335 | подсобное | [energizer.md](items/energizer.md) |
 | Скарабей (Scarab) | 325 | магия · подсобное | [scarab.md](items/scarab.md) |
@@ -114,19 +114,19 @@
 | Парные клинки (Twin Blades) | 325 | урон | [twin-blades.md](items/twin-blades.md) |
 | Пояс жизненной силы (Belt Of Vitality) | 300 | броня | [belt-of-vitality.md](items/belt-of-vitality.md) |
 | Щит пятерых (Shield of the Five) | 300 | броня | [shield-of-the-five.md](items/shield-of-the-five.md) |
-| Ядовитые когти (Toxin Claws) | 270 |  | [toxin-claws.md](items/toxin-claws.md) |
+| Ядовитые когти (Toxin Claws) | 270 | вне магазина | [toxin-claws.md](items/toxin-claws.md) |
 | Латунный кастет Мэдфреда (Madfred's Brass Knuckles) | 260 | урон · подсобное · броня | [madfreds-brass-knuckles.md](items/madfreds-brass-knuckles.md) |
 | Фальшивый лук (Faux Bow) | 250 | урон | [faux-bow.md](items/faux-bow.md) |
-| Штормовое копьё (Storm Lance) | 250 |  | [storm-lance.md](items/storm-lance.md) |
+| Штормовое копьё (Storm Lance) | 250 | вне магазина | [storm-lance.md](items/storm-lance.md) |
 | Источник энергии (Power Supply) | 240 | подсобное | [power-supply.md](items/power-supply.md) |
 | Железный баклер (Iron Buckler) | 225 | броня | [iron-buckler.md](items/iron-buckler.md) |
 | Адский цветок (Hellflower) | 200 | магия · урон · подсобное | [hellflower.md](items/hellflower.md) |
-| Камень Иойн (Ioyn Stone) | 200 |  | [ioyn-stone.md](items/ioyn-stone.md) |
+| Камень Иойн (Ioyn Stone) | 200 | вне магазина | [ioyn-stone.md](items/ioyn-stone.md) |
 | Батарея маны (Mana Battery) | 200 | броня · подсобное | [mana-battery.md](items/mana-battery.md) |
-| Кристалл Нихил (Nihil Crystal) | 200 |  | [nihil-crystal.md](items/nihil-crystal.md) |
+| Кристалл Нихил (Nihil Crystal) | 200 | вне магазина | [nihil-crystal.md](items/nihil-crystal.md) |
 | Скороходы (Striders) | 200 | ботинки | [striders.md](items/striders.md) |
-| Фолиант стихий (Tome of Elements) | 200 |  | [tome-of-elements.md](items/tome-of-elements.md) |
-| Свисток ветра (Wind Whistle) | 200 |  | [wind-whistle.md](items/wind-whistle.md) |
+| Фолиант стихий (Tome of Elements) | 200 | вне магазина | [tome-of-elements.md](items/tome-of-elements.md) |
+| Свисток ветра (Wind Whistle) | 200 | вне магазина | [wind-whistle.md](items/wind-whistle.md) |
 | Укреплённый наруч (Fortified Bracer) | 185 | урон · магия · броня | [fortified-bracer.md](items/fortified-bracer.md) |
 | Амулет Изгнания (Amulet of Exile) | 165 | урон · броня · подсобное · магия | [amulet-of-exile.md](items/amulet-of-exile.md) |
 | Корона самозванца (Pretender's Crown) | 165 | урон · подсобное · броня · магия | [pretenders-crown.md](items/pretenders-crown.md) |
@@ -137,66 +137,66 @@
 | Топор лесоруба (Logger's Hatchet) | 150 | урон | [loggers-hatchet.md](items/loggers-hatchet.md) |
 | Знак новичка (Mark of the Novice) | 150 | магия · подсобное | [mark-of-the-novice.md](items/mark-of-the-novice.md) |
 | Освежающий амулет (Refreshing Ornament) | 150 | подсобное | [refreshing-ornament.md](items/refreshing-ornament.md) |
-| Теневой туман (Shadow Mist) | 150 |  | [shadow-mist.md](items/shadow-mist.md) |
-| Раскол заклинаний (Spell Sunder) | 150 |  | [spell-sunder.md](items/spell-sunder.md) |
+| Теневой туман (Shadow Mist) | 150 | вне магазина | [shadow-mist.md](items/shadow-mist.md) |
+| Раскол заклинаний (Spell Sunder) | 150 | вне магазина | [spell-sunder.md](items/spell-sunder.md) |
 | Доспех Ледяного поля (Frostfield Plate) | 135 | броня · подсобное | [frostfield-plate.md](items/frostfield-plate.md) |
 | Шипастая бола (Spiked Bola) | 110 | подсобное | [spiked-bola.md](items/spiked-bola.md) |
 | Пыль Откровения (Dust of Revelation) | 100 | расходник | [dust-of-revelation.md](items/dust-of-revelation.md) |
 | Зелье здоровья (Health Potion) | 100 | расходник | [health-potion.md](items/health-potion.md) |
-| Нефритовый шпиль (Jade Spire) | 100 |  | [jade-spire.md](items/jade-spire.md) |
+| Нефритовый шпиль (Jade Spire) | 100 | вне магазина | [jade-spire.md](items/jade-spire.md) |
 | Камни Порчи (Blight Stones) | 75 | расходник | [blight-stones.md](items/blight-stones.md) |
 | Золотое яблоко (Golden Apple) | 75 | расходник | [golden-apple.md](items/golden-apple.md) |
 | Лунная слеза (Lunar Tear) | 75 | расходник | [lunar-tear.md](items/lunar-tear.md) |
 | Мудрость Нома (Nome's Wisdom) | 75 | броня · подсобное | [nomes-wisdom.md](items/nomes-wisdom.md) |
 | Скрытая гниль (Veiled Rot) | 75 | расходник | [veiled-rot.md](items/veiled-rot.md) |
 | Малый тотем (Minor Totem) | 50 | урон · магия · подсобное · броня | [minor-totem.md](items/minor-totem.md) |
-| Договор Офелии (Ophelia's Pact) | 50 |  | [ophelias-pact.md](items/ophelias-pact.md) |
+| Договор Офелии (Ophelia's Pact) | 50 | вне магазина | [ophelias-pact.md](items/ophelias-pact.md) |
 | Вард откровения (Ward of Revelation) | 50 | расходник | [ward-of-revelation.md](items/ward-of-revelation.md) |
 | Зелье маны (Mana Potion) | 45 | расходник | [mana-potion.md](items/mana-potion.md) |
-| Защитный талисман (Protective Talisman) | 25 |  | [protective-talisman.md](items/protective-talisman.md) |
-| Бездонный цветок (Abyssal Flower) | 0 |  | [abyssal-flower.md](items/abyssal-flower.md) |
-| Аркана (Arcana) | 0 | магия | [arcana.md](items/arcana.md) |
-| Кровавая Чаша (Blood Chalice) | 0 | магия · подсобное | [blood-chalice.md](items/blood-chalice.md) |
-| Brimstone Plate (Brimstone Plate) | 0 |  | [brimstone-plate-tier-ii.md](items/brimstone-plate-tier-ii.md) |
-| Burning Temper (Burning Temper) | 0 |  | [burning-temper-tier-iv.md](items/burning-temper-tier-iv.md) |
-| Chaosbrand (Chaosbrand) | 0 |  | [chaosbrand-tier-iv.md](items/chaosbrand-tier-iv.md) |
-| Crimson Guard (Crimson Guard) | 0 |  | [crimson-guard-tier-iii.md](items/crimson-guard-tier-iii.md) |
-| Несущий рассвет (Dawnbringer) | 0 | урон · магия | [dawnbringer.md](items/dawnbringer.md) |
-| Несущий гибель (Doom Bringer) | 0 | урон | [doom-bringer.md](items/doom-bringer.md) |
-| Emberstone Bracers (Emberstone Bracers) | 0 |  | [emberstone-bracers-tier-ii.md](items/emberstone-bracers-tier-ii.md) |
-| Flamekeeper's Oath (Flamekeeper's Oath) | 0 |  | [flamekeepers-oath-tier-ii.md](items/flamekeepers-oath-tier-ii.md) |
-| Fluffy's Fleeting Feather (Fluffy's Fleeting Feather) | 0 |  | [fluffys-fleeting-feather-tier-i.md](items/fluffys-fleeting-feather-tier-i.md) |
-| Fluffy's Fletching Arrows (Fluffy's Fletching Arrows) | 0 |  | [fluffys-fletching-arrows-tier-iii.md](items/fluffys-fletching-arrows-tier-iii.md) |
-| Морозный ожог (Frostburn) | 0 | урон | [frostburn.md](items/frostburn.md) |
-| Ледяной свет (Frozen Light) | 0 | урон · магия | [frozen-light.md](items/frozen-light.md) |
-| Гэндзюро (Genjuro) | 0 | урон | [genjuro.md](items/genjuro.md) |
-| Призрачные сапоги (Ghost Marchers) | 0 | ботинки | [ghost-marchers.md](items/ghost-marchers.md) |
-| Golden Reach (Golden Reach) | 0 |  | [golden-reach-tier-i.md](items/golden-reach-tier-i.md) |
-| Гримуар Силы (Grimoire of Power) | 0 | магия · подсобное | [grimoire-of-power.md](items/grimoire-of-power.md) |
-| Heart of Fire (Heart of Fire) | 0 |  | [heart-of-fire-tier-i.md](items/heart-of-fire-tier-i.md) |
-| Шлем Чёрного легиона (Helm of the Black Legion) | 0 | броня | [helm-of-the-black-legion.md](items/helm-of-the-black-legion.md) |
-| Helm of the Firelands (Helm of the Firelands) | 0 |  | [helm-of-the-firelands-tier-iv.md](items/helm-of-the-firelands-tier-iv.md) |
-| Holy Hand Grenade (Holy Hand Grenade) | 0 |  | [holy-hand-grenade-tier-iii.md](items/holy-hand-grenade-tier-iii.md) |
-| Икона богини (Icon of the Goddess) | 0 | урон · броня · магия | [icon-of-the-goddess.md](items/icon-of-the-goddess.md) |
-| Железный щит (Iron Shield) | 0 | броня · подсобное | [iron-shield.md](items/iron-shield.md) |
-| Посох-овца Кулдры (Kuldra's Sheepstick) | 0 | подсобное | [kuldras-sheepstick.md](items/kuldras-sheepstick.md) |
-| Laguna Orb (Laguna Orb) | 0 |  | [laguna-orb-tier-iii.md](items/laguna-orb-tier-iii.md) |
-| Last Wail (Last Wail) | 0 |  | [last-wail-tier-ii.md](items/last-wail-tier-ii.md) |
-| Magma Gauntlet (Magma Gauntlet) | 0 |  | [magma-gauntlet-tier-iii.md](items/magma-gauntlet-tier-iii.md) |
-| Obsidian Spear (Obsidian Spear) | 0 |  | [obsidian-spear-tier-ii.md](items/obsidian-spear-tier-ii.md) |
-| Phoenix's Talon (Phoenix's Talon) | 0 |  | [phoenixs-talon-tier-iv.md](items/phoenixs-talon-tier-iv.md) |
-| Phoenix's Veil (Phoenix's Veil) | 0 |  | [phoenixs-veil-tier-i.md](items/phoenixs-veil-tier-i.md) |
-| Латные поножи (Plated Greaves) | 0 | ботинки · броня | [plated-greaves.md](items/plated-greaves.md) |
-| Кольцо Чародейства (Ring of Sorcery) | 0 | подсобное | [ring-of-sorcery.md](items/ring-of-sorcery.md) |
-| Кольцо наставника (Ring of the Teacher) | 0 | подсобное · броня | [ring-of-the-teacher.md](items/ring-of-the-teacher.md) |
-| Обжигающий свет (Searing Light) | 0 | урон · магия | [searing-light.md](items/searing-light.md) |
-| Головной убор шамана (Shaman's Headdress) | 0 | броня | [shamans-headdress.md](items/shamans-headdress.md) |
-| Shield of Honor (Shield of Honor) | 0 |  | [shield-of-honor-tier-i.md](items/shield-of-honor-tier-i.md) |
-| Колдовские сапоги (Sorcery Boots) | 0 | ботинки · подсобное | [sorcery-boots.md](items/sorcery-boots.md) |
-| Посох мастера (Staff of the Master) | 0 | урон · магия | [staff-of-the-master.md](items/staff-of-the-master.md) |
-| Паровые сапоги (Steamboots) | 0 | ботинки | [steamboots.md](items/steamboots.md) |
-| Питатель (Sustainer) | 0 | броня | [sustainer.md](items/sustainer.md) |
-| Twin Tiki Mask (Twin Tiki Mask) | 0 |  | [twin-tiki-mask-tier-iv.md](items/twin-tiki-mask-tier-iv.md) |
-| Вард обзора (Ward of Sight) | 0 | расходник | [ward-of-sight.md](items/ward-of-sight.md) |
-| Шепчущий шлем (Whispering Helm) | 0 | урон · броня | [whispering-helm.md](items/whispering-helm.md) |
-| Крылатый лук (Wingbow) | 0 | урон | [wingbow.md](items/wingbow.md) |
+| Защитный талисман (Protective Talisman) | 25 | вне магазина | [protective-talisman.md](items/protective-talisman.md) |
+| Бездонный цветок (Abyssal Flower) | 3 150 | вне магазина | [abyssal-flower.md](items/abyssal-flower.md) |
+| Аркана (Arcana) | 1 575 | магия | [arcana.md](items/arcana.md) |
+| Кровавая Чаша (Blood Chalice) | 625 | магия · подсобное | [blood-chalice.md](items/blood-chalice.md) |
+| Серная пластина II (Brimstone Plate II) | — | вне магазина | [brimstone-plate-tier-ii.md](items/brimstone-plate-tier-ii.md) |
+| Пылающий нрав IV (Burning Temper IV) | — | вне магазина | [burning-temper-tier-iv.md](items/burning-temper-tier-iv.md) |
+| Клинок хаоса IV (Chaosbrand IV) | — | вне магазина | [chaosbrand-tier-iv.md](items/chaosbrand-tier-iv.md) |
+| Багровый страж III (Crimson Guard III) | — | вне магазина | [crimson-guard-tier-iii.md](items/crimson-guard-tier-iii.md) |
+| Несущий рассвет (Dawnbringer) | 6 600 | урон · магия | [dawnbringer.md](items/dawnbringer.md) |
+| Несущий гибель (Doom Bringer) | 5 600 | урон | [doom-bringer.md](items/doom-bringer.md) |
+| Наручи Углекамня II (Emberstone Bracers II) | — | вне магазина | [emberstone-bracers-tier-ii.md](items/emberstone-bracers-tier-ii.md) |
+| Клятва хранителя пламени II (Flamekeeper's Oath II) | — | вне магазина | [flamekeepers-oath-tier-ii.md](items/flamekeepers-oath-tier-ii.md) |
+| Мимолётное перо Пушистика I (Fluffy's Fleeting Feather I) | — | вне магазина | [fluffys-fleeting-feather-tier-i.md](items/fluffys-fleeting-feather-tier-i.md) |
+| Оперённые стрелы Пушистика III (Fluffy's Fletching Arrows III) | — | вне магазина | [fluffys-fletching-arrows-tier-iii.md](items/fluffys-fletching-arrows-tier-iii.md) |
+| Морозный ожог (Frostburn) | 4 400 | урон | [frostburn.md](items/frostburn.md) |
+| Ледяной свет (Frozen Light) | 4 400 | урон · магия | [frozen-light.md](items/frozen-light.md) |
+| Гэндзюро (Genjuro) | 6 200 | урон | [genjuro.md](items/genjuro.md) |
+| Призрачные сапоги (Ghost Marchers) | 1 500 | ботинки | [ghost-marchers.md](items/ghost-marchers.md) |
+| Золотая досягаемость I (Golden Reach I) | — | вне магазина | [golden-reach-tier-i.md](items/golden-reach-tier-i.md) |
+| Гримуар Силы (Grimoire of Power) | 5 400 | магия · подсобное | [grimoire-of-power.md](items/grimoire-of-power.md) |
+| Сердце огня I (Heart of Fire I) | — | вне магазина | [heart-of-fire-tier-i.md](items/heart-of-fire-tier-i.md) |
+| Шлем Чёрного легиона (Helm of the Black Legion) | 2 175 | броня | [helm-of-the-black-legion.md](items/helm-of-the-black-legion.md) |
+| Шлем Огненных земель IV (Helm of the Firelands IV) | — | вне магазина | [helm-of-the-firelands-tier-iv.md](items/helm-of-the-firelands-tier-iv.md) |
+| Святая ручная граната III (Holy Hand Grenade III) | — | вне магазина | [holy-hand-grenade-tier-iii.md](items/holy-hand-grenade-tier-iii.md) |
+| Икона богини (Icon of the Goddess) | 3 250 | урон · броня · магия | [icon-of-the-goddess.md](items/icon-of-the-goddess.md) |
+| Железный щит (Iron Shield) | 525 | броня · подсобное | [iron-shield.md](items/iron-shield.md) |
+| Посох-овца Кулдры (Kuldra's Sheepstick) | 5 425 | подсобное | [kuldras-sheepstick.md](items/kuldras-sheepstick.md) |
+| Сфера Лагуны III (Laguna Orb III) | — | вне магазина | [laguna-orb-tier-iii.md](items/laguna-orb-tier-iii.md) |
+| Последний вопль II (Last Wail II) | — | вне магазина | [last-wail-tier-ii.md](items/last-wail-tier-ii.md) |
+| Магмовая рукавица III (Magma Gauntlet III) | — | вне магазина | [magma-gauntlet-tier-iii.md](items/magma-gauntlet-tier-iii.md) |
+| Обсидиановое копьё II (Obsidian Spear II) | — | вне магазина | [obsidian-spear-tier-ii.md](items/obsidian-spear-tier-ii.md) |
+| Коготь феникса IV (Phoenix's Talon IV) | — | вне магазина | [phoenixs-talon-tier-iv.md](items/phoenixs-talon-tier-iv.md) |
+| Вуаль феникса I (Phoenix's Veil I) | — | вне магазина | [phoenixs-veil-tier-i.md](items/phoenixs-veil-tier-i.md) |
+| Латные поножи (Plated Greaves) | 1 450 | ботинки · броня | [plated-greaves.md](items/plated-greaves.md) |
+| Кольцо Чародейства (Ring of Sorcery) | 1 430 | подсобное | [ring-of-sorcery.md](items/ring-of-sorcery.md) |
+| Кольцо наставника (Ring of the Teacher) | 475 | подсобное · броня | [ring-of-the-teacher.md](items/ring-of-the-teacher.md) |
+| Обжигающий свет (Searing Light) | 4 400 | урон · магия | [searing-light.md](items/searing-light.md) |
+| Головной убор шамана (Shaman's Headdress) | 2 150 | броня | [shamans-headdress.md](items/shamans-headdress.md) |
+| Щит чести I (Shield of Honor I) | — | вне магазина | [shield-of-honor-tier-i.md](items/shield-of-honor-tier-i.md) |
+| Колдовские сапоги (Sorcery Boots) | 1 930 | ботинки · подсобное | [sorcery-boots.md](items/sorcery-boots.md) |
+| Посох мастера (Staff of the Master) | 4 200 | урон · магия | [staff-of-the-master.md](items/staff-of-the-master.md) |
+| Паровые сапоги (Steamboots) | 1 450 | ботинки | [steamboots.md](items/steamboots.md) |
+| Питатель (Sustainer) | 1 700 | броня | [sustainer.md](items/sustainer.md) |
+| Парная маска тики IV (Twin Tiki Mask IV) | — | вне магазина | [twin-tiki-mask-tier-iv.md](items/twin-tiki-mask-tier-iv.md) |
+| Вард обзора (Ward of Sight) | — | расходник | [ward-of-sight.md](items/ward-of-sight.md) |
+| Шепчущий шлем (Whispering Helm) | 1 800 | урон · броня | [whispering-helm.md](items/whispering-helm.md) |
+| Крылатый лук (Wingbow) | 5 900 | урон | [wingbow.md](items/wingbow.md) |

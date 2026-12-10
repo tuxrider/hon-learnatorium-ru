@@ -2,123 +2,15 @@
  "batch": 15,
  "segments": [
   {
-   "id": "itemtip:Item_SandScepter:1775",
-   "en": "Ally target (or self): dispels debuffs and grants +40% Movement Speed for 1.5 seconds.\n\nEnemy target: dispels buffs and Immobilizes for 1.5 seconds. Target is also Revealed and Sighted."
-  },
-  {
-   "id": "item:Item_NihilCrystal:desc",
-   "en": "Upon taking an instance of a 60+ Spell Damage from an enemy, regenerate 40 Health and 20 Mana over 10 seconds."
-  },
-  {
-   "id": "item:Item_NihilCrystal:flavor",
-   "en": "A crystal that seemingly resists spell damage."
-  },
-  {
-   "id": "item:Item_NihilCrystal:name",
-   "en": "Nihil Crystal"
-  },
-  {
-   "id": "itemtip:Item_NihilCrystal:1648",
-   "en": "Sustain upon taking Spell Damage.\n+0.5 Mana Regeneration"
-  },
-  {
-   "id": "item:Item_Glowstone:flavor",
-   "en": "The product of a failed attempt to control and stabilize its energies, a Glowstone gives greater Health and magical power to anyone who holds one. &quot;May all failures be so fruitful,&quot; as the alchemist says."
-  },
-  {
-   "id": "item:Item_Glowstone:name",
-   "en": "Glowstone"
-  },
-  {
-   "id": "item:Item_BolsteringArmband:flavor",
-   "en": "Bestowed by King Maliken--before he was corrupted--to his most trusted captains, Bolstering Armbands bestow strength to any who wears them, and a confidence in the righteousness of one's cause."
-  },
-  {
-   "id": "item:Item_BolsteringArmband:name",
-   "en": "Bolstering Armband"
-  },
-  {
-   "id": "itemtip:Item_BolsteringArmband:1245",
-   "en": "+6 Strength"
-  },
-  {
-   "id": "item:Item_Ringmail:flavor",
-   "en": "Ringmail was for years the standard armor issued to soldiers in the Legion of Man. So much of it abounds in Newerth that it can be found in sizes large enough to accommodate even massive beasts and daemons."
-  },
-  {
-   "id": "item:Item_Ringmail:name",
-   "en": "Ringmail"
-  },
-  {
-   "id": "itemtip:Item_Ringmail:1761",
-   "en": "+4 Armor"
-  },
-  {
-   "id": "item:Item_Punchdagger:flavor",
-   "en": "An old mercenary saying warns that one can bring a Punchdagger to a bar, but not to a battlefield. Though they inflict more damage than bare fists, they are hardly the most dangerous of weapons."
-  },
-  {
-   "id": "item:Item_Punchdagger:name",
-   "en": "Punchdagger"
-  },
-  {
-   "id": "itemtip:Item_Punchdagger:1731",
-   "en": "+9 Attack Damage"
-  },
-  {
-   "id": "item:Item_Slayer:flavor",
-   "en": "These double-bladed Axes favored by Hellbourne warriors have been given the common name Charred, an ugly old word for an ugly old weapon. All the same, Slayers are quite powerful and can make short work of an enemy."
-  },
-  {
-   "id": "item:Item_Slayer:name",
-   "en": "Slayer"
-  },
-  {
-   "id": "item:Item_HarkonsBlade:desc",
-   "en": "While active: changes Attack Damage type to Magic at the cost of 50 mana per attack. Attacks also apply Harkon's Blade to the target for 5 seconds."
-  },
-  {
-   "id": "item:Item_HarkonsBlade:flavor",
-   "en": "When active, transforms your attacks into Magic Damage."
-  },
-  {
-   "id": "item:Item_HarkonsBlade:name",
-   "en": "Harkon's Blade"
-  },
-  {
-   "id": "item:Item_Lifetube:flavor",
-   "en": "A specialized device for restoring the Health of its host, the Lifetube accelerates its wearer's metabolic processes, drastically increasing the rate at which one's wounds close and bones mend."
-  },
-  {
-   "id": "item:Item_Lifetube:name",
-   "en": "Lifetube"
-  },
-  {
-   "id": "itemtip:Item_Lifetube:1579",
-   "en": "+4.5 Health/s"
-  },
-  {
-   "id": "item:Item_GoldenApple:desc",
-   "en": "Consumable."
-  },
-  {
-   "id": "item:Item_GoldenApple:flavor",
-   "en": "A perfectly preserved golden apple from ancient times."
-  },
-  {
-   "id": "item:Item_GoldenApple:name",
-   "en": "Golden Apple"
-  },
-  {
-   "id": "itemtip:Item_GoldenApple:1455",
+   "id": "itemtip:Item_GoldenApple:1.0",
    "en": "On use, instantly heals 75 Health.\n+1.5 Attack Damage\nNon-stackable & non-shareable"
   },
   {
-   "id": "itemtip:Item_GoldenApple:1456",
+   "id": "itemtip:Item_GoldenApple:2.0",
    "en": "Instantly heals 75 Health to self."
   },
   {
-   "id": "itemtip:Item_GoldenApple:1457",
+   "id": "itemtip:Item_GoldenApple:3.0",
    "en": "+1.5 Attack Damage"
   },
   {
@@ -128,6 +20,42 @@
   {
    "id": "item:Item_ApprenticesRobe:name",
    "en": "Apprentice's Robe"
+  },
+  {
+   "id": "item:Item_TwinTikiMask:name",
+   "en": "Twin Tiki Mask"
+  },
+  {
+   "id": "itemtip:Item_TwinTikiMask:0.1",
+   "en": "When toggled off: Deal and take 15% less damage from all sources (10% for ranged heroes).\n\nWhen toggled on: Deal and take 15% more damage from all sources (10% for ranged heroes)."
+  },
+  {
+   "id": "itemtip:Item_TwinTikiMask:2.4",
+   "en": "+450 Max Mana"
+  },
+  {
+   "id": "item:Item_HelmOfTheFirelands:name",
+   "en": "Helm of the Firelands"
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheFirelands:0.1",
+   "en": "Every 5th attack spawns an illusion for 5 seconds. The illusion deals 35% damage, receives 300% damage and cannot proc this item."
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheFirelands:1.0",
+   "en": "+45 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheFirelands:1.1",
+   "en": "+15 Strength"
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheFirelands:1.2",
+   "en": "+50 Agility"
+  },
+  {
+   "id": "itemtip:Item_HelmOfTheFirelands:1.3",
+   "en": "+15 Intelligence"
   },
   {
    "id": "item:Item_Steamstaff:flavor",
@@ -144,6 +72,26 @@
   {
    "id": "item:Item_ShamansHeaddress:name",
    "en": "Shaman's Headdress"
+  },
+  {
+   "id": "item:Item_LagunaOrb:name",
+   "en": "Laguna Orb"
+  },
+  {
+   "id": "itemtip:Item_LagunaOrb:0.1",
+   "en": "Every 6th attack deals an extra 100 True Damage, removes all buffs and reduces the targetâs Movement Speed by 100% tapering over 1 second."
+  },
+  {
+   "id": "itemtip:Item_LagunaOrb:1.0",
+   "en": "+45 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_LagunaOrb:1.1",
+   "en": "+55 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_LagunaOrb:1.2",
+   "en": "+12% Lifesteal"
   },
   {
    "id": "item:Item_Manatube:flavor",
@@ -166,16 +114,28 @@
    "en": "Faux Bow"
   },
   {
-   "id": "itemtip:Item_FauxBow:1372",
+   "id": "itemtip:Item_FauxBow:1.0",
    "en": "Grants Agility and AS. Grants ranged heroes Attack Range."
   },
   {
-   "id": "itemtip:Item_FauxBow:1373",
+   "id": "itemtip:Item_FauxBow:2.0",
    "en": "+4 Attack Damage"
   },
   {
-   "id": "itemtip:Item_FauxBow:1374",
+   "id": "itemtip:Item_FauxBow:2.2",
    "en": "+6 Agility"
+  },
+  {
+   "id": "item:Item_PhoenixVeil:name",
+   "en": "Phoenix's Veil"
+  },
+  {
+   "id": "itemtip:Item_PhoenixVeil:0.1",
+   "en": "Store 12% of damage received, up to 360 damage can be stored this way."
+  },
+  {
+   "id": "itemtip:Item_PhoenixVeil:1.0",
+   "en": "Deal Magic Damage equal to 90 + damage stored to all enemies within 600 units. All stored damage is lost."
   },
   {
    "id": "item:Item_Warhammer:flavor",
@@ -210,6 +170,34 @@
    "en": "Null Stone (Kongor)"
   },
   {
+   "id": "item:Item_LastWail:name",
+   "en": "Last Wail"
+  },
+  {
+   "id": "itemtip:Item_LastWail:0.1",
+   "en": "If killed by an enemy hero, blast them by dealing True Damage equal to 250+10% of their Max Health. If this effect kills, you revive with 250+10% Health."
+  },
+  {
+   "id": "itemtip:Item_LastWail:2.3",
+   "en": "+20% Slow Resistance"
+  },
+  {
+   "id": "item:Item_FluffyFletchingArrows:name",
+   "en": "Fluffy's Fletching Arrows"
+  },
+  {
+   "id": "itemtip:Item_FluffyFletchingArrows:1.0",
+   "en": "+100 Attack Range\n\nActivate to gain +500/250 Attack Range for 4 seconds while losing 50% Movement Speed for that duration."
+  },
+  {
+   "id": "itemtip:Item_FluffyFletchingArrows:2.0",
+   "en": "+40 Attack Damage"
+  },
+  {
+   "id": "itemtip:Item_FluffyFletchingArrows:2.1",
+   "en": "+100 Attack Range"
+  },
+  {
    "id": "item:Item_CorruptedSword:flavor",
    "en": "Can be consumed to permanently gain damage."
   },
@@ -218,12 +206,24 @@
    "en": "Corrupted Sword"
   },
   {
-   "id": "itemtip:Item_CorruptedSword:1288",
+   "id": "itemtip:Item_CorruptedSword:1.0",
    "en": "Double-activate (or target self) to consume this item and permanently gain 35 damage. This effect stacks."
   },
   {
-   "id": "itemtip:Item_CorruptedSword:1289",
+   "id": "itemtip:Item_CorruptedSword:2.0",
    "en": "+70 Attack Damage"
+  },
+  {
+   "id": "item:Item_PhoenixTalon:name",
+   "en": "Phoenix's Talon"
+  },
+  {
+   "id": "itemtip:Item_PhoenixTalon:1.0",
+   "en": "Teleport to target location, enemies within 1000 radius take 20% more damage from sources you control. After 4 seconds, return to the casting point."
+  },
+  {
+   "id": "itemtip:Item_PhoenixTalon:2.1",
+   "en": "+100 Cast Speed"
   },
   {
    "id": "item:Item_Phoenix_ItemToken:desc",
@@ -246,7 +246,7 @@
    "en": "Obsidian Bell"
   },
   {
-   "id": "itemtip:Item_ObsidianBell:1671",
+   "id": "itemtip:Item_ObsidianBell:2.2",
    "en": "+0 Magic Armor"
   },
   {
@@ -258,7 +258,7 @@
    "en": "Broadsword"
   },
   {
-   "id": "itemtip:Item_Broadsword:1264",
+   "id": "itemtip:Item_Broadsword:0.0",
    "en": "+18 Attack Damage"
   },
   {
@@ -274,11 +274,11 @@
    "en": "Hypercrown"
   },
   {
-   "id": "itemtip:Item_Hypercrown:1513",
+   "id": "itemtip:Item_Hypercrown:2.0",
    "en": "Applies Charged Up to target ally hero for 20 seconds."
   },
   {
-   "id": "itemtip:Item_Hypercrown:1514",
+   "id": "itemtip:Item_Hypercrown:3.0",
    "en": "+100 Attack Speed"
   },
   {
@@ -294,7 +294,7 @@
    "en": "Belt Of Vitality"
   },
   {
-   "id": "itemtip:Item_BeltOfVitality:1226",
+   "id": "itemtip:Item_BeltOfVitality:2.0",
    "en": "+3 Health/s"
   },
   {
@@ -306,7 +306,7 @@
    "en": "Beastheart"
   },
   {
-   "id": "itemtip:Item_Beastheart:1216",
+   "id": "itemtip:Item_Beastheart:0.0",
    "en": "+230 Max Health"
   },
   {
@@ -314,20 +314,32 @@
    "en": "Hellflower"
   },
   {
-   "id": "itemtip:Item_Hellflower:1484",
+   "id": "itemtip:Item_Hellflower:0.0",
    "en": "Cast to Silence, Perplex & increase Damage Dealt against an enemy"
   },
   {
-   "id": "itemtip:Item_Hellflower:1485",
+   "id": "itemtip:Item_Hellflower:1.0",
    "en": "Applies Hellflower to target for 5 seconds."
   },
   {
-   "id": "itemtip:Item_Hellflower:1486",
+   "id": "itemtip:Item_Hellflower:2.1",
    "en": "+35 Attack Speed"
   },
   {
-   "id": "itemtip:Item_Hellflower:1487",
+   "id": "itemtip:Item_Hellflower:2.3",
    "en": "+100% Mana Regeneration"
+  },
+  {
+   "id": "item:Item_GoldenReach:name",
+   "en": "Golden Reach"
+  },
+  {
+   "id": "itemtip:Item_GoldenReach:0.1",
+   "en": "Taking damage from any source removes the Movement Speed bonus for 5 seconds.\n\nGain an extra 5 gold when killing an enemy unit."
+  },
+  {
+   "id": "itemtip:Item_GoldenReach:2.0",
+   "en": "+20 Attack Damage"
   },
   {
    "id": "item:Item_Halberd:flavor",
@@ -350,11 +362,11 @@
    "en": "Wind Whistle"
   },
   {
-   "id": "itemtip:Item_WindWhistle:1942",
+   "id": "itemtip:Item_WindWhistle:1.0",
    "en": "15 Movement Speed"
   },
   {
-   "id": "itemtip:Item_WindWhistle:1943",
+   "id": "itemtip:Item_WindWhistle:2.0",
    "en": "+15 Movement Speed"
   },
   {
@@ -374,7 +386,7 @@
    "en": "Power Supply"
   },
   {
-   "id": "itemtip:Item_PowerSupply:1714",
+   "id": "itemtip:Item_PowerSupply:2.0",
    "en": "Restores 10 Health and 15 Mana per charge. Maximum of 15 charges."
   },
   {
@@ -402,16 +414,36 @@
    "en": "Barbed Armor"
   },
   {
-   "id": "itemtip:Item_BarbedArmor:1206",
+   "id": "itemtip:Item_BarbedArmor:1.0",
    "en": "Applies Barbed to self for 4 seconds."
   },
   {
-   "id": "itemtip:Item_BarbedArmor:1207",
+   "id": "itemtip:Item_BarbedArmor:2.0",
    "en": "+15 Attack Damage"
   },
   {
-   "id": "itemtip:Item_BarbedArmor:1208",
+   "id": "itemtip:Item_BarbedArmor:2.1",
    "en": "+12 Strength"
+  },
+  {
+   "id": "item:Item_FluffyFleetingFeather:name",
+   "en": "Fluffy's Fleeting Feather"
+  },
+  {
+   "id": "itemtip:Item_FluffyFleetingFeather:1.0",
+   "en": "Teleport to target ally, granting them and yourself 10% Movement Speed for 2 seconds."
+  },
+  {
+   "id": "itemtip:Item_FluffyFleetingFeather:2.0",
+   "en": "+30 Movement Speed"
+  },
+  {
+   "id": "item:Item_ShieldOfHonor:name",
+   "en": "Shield of Honor"
+  },
+  {
+   "id": "itemtip:Item_ShieldOfHonor:0.1",
+   "en": "When Attacked, gain a bonus of 3 Attack Damage & Attack Speed for 5 seconds. This effect stacks up to 10 times."
   },
   {
    "id": "item:Item_SorceryBoots:flavor",
@@ -422,7 +454,7 @@
    "en": "Sorcery Boots"
   },
   {
-   "id": "itemtip:Item_SorceryBoots:1819",
+   "id": "itemtip:Item_SorceryBoots:2.0",
    "en": "Replenishes 160 Mana to self and allies in radius."
   },
   {
@@ -438,7 +470,7 @@
    "en": "Temporal Beads"
   },
   {
-   "id": "itemtip:Item_TemporalBeads:1877",
+   "id": "itemtip:Item_TemporalBeads:2.1",
    "en": "+125 Max Mana"
   },
   {
@@ -450,7 +482,7 @@
    "en": "Void Talisman"
   },
   {
-   "id": "itemtip:Item_VoidTalisman:1912",
+   "id": "itemtip:Item_VoidTalisman:1.0",
    "en": "Applies Void Talisman to self for 4 seconds."
   },
   {
@@ -462,8 +494,24 @@
    "en": "Symbol of Rage"
   },
   {
-   "id": "itemtip:Item_SymbolOfRage:1870",
+   "id": "itemtip:Item_SymbolOfRage:1.0",
    "en": "Applies Symbolic Rage to self for 3.5 seconds."
+  },
+  {
+   "id": "item:Item_BurningTemper:name",
+   "en": "Burning Temper"
+  },
+  {
+   "id": "itemtip:Item_BurningTemper:0.1",
+   "en": "Your attacks deal additional Physical Damage equal to 2% of your Max Health."
+  },
+  {
+   "id": "itemtip:Item_BurningTemper:1.0",
+   "en": "+70 Attack Speed"
+  },
+  {
+   "id": "itemtip:Item_BurningTemper:1.2",
+   "en": "+625 Max Health"
   },
   {
    "id": "heading:Activation",
@@ -534,15 +582,15 @@
    "en": "Spellshards"
   },
   {
-   "id": "itemtip:Item_SpellShards:1830",
+   "id": "itemtip:Item_SpellShards:2.0",
    "en": "+8 Intelligence"
   },
   {
-   "id": "itemtip:Item_SpellShards:1831",
+   "id": "itemtip:Item_SpellShards:2.1",
    "en": "+75% Mana Regeneration"
   },
   {
-   "id": "itemtip:Item_SpellShards:1832",
+   "id": "itemtip:Item_SpellShards:2.2",
    "en": "+2 Magic Armor"
   },
   {
@@ -554,7 +602,7 @@
    "en": "Pegasus Boots"
   },
   {
-   "id": "itemtip:Item_PegasusBoots:1680",
+   "id": "itemtip:Item_PegasusBoots:0.0",
    "en": "+125 Movement Speed"
   },
   {
@@ -566,8 +614,16 @@
    "en": "Post Haste"
   },
   {
-   "id": "itemtip:Item_PostHaste:1711",
+   "id": "itemtip:Item_PostHaste:0.0",
    "en": "+90 Movement Speed"
+  },
+  {
+   "id": "item:Item_ObsidianSpear:name",
+   "en": "Obsidian Spear"
+  },
+  {
+   "id": "itemtip:Item_ObsidianSpear:0.1",
+   "en": "On Hero Kill/Assist: Reduce remaining cooldowns of your basic abilities by 4 seconds."
   },
   {
    "id": "item:Item_Searinglight:flavor",
@@ -594,7 +650,7 @@
    "en": "Iron Shield"
   },
   {
-   "id": "itemtip:Item_IronShield:1552",
+   "id": "itemtip:Item_IronShield:0.0",
    "en": "+8 Agility"
   },
   {
@@ -606,7 +662,7 @@
    "en": "Ether Jewel"
   },
   {
-   "id": "itemtip:Item_EtherJewel:1368",
+   "id": "itemtip:Item_EtherJewel:0.0",
    "en": "+100 Max Mana"
   },
   {
@@ -626,7 +682,7 @@
    "en": "Trinket of Restoration"
   },
   {
-   "id": "itemtip:Item_TrinketOfRestoration:1892",
+   "id": "itemtip:Item_TrinketOfRestoration:0.0",
    "en": "+2 Health/s"
   },
   {
@@ -636,6 +692,18 @@
   {
    "id": "item:Item_Voltstone:name",
    "en": "Voltstone"
+  },
+  {
+   "id": "item:Item_HeartOfFire:name",
+   "en": "Heart of Fire"
+  },
+  {
+   "id": "itemtip:Item_HeartOfFire:1.0",
+   "en": "+6 Health/s"
+  },
+  {
+   "id": "itemtip:Item_HeartOfFire:1.1",
+   "en": "+50% Mana Regeneration"
   },
   {
    "id": "item:Item_MajorTotem:flavor",
@@ -662,18 +730,6 @@
    "en": "Perpetual Cogwheel"
   },
   {
-   "id": "item:Item_FluffyFletchingArrows:name",
-   "en": "Fluffy's Fletching Arrows\\n^vTier III^*"
-  },
-  {
-   "id": "item:Item_FluffyFleetingFeather:name",
-   "en": "Fluffy's Fleeting Feather\\n^vTier I^*"
-  },
-  {
-   "id": "item:Item_HelmOfTheFirelands:name",
-   "en": "Helm of the Firelands\\n^vTier IV^*"
-  },
-  {
    "id": "item:Item_PickledBrain:flavor",
    "en": "200 Mana"
   },
@@ -682,20 +738,8 @@
    "en": "Pickled Brain"
   },
   {
-   "id": "itemtip:Item_PickledBrain:1697",
+   "id": "itemtip:Item_PickledBrain:0.0",
    "en": "+200 Max Mana"
-  },
-  {
-   "id": "item:Item_EmberstoneBracers:name",
-   "en": "Emberstone Bracers\\n^vTier II^*"
-  },
-  {
-   "id": "item:Item_FlamekeeperOath:name",
-   "en": "Flamekeeper's Oath\\n^vTier II^*"
-  },
-  {
-   "id": "item:Item_HolyHandGrenade:name",
-   "en": "Holy Hand Grenade\\n^vTier III^*"
   },
   {
    "id": "ability:Ability_BlitzMode_MassTeleport:name",
@@ -718,64 +762,16 @@
    "en": "Luminous Prism"
   },
   {
-   "id": "item:Item_BrimstonePlate:name",
-   "en": "Brimstone Plate\\n^vTier II^*"
-  },
-  {
-   "id": "item:Item_MagmaGauntlet:name",
-   "en": "Magma Gauntlet\\n^vTier III^*"
-  },
-  {
-   "id": "item:Item_PhoenixTalon:name",
-   "en": "Phoenix's Talon\\n^vTier IV^*"
-  },
-  {
    "id": "ability:Ability_ForsakenArcher4_Pet:name",
    "en": "Ability_ForsakenArcher4_Pet"
-  },
-  {
-   "id": "item:Item_BurningTemper:name",
-   "en": "Burning Temper\\n^vTier IV^*"
-  },
-  {
-   "id": "item:Item_CrimsonGuard:name",
-   "en": "Crimson Guard\\n^vTier III^*"
-  },
-  {
-   "id": "item:Item_ObsidianSpear:name",
-   "en": "Obsidian Spear\\n^vTier II^*"
-  },
-  {
-   "id": "item:Item_ShieldOfHonor:name",
-   "en": "Shield of Honor\\n^vTier I^*"
-  },
-  {
-   "id": "item:Item_TwinTikiMask:name",
-   "en": "Twin Tiki Mask\\n^vTier IV^*"
   },
   {
    "id": "ability:Ability_Engineer2_Turret_1:name",
    "en": "Ability_Engineer2_Turret_1"
   },
   {
-   "id": "item:Item_PhoenixVeil:name",
-   "en": "Phoenix's Veil\\n^vTier I^*"
-  },
-  {
    "id": "ability:Ability_Firecat3b:name",
    "en": "Together in Bright Spirit"
-  },
-  {
-   "id": "item:Item_HeartOfFire:name",
-   "en": "Heart of Fire\\n^vTier I^*"
-  },
-  {
-   "id": "item:fluffys-fleeting-feather-tier-i:name",
-   "en": "Fluffy's Fleeting Feather"
-  },
-  {
-   "id": "item:fluffys-fletching-arrows-tier-iii:name",
-   "en": "Fluffy's Fletching Arrows"
   },
   {
    "id": "ability:Ability_SotMCat3:name",
@@ -786,28 +782,12 @@
    "en": "Rebirth / Lightning Form"
   },
   {
-   "id": "item:Item_GoldenReach:name",
-   "en": "Golden Reach\\n^vTier I^*"
-  },
-  {
-   "id": "item:Item_LagunaOrb:name",
-   "en": "Laguna Orb\\n^vTier III^*"
-  },
-  {
    "id": "ability:Ability_SkeletonBoss2:name",
    "en": "The King's Marksmanship"
   },
   {
-   "id": "item:Item_Chaosbrand:name",
-   "en": "Chaosbrand\\n^vTier IV^*"
-  },
-  {
    "id": "ability:Ability_SotMCat3b:name",
    "en": "Together in Icy Spirit"
-  },
-  {
-   "id": "item:Item_LastWail:name",
-   "en": "Last Wail\\n^vTier II^*"
   },
   {
    "id": "ability:Ability_Antlore4:name",
@@ -832,10 +812,6 @@
   {
    "id": "ability:Ability_Vulture2:name",
    "en": "Vulture's Enchantment"
-  },
-  {
-   "id": "item:helm-of-the-firelands-tier-iv:name",
-   "en": "Helm of the Firelands"
   },
   {
    "id": "ability:Ability_Gadget_Scout2:name",
@@ -906,14 +882,6 @@
    "en": "Fleetfeet"
   },
   {
-   "id": "item:emberstone-bracers-tier-ii:name",
-   "en": "Emberstone Bracers"
-  },
-  {
-   "id": "item:flamekeepers-oath-tier-ii:name",
-   "en": "Flamekeeper's Oath"
-  },
-  {
    "id": "ability:Ability_OgreLeader1:name",
    "en": "Immolating Flames"
   },
@@ -932,10 +900,6 @@
   {
    "id": "ability:Ability_Vagabond1:name",
    "en": "Mystic Orb's Burn"
-  },
-  {
-   "id": "item:holy-hand-grenade-tier-iii:name",
-   "en": "Holy Hand Grenade"
   },
   {
    "id": "ability:Ability_Antking1:name",
@@ -978,18 +942,6 @@
    "en": "Critical Strike"
   },
   {
-   "id": "item:brimstone-plate-tier-ii:name",
-   "en": "Brimstone Plate"
-  },
-  {
-   "id": "item:phoenixs-talon-tier-iv:name",
-   "en": "Phoenix's Talon"
-  },
-  {
-   "id": "item:shield-of-honor-tier-i:name",
-   "en": "Shield of Honor"
-  },
-  {
    "id": "ability:Ability_EmeraldWarden4_b:name",
    "en": "Forest's Touch"
   },
@@ -1016,26 +968,6 @@
   {
    "id": "item:Item_TowerTinkerer:name",
    "en": "Tower Tinkerer"
-  },
-  {
-   "id": "item:burning-temper-tier-iv:name",
-   "en": "Burning Temper"
-  },
-  {
-   "id": "item:magma-gauntlet-tier-iii:name",
-   "en": "Magma Gauntlet"
-  },
-  {
-   "id": "item:obsidian-spear-tier-ii:name",
-   "en": "Obsidian Spear"
-  },
-  {
-   "id": "item:phoenixs-veil-tier-i:name",
-   "en": "Phoenix's Veil"
-  },
-  {
-   "id": "item:twin-tiki-mask-tier-iv:name",
-   "en": "Twin Tiki Mask"
   },
   {
    "id": "ability:Ability_EmeraldWarden4_a:name",
@@ -1074,14 +1006,6 @@
    "en": "Token of Life"
   },
   {
-   "id": "item:crimson-guard-tier-iii:name",
-   "en": "Crimson Guard"
-  },
-  {
-   "id": "item:heart-of-fire-tier-i:name",
-   "en": "Heart of Fire"
-  },
-  {
    "id": "ability:Ability_ElephantBoss2:name",
    "en": "Water Cannon"
   },
@@ -1108,10 +1032,6 @@
   {
    "id": "ability:Ability_VultureSummon1:name",
    "en": "Fierce Winds"
-  },
-  {
-   "id": "item:golden-reach-tier-i:name",
-   "en": "Golden Reach"
   },
   {
    "id": "ability:Ability_AutomatedCourier:name",
@@ -1174,14 +1094,6 @@
    "en": "Haste Aura"
   },
   {
-   "id": "item:chaosbrand-tier-iv:name",
-   "en": "Chaosbrand"
-  },
-  {
-   "id": "item:laguna-orb-tier-iii:name",
-   "en": "Laguna Orb"
-  },
-  {
    "id": "ability:Ability_Elemental1:name",
    "en": "Replicate"
   },
@@ -1220,10 +1132,6 @@
   {
    "id": "ability:Ability_Werebeast1:name",
    "en": "Far Sight"
-  },
-  {
-   "id": "item:last-wail-tier-ii:name",
-   "en": "Last Wail"
   },
   {
    "id": "ability:Ability_Gadget_Scout2_2:name",
@@ -1306,6 +1214,6 @@
    "en": "Lift"
   }
  ],
- "count": 326,
- "chars": 10379
+ "count": 303,
+ "chars": 9495
 }

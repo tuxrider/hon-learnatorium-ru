@@ -1,8 +1,14 @@
-# Оперённые стрелы Пушистика (Fluffy's Fletching Arrows)
+<img src="../../images/items/3467.webp" alt="Fluffy's Fletching Arrows" width="160">
+
+# Оперённые стрелы Пушистика III (Fluffy's Fletching Arrows III)
+
+> **В магазине не продаётся** · **Классы:** Жар-птица · **Уровень реликвии:** III
+
+## Что это
+
+Реликвия, выжженная в бытие смертью вечной Жар-птицы.
 
 ## Эффекты и описания
-
-- Реликвия, выжженная в бытие смертью вечной Жар-птицы.
 
 ### Активация
 
@@ -31,9 +37,22 @@ Activate to gain +500/250 Attack Range for 4 seconds while losing 50% Movement S
 
 </details>
 
+## Бонусы к характеристикам
+
+| Параметр | Значение |
+| --- | --- |
+| Урон от атаки | 40 |
+| Дальность атаки | 100 |
+
+## Активные эффекты
+
+| Параметр | Значение |
+| --- | --- |
+| Перезарядка | 30 сек |
+
 ---
 
 ## Технические данные
 
-- Внутреннее имя: `None` · id: `None`
+- Внутреннее имя: `Item_FluffyFletchingArrows` · id: `3467`
 - Источник: <https://heroesofnewerth.com/ru/learnatorium/items/fluffys-fletching-arrows-tier-iii>

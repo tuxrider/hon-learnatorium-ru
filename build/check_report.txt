@@ -1,48 +1,27 @@
-СВОДКА: {"translated": 2106, "missing_keys": 0, "flagged": 31}
-segmentов всего: 2106  переведено (по всем файлам): 2106
+СВОДКА: {"translated": 1391, "missing_keys": 697, "flagged": 21}
+segmentов всего: 2088  переведено (по всем файлам): 1391
 
-=== batch_01.json (сегментов в пакете: 114)
+=== batch_01.json (сегментов в пакете: 74)
+  лишние ключи (56): ['itemtip:None:1258', 'itemtip:None:1259', 'itemtip:None:1260', 'itemtip:None:1261', 'itemtip:None:1270', 'itemtip:None:1271']
+  нет переводов для 16 ключей: ['hero:geomancer:lore', 'hero:geomancer:name', 'ability:Ability_Pearl1:desc', 'ability:Ability_Pearl1:name', 'ability:Ability_Pearl2:desc', 'ability:Ability_Pearl2:name']
   ключей: 114, проблемных строк: 0
 
-=== batch_02.json (сегментов в пакете: 80)
+=== batch_02.json (сегментов в пакете: 84)
+  лишние ключи (16): ['hero:geomancer:lore', 'hero:geomancer:name', 'ability:Ability_Pearl1:desc', 'ability:Ability_Pearl1:name', 'ability:Ability_Pearl2:desc', 'ability:Ability_Pearl2:name']
+  нет переводов для 20 ключей: ['hero:electrician:lore', 'hero:electrician:name', 'ability:Ability_Magebane1:desc', 'ability:Ability_Magebane1:name', 'ability:Ability_Magebane2:desc', 'ability:Ability_Magebane2:name']
   [ability:Ability_DrunkenMaster4:name] числа: en=[('3', 1)] ru=[]
      EN: 3 Point Strike
      RU: Удар по трём точкам
   ключей: 80, проблемных строк: 1
 
-=== batch_03.json (сегментов в пакете: 88)
+=== batch_03.json (сегментов в пакете: 90)
+  лишние ключи (20): ['hero:electrician:lore', 'hero:electrician:name', 'ability:Ability_Magebane1:desc', 'ability:Ability_Magebane1:name', 'ability:Ability_Magebane2:desc', 'ability:Ability_Magebane2:name']
+  нет переводов для 22 ключей: ['ability:Ability_Cthulhuphant4:desc', 'ability:Ability_Cthulhuphant4:name', 'hero:cthulhuphant:lore', 'hero:cthulhuphant:name', 'ability:Ability_Klanx1:desc', 'ability:Ability_Klanx1:name']
   ключей: 88, проблемных строк: 0
 
-=== batch_04.json (сегментов в пакете: 98)
-  [ability:Ability_Klanx1:name] название не переведено
-     EN: B.A.N.G.
-     RU: B.A.N.G.
-  [ability:Ability_Klanx2:desc] похоже, не переведено: Staff of the Master
-     EN: Gain all terrain walking and +5 / 10 / 15 / 20% Movement Speed for 10 / 20 / 30 / 40 seconds.
-
-If you take 3 hits from enemy heroes while H.A.W.K. is active, you will be grounded.
-
-Right-click to auto
-     RU: Вы получаете возможность ходить по любой местности и +5 / 10 / 15 / 20% к скорости передвижения на 10 / 20 / 30 / 40 секунд.
-
-Если вы получите 3 удара от вражеских героев, пока H.A.W.K. активен, вы бу
-  [ability:Ability_Klanx2:name] название не переведено
-     EN: H.A.W.K.
-     RU: H.A.W.K.
-  [ability:Ability_Klanx3:desc] похоже, не переведено: Staff of the Master
-     EN: Whenever you attack, your Lackey fires a rocket at the same target dealing 30 / 40 / 50 / 60 Magic Damage and 0.33x the damage to other enemies around it.
-
-Staff of the Master: Changes damage type of 
-     RU: Каждый раз, когда вы атакуете, ваш прислужник выпускает ракету по той же цели, нанося 30 / 40 / 50 / 60 магического урона и 0.33x этого урона другим противникам вокруг неё.
-
-Посох мастера (Staff of th
-  [ability:Ability_EmeraldWarden4:desc] похоже, не переведено: Staff of the Master
-     EN: Summon your familiar Gawain. It is uncontrollable, grants 600 Clearvision and learns new abilities each time he is leveled.
-
-Level 1: Diving Strike: Gawain deals 100 / 200 / 300 Physical Damage to a n
-     RU: Призовите своего фамильяра Гавейна. Он неуправляем, даёт обзор 600 ед. и изучает новые способности каждый раз, когда его уровень повышается.
-
-Уровень 1: Ныряющий удар: Гавейн наносит 100 / 200 / 300 ф
+=== batch_04.json (сегментов в пакете: 102)
+  лишние ключи (22): ['ability:Ability_Cthulhuphant4:desc', 'ability:Ability_Cthulhuphant4:name', 'hero:cthulhuphant:lore', 'hero:cthulhuphant:name', 'ability:Ability_Klanx1:desc', 'ability:Ability_Klanx1:name']
+  нет переводов для 26 ключей: ['ability:Ability_Artesia3:desc', 'ability:Ability_Artesia3:name', 'ability:Ability_Artesia4:desc', 'ability:Ability_Artesia4:name', 'hero:artesia:lore', 'hero:artesia:name']
   [ability:Ability_Lodestone4:desc] похоже, не переведено: Staff of the Master
      EN: Absorb all energy around you, gaining 20% damage reduction per second for 5 seconds.
 
@@ -112,55 +91,44 @@ Enemies that are Vaulted or in the land
      RU: Перепрыгните через юнита или здание, приземляясь на расстоянии 300/600 позади, отталкивая его назад, если это вражеский юнит. Вы можете совершить прыжок второй раз в течение 2.35 секунды.
 
 Противники,
-  ключей: 98, проблемных строк: 14
+  ключей: 98, проблемных строк: 9
 
-=== batch_05.json (сегментов в пакете: 102)
+=== batch_05.json (сегментов в пакете: 106)
+  лишние ключи (16): ['ability:Ability_Artesia3:desc', 'ability:Ability_Artesia3:name', 'ability:Ability_Artesia4:desc', 'ability:Ability_Artesia4:name', 'hero:artesia:lore', 'hero:artesia:name']
+  нет переводов для 20 ключей: ['ability:Ability_Devourer4:desc', 'ability:Ability_Devourer4:name', 'hero:devourer:lore', 'hero:devourer:name', 'ability:Ability_Gemini4:desc', 'ability:Ability_Gemini4:name']
   ключей: 102, проблемных строк: 0
 
 === batch_06.json (сегментов в пакете: 108)
+  лишние ключи (16): ['ability:Ability_Gemini4:desc', 'ability:Ability_Gemini4:name', 'hero:gemini:lore', 'hero:gemini:name', 'ability:Ability_Gladiator1:desc', 'ability:Ability_Gladiator1:name']
+  нет переводов для 16 ключей: ['ability:Ability_PuppetMaster3:desc', 'ability:Ability_PuppetMaster3:name', 'ability:Ability_PuppetMaster4:desc', 'ability:Ability_PuppetMaster4:name', 'hero:puppet-master:lore', 'hero:puppet-master:name']
   [ability:Ability_Tundra3:desc] числа: en=[('1', 1), ('10', 2), ('1000', 1), ('1050', 1), ('1100', 1), ('1200', 2), ('15', 1), ('20', 2), ('25', 1), ('3', 1), ('30', 2), ('300', 1), ('325', 1), ('35', 1), ('350', 2), ('375', 1), ('40', 2), ('400', 1), ('45', 1), ('450', 1), ('500', 1), ('550', 1), ('750', 1), ('900', 2)] ru=[('10', 2), ('1000', 1), ('1050', 1), ('1100', 1), ('1200', 2), ('15', 1), ('20', 2), ('25', 1), ('3', 1), ('30', 2), ('300', 1), ('325', 1), ('35', 1), ('350', 2), ('375', 1), ('40', 2), ('400', 1), ('45', 1), ('450', 1), ('500', 1), ('550', 1), ('750', 1), ('900', 2)]
      EN: Passively summons Shiver the flying scout to follow you around at 300 / 325 / 350 / 375 Speed and scout for you, providing 750 / 900 / 1050 / 1200 Clearvision. Shiver is also invisible to enemies unle
      RU: Пассивно призывает летающего разведчика Шивер, который следует за вами со скоростью 300 / 325 / 350 / 375 и ведёт разведку, давая 750 / 900 / 1050 / 1200 ясного обзора. Шивер также невидим для врагов,
   ключей: 108, проблемных строк: 1
 
-=== batch_07.json (сегментов в пакете: 112)
+=== batch_07.json (сегментов в пакете: 114)
+  лишние ключи (28): ['ability:Ability_PuppetMaster3:desc', 'ability:Ability_PuppetMaster3:name', 'ability:Ability_PuppetMaster4:desc', 'ability:Ability_PuppetMaster4:name', 'hero:puppet-master:lore', 'hero:puppet-master:name']
+  нет переводов для 30 ключей: ['ability:Ability_Accursed3:desc', 'ability:Ability_Accursed3:name', 'ability:Ability_Accursed4:desc', 'ability:Ability_Accursed4:name', 'hero:accursed:lore', 'hero:accursed:name']
   ключей: 112, проблемных строк: 0
 
 === batch_08.json (сегментов в пакете: 118)
+  лишние ключи (30): ['ability:Ability_Accursed3:desc', 'ability:Ability_Accursed3:name', 'ability:Ability_Accursed4:desc', 'ability:Ability_Accursed4:name', 'hero:accursed:lore', 'hero:accursed:name']
+  нет переводов для 30 ключей: ['ability:Ability_Nymphora2:desc', 'ability:Ability_Nymphora2:name', 'ability:Ability_Nymphora3:desc', 'ability:Ability_Nymphora3:name', 'ability:Ability_Nymphora4:desc', 'ability:Ability_Nymphora4:name']
   ключей: 118, проблемных строк: 0
 
 === batch_09.json (сегментов в пакете: 126)
+  лишние ключи (30): ['ability:Ability_Nymphora2:desc', 'ability:Ability_Nymphora2:name', 'ability:Ability_Nymphora3:desc', 'ability:Ability_Nymphora3:name', 'ability:Ability_Nymphora4:desc', 'ability:Ability_Nymphora4:name']
+  нет переводов для 30 ключей: ['hero:magmus:lore', 'hero:magmus:name', 'ability:Ability_Behemoth1:desc', 'ability:Ability_Behemoth1:name', 'ability:Ability_Behemoth2:desc', 'ability:Ability_Behemoth2:name']
   ключей: 126, проблемных строк: 0
 
-=== batch_10.json (сегментов в пакете: 132)
+=== batch_10.json (сегментов в пакете: 136)
+  лишние ключи (30): ['hero:magmus:lore', 'hero:magmus:name', 'ability:Ability_Behemoth1:desc', 'ability:Ability_Behemoth1:name', 'ability:Ability_Behemoth2:desc', 'ability:Ability_Behemoth2:name']
+  нет переводов для 34 ключей: ['ability:Ability_SoulReaper1:desc', 'ability:Ability_SoulReaper1:name', 'ability:Ability_SoulReaper2:desc', 'ability:Ability_SoulReaper2:name', 'ability:Ability_SoulReaper3:desc', 'ability:Ability_SoulReaper3:name']
   ключей: 132, проблемных строк: 0
 
-=== batch_11.json (сегментов в пакете: 131)
-  [ability:Ability_SoulReaper1:desc] похоже, не переведено: Staff of the Master
-     EN: Release a soul at every nearby unit. Souls deal 75 / 150 / 225 / 300 Magic Damage to enemies while allies are healed for 60 / 85 / 110 / 135.
-
-Staff of the Master: Increases damage dealt by 10% of tar
-     RU: Выпускает душу в каждую ближайшую единицу. Души наносят противникам 75 / 150 / 225 / 300 магического урона, а союзников исцеляют на 60 / 85 / 110 / 135.
-
-Посох мастера (Staff of the Master): увеличива
-  [ability:Ability_Legionnaire4:desc] похоже, не переведено: Staff of the Master
-     EN: Attempt to Decapitate an injured enemy unit, Instantly killing them if they have less than 300 / 450 / 600 Health.
-
-Otherwise, deal 150 / 250 / 350 Magic Damage to it.
-
-Staff of the Master Now instant
-     RU: Пытается обезглавить раненого вражеского юнита, мгновенно убивая его, если у него меньше 300 / 450 / 600 здоровья.
-
-В противном случае наносит ему 150 / 250 / 350 магического урона.
-
-Посох мастера (St
-  [ability:Ability_PollywogPriest1:desc] похоже, не переведено: Staff of the Master
-     EN: Jolt an enemy unit dealing 105 / 170 / 235 / 300 Magic Damage to it and all enemies behind it in a cone.
-
-Staff of the Master reduces cooldown to 4 seconds and increases Attack Speed of Voodoo Wards i
-     RU: Поражает вражеского юнита разрядом, нанося 105 / 170 / 235 / 300 магического урона ему и всем врагам позади него в конусе.
-
-Посох мастера (Staff of the Master) уменьшает перезарядку до 4 секунд и увел
+=== batch_11.json (сегментов в пакете: 128)
+  лишние ключи (47): ['ability:Ability_SoulReaper1:desc', 'ability:Ability_SoulReaper1:name', 'ability:Ability_SoulReaper2:desc', 'ability:Ability_SoulReaper2:name', 'ability:Ability_SoulReaper3:desc', 'ability:Ability_SoulReaper3:name']
+  нет переводов для 44 ключей: ['itemtip:Item_Puzzlebox:1.0', 'itemtip:Item_Puzzlebox:2.0', 'itemtip:Item_FrostwolfsSkull:1.0', 'itemtip:Item_FrostwolfsSkull:2.0', 'itemtip:Item_FrostwolfsSkull:3.1', 'itemtip:Item_FrostwolfsSkull:3.4']
   [ability:Ability_Chronos4:desc] похоже, не переведено: Staff of the Master
      EN: Create a Chronofield at target location for 3 / 4 / 5 seconds. All non-owned units within the Chronofield are Frozen. You gain Unitwalking and 1000 Movement Speed while inside the Chronofield.
 
@@ -204,34 +172,32 @@ Staff of the Master changes the d
      RU: Выпускает поток магических летучих мышей в указанном направлении, нанося врагам в конусе 300 / 425 / 550 магического урона. Накладывает на всех поражённых текущий уровень Наваждения.
 
 Посох мастера (S
-  ключей: 131, проблемных строк: 10
+  ключей: 131, проблемных строк: 7
 
-=== batch_12.json (сегментов в пакете: 153)
+=== batch_12.json (сегментов в пакете: 167)
+  лишние ключи (94): ['itemtip:Item_IconOfTheGoddess:1522', 'itemtip:Item_IconOfTheGoddess:1523', 'itemtip:Item_IconOfTheGoddess:1524', 'item:Item_AdevesCloak:desc', 'item:Item_AdevesCloak:flavor', 'item:Item_AdevesCloak:name']
+  нет переводов для 108 ключей: ['itemtip:Item_DoomBringer:0.1', 'itemtip:Item_DoomBringer:1.0', 'itemtip:Item_DoomBringer:2.0', 'itemtip:Item_WhisperingHelm:0.0', 'itemtip:Item_WhisperingHelm:1.0', 'itemtip:Item_AlacrityBand:0.0']
   ключей: 153, проблемных строк: 0
 
-=== batch_13.json (сегментов в пакете: 197)
+=== batch_13.json (сегментов в пакете: 194)
+  лишние ключи (116): ['item:Item_DustOfRevelation:desc', 'item:Item_DustOfRevelation:flavor', 'item:Item_DustOfRevelation:name', 'itemtip:Item_DustOfRevelation:1349', 'itemtip:Item_DustOfRevelation:1350', 'item:Item_ElderParasite:desc']
+  нет переводов для 113 ключей: ['itemtip:Item_GhostMarchers:0.0', 'itemtip:Item_GhostMarchers:1.0', 'itemtip:Item_GhostMarchers:2.0', 'itemtip:Item_GhostMarchers:2.1', 'itemtip:Item_LexTalionis:2.0', 'itemtip:Item_LexTalionis:3.2']
   ключей: 197, проблемных строк: 0
 
-=== batch_14.json (сегментов в пакете: 221)
-  [item:Item_MarkOfTheNovice:flavor] числа: en=[('34', 2)] ru=[]
-     EN: For decades, wandering hedge-wizards and conjurers would leave a Mark of the Novice in the crib of a child whose star-signs portended a life spent in the study of &#34;magic&#34;--those natural forces
-     RU: Десятилетиями странствующие знахари и заклинатели оставляли Знак новичка в колыбели ребёнка, чьи звёздные знаки предвещали жизнь, посвящённую изучению «магии» — тех природных сил, непонятных простому 
-  [itemtip:Item_BarrierIdol:1211] числа: en=[('10', 1), ('2', 1), ('50', 1)] ru=[('10', 1), ('50', 1)]
-     EN: Applies Barrier to targets in radius for 10 seconds. Non-hero units receive a shield with 2x the duration and magnitude.
-
-Barrier cannot affect a unit more than once every 50 seconds.
-     RU: Накладывает Барьер на цели в радиусе на 10 сек. Юниты, не являющиеся героями, получают щит с удвоенной длительностью и силой.
-
-Барьер не может действовать на юнита чаще одного раза в 50 сек.
+=== batch_14.json (сегментов в пакете: 238)
+  лишние ключи (103): ['item:Item_LoggersHatchet:desc', 'item:Item_LoggersHatchet:flavor', 'item:Item_LoggersHatchet:name', 'itemtip:Item_LoggersHatchet:1588', 'item:Item_MysticVestments:flavor', 'item:Item_MysticVestments:name']
+  нет переводов для 120 ключей: ['item:Item_CrimsonGuard:desc', 'item:Item_CrimsonGuard:name', 'itemtip:Item_CrimsonGuard:0.1', 'itemtip:Item_CrimsonGuard:2.0', 'itemtip:Item_CrimsonGuard:2.1', 'itemtip:Item_ProtectiveTalisman:0.0']
   [item:Item_DuckBoots:flavor] числа: en=[('34', 2)] ru=[]
      EN: Little humor has survived in these bleak times, but goofy, quacking Duck Boots provide laughter from time to time. First created by a Beast shaman indignant at a haughty human warrior's demand for &#3
      RU: В эти мрачные времена уцелело мало юмора, но дурацкие, крякающие Утиные сапоги время от времени дарят смех. Впервые созданные шаманом Зверей, возмущённым требованием надменного воина-человека «ботинок
   [item:Item_GuardianRing:flavor] числа: en=[('34', 2)] ru=[]
      EN: A simple blessing upon a barely-adorned copper ring is all that is necessary to create a Guardian Ring, which offers weak protection against attacks. An old soldiers' joke runs, &#34;Barely good for a
      RU: Простого благословения над едва украшенным медным кольцом достаточно, чтобы создать Кольцо стража, которое даёт слабую защиту от атак. Старая солдатская шутка гласит: «Едва годится на что-либо, но едв
-  ключей: 221, проблемных строк: 4
+  ключей: 221, проблемных строк: 2
 
-=== batch_15.json (сегментов в пакете: 326)
+=== batch_15.json (сегментов в пакете: 303)
+  лишние ключи (91): ['itemtip:Item_SandScepter:1775', 'item:Item_NihilCrystal:desc', 'item:Item_NihilCrystal:flavor', 'item:Item_NihilCrystal:name', 'itemtip:Item_NihilCrystal:1648', 'item:Item_Glowstone:flavor']
+  нет переводов для 68 ключей: ['itemtip:Item_GoldenApple:1.0', 'itemtip:Item_GoldenApple:2.0', 'itemtip:Item_GoldenApple:3.0', 'itemtip:Item_TwinTikiMask:0.1', 'itemtip:Item_TwinTikiMask:2.4', 'itemtip:Item_HelmOfTheFirelands:0.1']
   [ability:Ability_Engineer2_Turret_1:name] числа: en=[('1', 1), ('2', 1)] ru=[('1', 1)]
      EN: Ability_Engineer2_Turret_1
      RU: Турель инженера 1
